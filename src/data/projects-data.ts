@@ -34,9 +34,9 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
     "stars": 5642,
-    "forks": 5019,
+    "forks": 5022,
     "issues": 30,
-    "lastUpdated": "2026-11-27T17:57:58Z",
+    "lastUpdated": "2026-11-28T11:39:30Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -636,7 +636,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-11-17T03:46:42Z",
-    "lastCommit": "0d070f343fd503871c9eeb6f2aa0439604655f7e"
+    "lastCommit": "5c145f0dd8841f4866bf1d623d8f8a7ed92670f7"
   },
   {
     "title": "Deployment of super  Mario on  Kubernetes using terraform",
@@ -938,7 +938,7 @@ export const PROJECTS: Project[] = [
     "forks": 3,
     "issues": 0,
     "lastUpdated": "2026-11-25T21:30:52Z",
-    "lastCommit": "99a59679aa43230c27d6ccea525211d622fda964"
+    "lastCommit": "08f3ed4756394bf5b549e4820aaa559a65fb9619"
   },
   {
     "title": "Projects.prodevopsguytech.com",
@@ -959,7 +959,7 @@ export const PROJECTS: Project[] = [
     "forks": 9,
     "issues": 0,
     "lastUpdated": "2026-09-07T07:01:27Z",
-    "lastCommit": "3204be5a70d79a93ae68a39e39bfbad514ebafc1"
+    "lastCommit": "0ec7b8bb637f5a944d7f33de7436acd28b36fe45"
   },
   {
     "title": "Devops tools setups installations",
@@ -1120,7 +1120,7 @@ export const PROJECTS: Project[] = [
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-10-30T12:37:23Z",
-    "lastCommit": "846e39430f2e48d3508c861a3f30b1eff3f7c3f0"
+    "lastCommit": "2e46e58790dd1c75b22a3fd6d47522ba98464bfd"
   },
   {
     "title": "Terraform cost predictor",
@@ -1346,7 +1346,7 @@ export const PROJECTS: Project[] = [
     "forks": 4,
     "issues": 0,
     "lastUpdated": "2026-10-29T17:47:46Z",
-    "lastCommit": "cb5d5085f5ea43c636de58d7d19821c92b22146c"
+    "lastCommit": "350b0e0fedf02574fc533caa6fd27c61e5027f68"
   },
   {
     "title": "Internal developer platform cli",
