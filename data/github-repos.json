@@ -10,9 +10,9 @@
     "commit_message": "DevOps: README: Update README to include new project",
     "author": "NotHarshhaa",
     "issues": 30,
-    "stars": 5642,
-    "forks": 5022,
-    "watchers": 5642,
+    "stars": 5643,
+    "forks": 5024,
+    "watchers": 5643,
     "ci_cd_status": "none",
     "languages": [
       "Java",
@@ -43,22 +43,22 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2026-11-28T11:39:30Z"
+    "raw_updated_at": "2026-11-28T21:52:45Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
     "url": "https://github.com/NotHarshhaa/DevOps-Interview-Questions",
     "description": "Collection of 2,200+ DevOps, SRE & Platform Engineering interview questions with in-depth answers covering CI/CD, GitOps, Cloud (AWS, Azure, GCP), Kubernetes, Terraform, OpenTofu, Linux, Observability (OTel/Prometheus), Security, System Design & Incident Debugging. Perfect for all experience levels! 🌟🚀",
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-11-29",
     "latest_commit": "https://github.com/NotHarshhaa/DevOps-Interview-Questions/commit/5081cf61629271e8e723d655db2f58a41ba1f993",
     "commit_sha": "5081cf61629271e8e723d655db2f58a41ba1f993",
     "commit_date": "2026-08-28",
     "commit_message": "DevOps-Interview: feat: Update Code of Conduct and Contributing Guidelines for clarity and inclusivity",
     "author": "NotHarshhaa",
     "issues": 4,
-    "stars": 1331,
+    "stars": 1332,
     "forks": 963,
-    "watchers": 1331,
+    "watchers": 1332,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -76,7 +76,7 @@
       "interview-questions",
       "jenkins-interview"
     ],
-    "raw_updated_at": "2026-11-26T23:40:50Z"
+    "raw_updated_at": "2026-11-29T03:33:03Z"
   },
   {
     "repo": "into-the-devops",
@@ -185,16 +185,16 @@
     "repo": "devops-cheatsheet",
     "url": "https://github.com/NotHarshhaa/devops-cheatsheet",
     "description": "A comprehensive collection of quick-reference cheatsheets for DevOps tools, covering CI/CD, containerization, monitoring, security, cloud infrastructure, and networking. Perfect for DevOps engineers, sysadmins, developers, and newcomers looking for essential commands and best practices. Contributions are welcome!",
-    "last_updated": "2026-11-23",
+    "last_updated": "2026-11-29",
     "latest_commit": "https://github.com/NotHarshhaa/devops-cheatsheet/commit/e1b590dcb0ce24988a5446f4c3b727f5b3b9d2d0",
     "commit_sha": "e1b590dcb0ce24988a5446f4c3b727f5b3b9d2d0",
     "commit_date": "2026-10-29",
     "commit_message": "DevOps-Cheatsheet: chore: Remove obsolete configuration and assets",
     "author": "NotHarshhaa",
     "issues": 3,
-    "stars": 382,
+    "stars": 383,
     "forks": 279,
-    "watchers": 382,
+    "watchers": 383,
     "ci_cd_status": "none",
     "languages": [],
     "license": "GNU General Public License v2.0",
@@ -214,7 +214,7 @@
       "kubernetes",
       "monitoring"
     ],
-    "raw_updated_at": "2026-11-23T07:10:50Z"
+    "raw_updated_at": "2026-11-29T03:33:30Z"
   },
   {
     "repo": "devops-tools",
@@ -951,8 +951,8 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-11-17",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/5c145f0dd8841f4866bf1d623d8f8a7ed92670f7",
-    "commit_sha": "5c145f0dd8841f4866bf1d623d8f8a7ed92670f7",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/26162d5c8f5e5fd4bee7ab7f8f08ab50efb5745c",
+    "commit_sha": "26162d5c8f5e5fd4bee7ab7f8f08ab50efb5745c",
     "commit_date": "2026-11-28",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
@@ -1614,7 +1614,7 @@
     "stars": 5,
     "forks": 2,
     "watchers": 5,
-    "ci_cd_status": "fail",
+    "ci_cd_status": "none",
     "languages": [
       "Python",
       "TypeScript",
