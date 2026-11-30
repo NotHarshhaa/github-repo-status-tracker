@@ -10,9 +10,9 @@
     "commit_message": "DevOps: README: Update README to include new project",
     "author": "NotHarshhaa",
     "issues": 30,
-    "stars": 5649,
-    "forks": 5026,
-    "watchers": 5649,
+    "stars": 5650,
+    "forks": 5027,
+    "watchers": 5650,
     "ci_cd_status": "none",
     "languages": [
       "Java",
@@ -43,7 +43,7 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2026-11-29T18:34:58Z"
+    "raw_updated_at": "2026-11-29T22:06:38Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
@@ -56,9 +56,9 @@
     "commit_message": "DevOps-Interview: feat: Update Code of Conduct and Contributing Guidelines for clarity and inclusivity",
     "author": "NotHarshhaa",
     "issues": 4,
-    "stars": 1333,
+    "stars": 1334,
     "forks": 964,
-    "watchers": 1333,
+    "watchers": 1334,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -76,7 +76,7 @@
       "interview-questions",
       "jenkins-interview"
     ],
-    "raw_updated_at": "2026-11-29T08:46:41Z"
+    "raw_updated_at": "2026-11-29T20:22:07Z"
   },
   {
     "repo": "into-the-devops",
@@ -228,7 +228,7 @@
     "author": "NotHarshhaa",
     "issues": 6,
     "stars": 250,
-    "forks": 166,
+    "forks": 165,
     "watchers": 250,
     "ci_cd_status": "none",
     "languages": [
@@ -951,8 +951,8 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-11-17",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/283ea99436d5e31fb78be4c18d17496f30693713",
-    "commit_sha": "283ea99436d5e31fb78be4c18d17496f30693713",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/6ba8650e6555473753bab0c3bccc84179fda3826",
+    "commit_sha": "6ba8650e6555473753bab0c3bccc84179fda3826",
     "commit_date": "2026-11-29",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",

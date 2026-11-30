@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5649,
-    "forks": 5026,
+    "stars": 5650,
+    "forks": 5027,
     "issues": 30,
-    "lastUpdated": "2026-11-29T18:34:58Z",
+    "lastUpdated": "2026-11-29T22:06:38Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -54,10 +54,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Interview-Questions",
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
-    "stars": 1333,
+    "stars": 1334,
     "forks": 964,
     "issues": 4,
-    "lastUpdated": "2026-11-29T08:46:41Z",
+    "lastUpdated": "2026-11-29T20:22:07Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
   },
   {
@@ -160,7 +160,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/devops-tools"
     },
     "stars": 250,
-    "forks": 166,
+    "forks": 165,
     "issues": 6,
     "lastUpdated": "2026-11-26T11:52:36Z",
     "lastCommit": "4fb93a63c45c598d63c2cde701653f0fa6c7bc92"
@@ -636,7 +636,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-11-17T03:46:42Z",
-    "lastCommit": "283ea99436d5e31fb78be4c18d17496f30693713"
+    "lastCommit": "6ba8650e6555473753bab0c3bccc84179fda3826"
   },
   {
     "title": "Deployment of super  Mario on  Kubernetes using terraform",
