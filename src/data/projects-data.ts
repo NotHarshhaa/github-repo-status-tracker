@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5650,
+    "stars": 5652,
     "forks": 5027,
     "issues": 30,
-    "lastUpdated": "2026-11-29T22:06:38Z",
+    "lastUpdated": "2026-11-30T16:09:14Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -54,10 +54,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Interview-Questions",
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
-    "stars": 1334,
+    "stars": 1335,
     "forks": 964,
     "issues": 4,
-    "lastUpdated": "2026-11-29T20:22:07Z",
+    "lastUpdated": "2026-11-30T16:19:37Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
   },
   {
@@ -118,7 +118,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/kubernetes-projects-learning"
     },
     "stars": 543,
-    "forks": 407,
+    "forks": 406,
     "issues": 1,
     "lastUpdated": "2026-11-29T13:08:35Z",
     "lastCommit": "b41f9b2c64f34c6dfa81db03b0997a21f9ec10e6"
@@ -404,10 +404,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/ai-platform-engineering-handbook",
       "href": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook"
     },
-    "stars": 45,
+    "stars": 46,
     "forks": 21,
     "issues": 1,
-    "lastUpdated": "2026-11-27T23:29:49Z",
+    "lastUpdated": "2026-11-30T08:21:38Z",
     "lastCommit": "4b98f9063276843badfa767541d8c9ee3d4889fc"
   },
   {
@@ -446,10 +446,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/From-Docker-to-Kubernetes",
       "href": "https://github.com/NotHarshhaa/From-Docker-to-Kubernetes"
     },
-    "stars": 36,
+    "stars": 35,
     "forks": 35,
     "issues": 2,
-    "lastUpdated": "2026-11-29T09:11:56Z",
+    "lastUpdated": "2026-11-30T12:41:46Z",
     "lastCommit": "80408e3d8f4838dfe2172a6d2ceab9e533c0680c"
   },
   {
@@ -636,7 +636,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-11-17T03:46:42Z",
-    "lastCommit": "6ba8650e6555473753bab0c3bccc84179fda3826"
+    "lastCommit": "21e5cca57e6c2c2047ae99688006e13b2a3ca5bd"
   },
   {
     "title": "Deployment of super  Mario on  Kubernetes using terraform",
