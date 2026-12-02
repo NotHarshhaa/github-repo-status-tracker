@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5652,
-    "forks": 5027,
+    "stars": 5657,
+    "forks": 5034,
     "issues": 30,
-    "lastUpdated": "2026-11-30T16:09:14Z",
+    "lastUpdated": "2026-12-01T21:53:20Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -54,10 +54,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Interview-Questions",
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
-    "stars": 1335,
-    "forks": 964,
+    "stars": 1339,
+    "forks": 965,
     "issues": 4,
-    "lastUpdated": "2026-11-30T16:19:37Z",
+    "lastUpdated": "2026-12-01T22:22:00Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
   },
   {
@@ -118,7 +118,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/kubernetes-projects-learning"
     },
     "stars": 543,
-    "forks": 406,
+    "forks": 408,
     "issues": 1,
     "lastUpdated": "2026-11-29T13:08:35Z",
     "lastCommit": "b41f9b2c64f34c6dfa81db03b0997a21f9ec10e6"
@@ -201,10 +201,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps_Setup-Installations",
       "href": "https://github.com/NotHarshhaa/DevOps_Setup-Installations"
     },
-    "stars": 198,
+    "stars": 199,
     "forks": 210,
     "issues": 0,
-    "lastUpdated": "2026-11-13T10:31:20Z",
+    "lastUpdated": "2026-12-01T09:11:57Z",
     "lastCommit": "e44b1dde5f78d1687e8f804ffbe28eff73e2c4b3"
   },
   {
@@ -223,7 +223,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/AWS-Projects"
     },
     "stars": 171,
-    "forks": 81,
+    "forks": 82,
     "issues": 0,
     "lastUpdated": "2026-11-25T22:22:30Z",
     "lastCommit": "bb21262eef476b6ab4430e0997e26f1e6392e07a"
@@ -327,10 +327,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/eks-cluster-terraform",
       "href": "https://github.com/NotHarshhaa/eks-cluster-terraform"
     },
-    "stars": 74,
+    "stars": 75,
     "forks": 68,
     "issues": 0,
-    "lastUpdated": "2026-11-08T16:12:08Z",
+    "lastUpdated": "2026-12-01T06:07:31Z",
     "lastCommit": "8cee130086cde25ad260ef8fb17818ceec4ddcd9"
   },
   {
@@ -371,7 +371,7 @@ export const PROJECTS: Project[] = [
     },
     "stars": 64,
     "forks": 54,
-    "issues": 0,
+    "issues": 1,
     "lastUpdated": "2026-11-26T06:55:25Z",
     "lastCommit": "14db0e6188e73851faa51989b4a9066cac605dd8"
   },
@@ -636,7 +636,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-11-17T03:46:42Z",
-    "lastCommit": "21e5cca57e6c2c2047ae99688006e13b2a3ca5bd"
+    "lastCommit": "34aa30bfbc3469730999c31c19c36796d7812e71"
   },
   {
     "title": "Deployment of super  Mario on  Kubernetes using terraform",

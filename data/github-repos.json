@@ -3,16 +3,16 @@
     "repo": "DevOps-Projects",
     "url": "https://github.com/NotHarshhaa/DevOps-Projects",
     "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "latest_commit": "https://github.com/NotHarshhaa/DevOps-Projects/commit/7482982bb88f59e1a1bd1d5e57600d69a1c48d2d",
     "commit_sha": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d",
     "commit_date": "2026-09-04",
     "commit_message": "DevOps: README: Update README to include new project",
     "author": "NotHarshhaa",
     "issues": 30,
-    "stars": 5652,
-    "forks": 5027,
-    "watchers": 5652,
+    "stars": 5657,
+    "forks": 5034,
+    "watchers": 5657,
     "ci_cd_status": "none",
     "languages": [
       "Java",
@@ -43,22 +43,22 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2026-11-30T16:09:14Z"
+    "raw_updated_at": "2026-12-01T21:53:20Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
     "url": "https://github.com/NotHarshhaa/DevOps-Interview-Questions",
     "description": "Collection of 2,200+ DevOps, SRE & Platform Engineering interview questions with in-depth answers covering CI/CD, GitOps, Cloud (AWS, Azure, GCP), Kubernetes, Terraform, OpenTofu, Linux, Observability (OTel/Prometheus), Security, System Design & Incident Debugging. Perfect for all experience levels! 🌟🚀",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "latest_commit": "https://github.com/NotHarshhaa/DevOps-Interview-Questions/commit/5081cf61629271e8e723d655db2f58a41ba1f993",
     "commit_sha": "5081cf61629271e8e723d655db2f58a41ba1f993",
     "commit_date": "2026-08-28",
     "commit_message": "DevOps-Interview: feat: Update Code of Conduct and Contributing Guidelines for clarity and inclusivity",
     "author": "NotHarshhaa",
     "issues": 4,
-    "stars": 1335,
-    "forks": 964,
-    "watchers": 1335,
+    "stars": 1339,
+    "forks": 965,
+    "watchers": 1339,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -76,7 +76,7 @@
       "interview-questions",
       "jenkins-interview"
     ],
-    "raw_updated_at": "2026-11-30T16:19:37Z"
+    "raw_updated_at": "2026-12-01T22:22:00Z"
   },
   {
     "repo": "into-the-devops",
@@ -163,7 +163,7 @@
     "author": "NotHarshhaa",
     "issues": 1,
     "stars": 543,
-    "forks": 406,
+    "forks": 408,
     "watchers": 543,
     "ci_cd_status": "none",
     "languages": [],
@@ -282,16 +282,16 @@
     "repo": "DevOps_Setup-Installations",
     "url": "https://github.com/NotHarshhaa/DevOps_Setup-Installations",
     "description": "Comprehensive repository covering the installation and setup of essential DevOps and DevSecOps tools",
-    "last_updated": "2026-11-13",
+    "last_updated": "2026-12-01",
     "latest_commit": "https://github.com/NotHarshhaa/DevOps_Setup-Installations/commit/e44b1dde5f78d1687e8f804ffbe28eff73e2c4b3",
     "commit_sha": "e44b1dde5f78d1687e8f804ffbe28eff73e2c4b3",
     "commit_date": "2026-04-24",
     "commit_message": "DevOps-Guides: README: Update structure and content for improved navigation and clarity",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 198,
+    "stars": 199,
     "forks": 210,
-    "watchers": 198,
+    "watchers": 199,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -310,7 +310,7 @@
       "tools-and-automation",
       "tools-installer"
     ],
-    "raw_updated_at": "2026-11-13T10:31:20Z"
+    "raw_updated_at": "2026-12-01T09:11:57Z"
   },
   {
     "repo": "AWS-Projects",
@@ -324,7 +324,7 @@
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 171,
-    "forks": 81,
+    "forks": 82,
     "watchers": 171,
     "ci_cd_status": "none",
     "languages": [
@@ -477,16 +477,16 @@
     "repo": "eks-cluster-terraform",
     "url": "https://github.com/NotHarshhaa/eks-cluster-terraform",
     "description": "This project uses Terraform to provision an Amazon EKS Cluster on AWS. By leveraging Infrastructure as Code (IaC), we automate the deployment of Kubernetes clusters with modular and reusable Terraform configurations.",
-    "last_updated": "2026-11-08",
+    "last_updated": "2026-12-01",
     "latest_commit": "https://github.com/NotHarshhaa/eks-cluster-terraform/commit/8cee130086cde25ad260ef8fb17818ceec4ddcd9",
     "commit_sha": "8cee130086cde25ad260ef8fb17818ceec4ddcd9",
     "commit_date": "2026-11-08",
     "commit_message": "Terraform: Update .gitignore, add .terraform.lock.hcl, and enhance Kubernetes deployment with improved configurations",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 74,
+    "stars": 75,
     "forks": 68,
-    "watchers": 74,
+    "watchers": 75,
     "ci_cd_status": "none",
     "languages": [
       "HCL"
@@ -500,7 +500,7 @@
       "terraform",
       "terraform-modules"
     ],
-    "raw_updated_at": "2026-11-08T16:12:08Z"
+    "raw_updated_at": "2026-12-01T06:07:31Z"
   },
   {
     "repo": "DevOps-Tool-Installer",
@@ -547,7 +547,7 @@
     "commit_date": "2026-11-09",
     "commit_message": "fix: potential fix for code scanning alert no. 129: Server-side request forgery",
     "author": "𝙃 𝘼 𝙍 𝙎 𝙃 𝙃 𝘼 𝘼",
-    "issues": 0,
+    "issues": 1,
     "stars": 64,
     "forks": 54,
     "watchers": 64,
@@ -951,9 +951,9 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-11-17",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/21e5cca57e6c2c2047ae99688006e13b2a3ca5bd",
-    "commit_sha": "21e5cca57e6c2c2047ae99688006e13b2a3ca5bd",
-    "commit_date": "2026-11-30",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/34aa30bfbc3469730999c31c19c36796d7812e71",
+    "commit_sha": "34aa30bfbc3469730999c31c19c36796d7812e71",
+    "commit_date": "2026-12-01",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
     "issues": 0,
