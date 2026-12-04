@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5661,
-    "forks": 5041,
+    "stars": 5663,
+    "forks": 5043,
     "issues": 30,
-    "lastUpdated": "2026-12-03T17:27:31Z",
+    "lastUpdated": "2026-12-04T12:30:28Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -54,10 +54,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Interview-Questions",
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
-    "stars": 1342,
+    "stars": 1343,
     "forks": 968,
     "issues": 4,
-    "lastUpdated": "2026-12-03T13:20:05Z",
+    "lastUpdated": "2026-12-04T11:34:40Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
   },
   {
@@ -243,10 +243,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/Certified_Kubernetes_Administrator",
       "href": "https://github.com/NotHarshhaa/Certified_Kubernetes_Administrator"
     },
-    "stars": 166,
+    "stars": 167,
     "forks": 124,
     "issues": 0,
-    "lastUpdated": "2026-11-14T03:03:28Z",
+    "lastUpdated": "2026-12-04T13:26:28Z",
     "lastCommit": "0a7687b7f90931b824ea425b8b9d2372c683cd2a"
   },
   {
@@ -285,10 +285,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/AWS-GCP-Azure-Cloud-Projects-Workshop",
       "href": "https://github.com/NotHarshhaa/AWS-GCP-Azure-Cloud-Projects-Workshop"
     },
-    "stars": 138,
+    "stars": 139,
     "forks": 61,
     "issues": 0,
-    "lastUpdated": "2026-11-28T06:05:06Z",
+    "lastUpdated": "2026-12-04T12:28:01Z",
     "lastCommit": "2918d6d05e02dd981ef9a89bcf7202afde64d6e3"
   },
   {
@@ -636,7 +636,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-11-17T03:46:42Z",
-    "lastCommit": "2fe2651f3cf2b132869a00245f686107a30ab052"
+    "lastCommit": "e6fc3dbc6071c437488640d09512559dc4804bc3"
   },
   {
     "title": "Deployment of super  Mario on  Kubernetes using terraform",
