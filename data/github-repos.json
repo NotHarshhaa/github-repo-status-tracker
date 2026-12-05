@@ -3,16 +3,16 @@
     "repo": "DevOps-Projects",
     "url": "https://github.com/NotHarshhaa/DevOps-Projects",
     "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
-    "last_updated": "2026-12-04",
+    "last_updated": "2026-12-05",
     "latest_commit": "https://github.com/NotHarshhaa/DevOps-Projects/commit/7482982bb88f59e1a1bd1d5e57600d69a1c48d2d",
     "commit_sha": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d",
     "commit_date": "2026-09-04",
     "commit_message": "DevOps: README: Update README to include new project",
     "author": "NotHarshhaa",
     "issues": 30,
-    "stars": 5663,
+    "stars": 5665,
     "forks": 5043,
-    "watchers": 5663,
+    "watchers": 5665,
     "ci_cd_status": "none",
     "languages": [
       "Java",
@@ -43,7 +43,7 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-04T12:30:28Z"
+    "raw_updated_at": "2026-12-05T04:42:41Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
@@ -57,7 +57,7 @@
     "author": "NotHarshhaa",
     "issues": 4,
     "stars": 1343,
-    "forks": 968,
+    "forks": 969,
     "watchers": 1343,
     "ci_cd_status": "none",
     "languages": [],
@@ -82,16 +82,16 @@
     "repo": "into-the-devops",
     "url": "https://github.com/NotHarshhaa/into-the-devops",
     "description": "𝖫𝗂𝗇𝗎𝗑, 𝖩𝖾𝗇𝗄𝗂𝗇𝗌, 𝖠𝖶𝖲, 𝖲𝖱𝖤, 𝖯𝗋𝗈𝗆𝖾𝗍𝗁𝖾𝗎𝗌, 𝖣𝗈𝖼𝗄𝖾𝗋, 𝖯𝗒𝗍𝗁𝗈𝗇, 𝖠𝗇𝗌𝗂𝖻𝗅𝖾, 𝖦𝗂𝗍, 𝖪𝗎𝖻𝖾𝗋𝗇𝖾𝗍𝖾𝗌, 𝖳𝖾𝗋𝗋𝖺𝖿𝗈𝗋𝗆, 𝖮𝗉𝖾𝗇𝖲𝗍𝖺𝖼𝗄, 𝖲𝖰𝖫, 𝖭𝗈𝖲𝖰𝖫, 𝖠𝗓𝗎𝗋𝖾, 𝖦𝖢𝖯, 𝖣𝖭𝖲, 𝖤𝗅𝖺𝗌𝗍𝗂𝖼, 𝖭𝖾𝗍𝗐𝗈𝗋𝗄, 𝖵𝗂𝗋𝗍𝗎𝖺𝗅𝗂𝗓𝖺𝗍𝗂𝗈𝗇. 𝖣𝖾𝗏𝖮𝗉𝗌 𝖨𝗇𝗍𝖾𝗋𝗏𝗂𝖾𝗐 𝖰𝗎𝖾𝗌𝗍𝗂𝗈𝗇𝗌",
-    "last_updated": "2026-11-23",
+    "last_updated": "2026-12-05",
     "latest_commit": "https://github.com/NotHarshhaa/into-the-devops/commit/1fef40a47764021ca15eb1e227502a6e64787176",
     "commit_sha": "1fef40a47764021ca15eb1e227502a6e64787176",
     "commit_date": "2025-06-22",
     "commit_message": "IntoTheDevOps: Enhance CI Script for Comprehensive Checks",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 929,
+    "stars": 928,
     "forks": 546,
-    "watchers": 929,
+    "watchers": 928,
     "ci_cd_status": "none",
     "languages": [
       "Python",
@@ -120,22 +120,22 @@
       "sre",
       "terraform"
     ],
-    "raw_updated_at": "2026-11-23T21:08:32Z"
+    "raw_updated_at": "2026-12-05T00:46:38Z"
   },
   {
     "repo": "kubernetes-learning-path",
     "url": "https://github.com/NotHarshhaa/kubernetes-learning-path",
     "description": "𝘼 𝙧𝙤𝙖𝙙𝙢𝙖𝙥 𝙩𝙤 𝙡𝙚𝙖𝙧𝙣 𝙆𝙪𝙗𝙚𝙧𝙣𝙚𝙩𝙚𝙨 𝙛𝙧𝙤𝙢 𝙨𝙘𝙧𝙖𝙩𝙘𝙝 (𝘽𝙚𝙜𝙞𝙣𝙣𝙚𝙧 𝙩𝙤 𝘼𝙙𝙫𝙖𝙣𝙘𝙚𝙙 𝙡𝙚𝙫𝙚𝙡)",
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-05",
     "latest_commit": "https://github.com/NotHarshhaa/kubernetes-learning-path/commit/734c2cf7233dcca42bbb66203b764f4a462e00dd",
     "commit_sha": "734c2cf7233dcca42bbb66203b764f4a462e00dd",
     "commit_date": "2025-03-08",
     "commit_message": "K8S-Roadmap: feat: Add Kubernetes learning resources",
     "author": "NotHarshhaa",
     "issues": 4,
-    "stars": 654,
+    "stars": 653,
     "forks": 238,
-    "watchers": 654,
+    "watchers": 653,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -149,7 +149,7 @@
       "leraning",
       "roadmap"
     ],
-    "raw_updated_at": "2026-11-26T14:40:16Z"
+    "raw_updated_at": "2026-12-05T00:46:36Z"
   },
   {
     "repo": "kubernetes-projects-learning",
@@ -185,7 +185,7 @@
     "repo": "devops-cheatsheet",
     "url": "https://github.com/NotHarshhaa/devops-cheatsheet",
     "description": "A comprehensive collection of quick-reference cheatsheets for DevOps tools, covering CI/CD, containerization, monitoring, security, cloud infrastructure, and networking. Perfect for DevOps engineers, sysadmins, developers, and newcomers looking for essential commands and best practices. Contributions are welcome!",
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-12-04",
     "latest_commit": "https://github.com/NotHarshhaa/devops-cheatsheet/commit/e1b590dcb0ce24988a5446f4c3b727f5b3b9d2d0",
     "commit_sha": "e1b590dcb0ce24988a5446f4c3b727f5b3b9d2d0",
     "commit_date": "2026-10-29",
@@ -214,7 +214,7 @@
       "kubernetes",
       "monitoring"
     ],
-    "raw_updated_at": "2026-11-29T03:33:30Z"
+    "raw_updated_at": "2026-12-04T23:03:38Z"
   },
   {
     "repo": "devops-tools",
@@ -252,16 +252,16 @@
     "repo": "Kubernetes",
     "url": "https://github.com/NotHarshhaa/Kubernetes",
     "description": "📌 Master Kubernetes in One Place! From basic deployments to advanced real-time applications, this repository is a one-stop solution to learn, deploy, and manage applications in Kubernetes like a pro!  ",
-    "last_updated": "2026-11-08",
+    "last_updated": "2026-12-05",
     "latest_commit": "https://github.com/NotHarshhaa/Kubernetes/commit/45b236f64db0c06a4c4b395111a50f6330a43b58",
     "commit_sha": "45b236f64db0c06a4c4b395111a50f6330a43b58",
     "commit_date": "2026-09-30",
     "commit_message": "Kubernetes: Update various resource configurations",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 212,
+    "stars": 211,
     "forks": 213,
-    "watchers": 212,
+    "watchers": 211,
     "ci_cd_status": "none",
     "languages": [
       "Dockerfile"
@@ -276,22 +276,22 @@
       "kubernetes-monitoring",
       "kubernetes-operator"
     ],
-    "raw_updated_at": "2026-11-08T09:03:20Z"
+    "raw_updated_at": "2026-12-05T00:58:39Z"
   },
   {
     "repo": "DevOps_Setup-Installations",
     "url": "https://github.com/NotHarshhaa/DevOps_Setup-Installations",
     "description": "Comprehensive repository covering the installation and setup of essential DevOps and DevSecOps tools",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-05",
     "latest_commit": "https://github.com/NotHarshhaa/DevOps_Setup-Installations/commit/e44b1dde5f78d1687e8f804ffbe28eff73e2c4b3",
     "commit_sha": "e44b1dde5f78d1687e8f804ffbe28eff73e2c4b3",
     "commit_date": "2026-04-24",
     "commit_message": "DevOps-Guides: README: Update structure and content for improved navigation and clarity",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 199,
+    "stars": 198,
     "forks": 211,
-    "watchers": 199,
+    "watchers": 198,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -310,7 +310,7 @@
       "tools-and-automation",
       "tools-installer"
     ],
-    "raw_updated_at": "2026-12-01T09:11:57Z"
+    "raw_updated_at": "2026-12-05T00:46:37Z"
   },
   {
     "repo": "AWS-Projects",
@@ -351,16 +351,16 @@
     "repo": "Certified_Kubernetes_Administrator",
     "url": "https://github.com/NotHarshhaa/Certified_Kubernetes_Administrator",
     "description": "Master Kubernetes from scratch and become a Certified Kubernetes Administrator (CKA)! This repository is your one-stop resource to learn Kubernetes, Helm, Operators, Prometheus, and AWS EKS with hands-on examples.",
-    "last_updated": "2026-12-04",
+    "last_updated": "2026-12-05",
     "latest_commit": "https://github.com/NotHarshhaa/Certified_Kubernetes_Administrator/commit/0a7687b7f90931b824ea425b8b9d2372c683cd2a",
     "commit_sha": "0a7687b7f90931b824ea425b8b9d2372c683cd2a",
     "commit_date": "2026-04-26",
     "commit_message": "CKA: Update README for clarity and consistency",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 167,
+    "stars": 166,
     "forks": 124,
-    "watchers": 167,
+    "watchers": 166,
     "ci_cd_status": "none",
     "languages": [],
     "license": "MIT License",
@@ -375,22 +375,22 @@
       "kubernetes-ckad",
       "prometheus"
     ],
-    "raw_updated_at": "2026-12-04T13:26:28Z"
+    "raw_updated_at": "2026-12-05T00:46:33Z"
   },
   {
     "repo": "CI-CD_EKS-GitHub_Actions",
     "url": "https://github.com/NotHarshhaa/CI-CD_EKS-GitHub_Actions",
     "description": "A fully automated CI/CD pipeline that builds, tests, and deploys a Node.js application on Amazon EKS using GitHub Actions, Terraform, and Kubernetes.",
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-05",
     "latest_commit": "https://github.com/NotHarshhaa/CI-CD_EKS-GitHub_Actions/commit/773858045c2e2b7c5bd3e9f8de0f5f2d6b6b00df",
     "commit_sha": "773858045c2e2b7c5bd3e9f8de0f5f2d6b6b00df",
     "commit_date": "2026-11-06",
     "commit_message": "CI-CD EKS: Update configurations for improved development and deployment",
     "author": "NotHarshhaa",
     "issues": 1,
-    "stars": 143,
+    "stars": 142,
     "forks": 121,
-    "watchers": 143,
+    "watchers": 142,
     "ci_cd_status": "fail",
     "languages": [
       "JavaScript",
@@ -410,7 +410,7 @@
       "jenkins",
       "nodejs"
     ],
-    "raw_updated_at": "2026-11-26T11:52:27Z"
+    "raw_updated_at": "2026-12-05T00:46:35Z"
   },
   {
     "repo": "AWS-GCP-Azure-Cloud-Projects-Workshop",
@@ -477,16 +477,16 @@
     "repo": "eks-cluster-terraform",
     "url": "https://github.com/NotHarshhaa/eks-cluster-terraform",
     "description": "This project uses Terraform to provision an Amazon EKS Cluster on AWS. By leveraging Infrastructure as Code (IaC), we automate the deployment of Kubernetes clusters with modular and reusable Terraform configurations.",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-05",
     "latest_commit": "https://github.com/NotHarshhaa/eks-cluster-terraform/commit/8cee130086cde25ad260ef8fb17818ceec4ddcd9",
     "commit_sha": "8cee130086cde25ad260ef8fb17818ceec4ddcd9",
     "commit_date": "2026-11-08",
     "commit_message": "Terraform: Update .gitignore, add .terraform.lock.hcl, and enhance Kubernetes deployment with improved configurations",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 75,
+    "stars": 74,
     "forks": 68,
-    "watchers": 75,
+    "watchers": 74,
     "ci_cd_status": "none",
     "languages": [
       "HCL"
@@ -500,7 +500,7 @@
       "terraform",
       "terraform-modules"
     ],
-    "raw_updated_at": "2026-12-01T06:07:31Z"
+    "raw_updated_at": "2026-12-05T00:58:38Z"
   },
   {
     "repo": "DevOps-Tool-Installer",
@@ -541,16 +541,16 @@
     "repo": "kubernetes-dashboard",
     "url": "https://github.com/NotHarshhaa/kubernetes-dashboard",
     "description": "This dashboard unifies multi-cluster fleet operations, real-time Metrics Server telemetry, AI/GPU accelerator observability, GitOps workflow safeguards (ArgoCD & Flux), next-gen Gateway API routing, and browser-native ANSI container terminal execution. Eliminate tool sprawl, prevent configuration drift, and manage mission-critical cloud-native work",
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-05",
     "latest_commit": "https://github.com/NotHarshhaa/kubernetes-dashboard/commit/14db0e6188e73851faa51989b4a9066cac605dd8",
     "commit_sha": "14db0e6188e73851faa51989b4a9066cac605dd8",
     "commit_date": "2026-11-09",
     "commit_message": "fix: potential fix for code scanning alert no. 129: Server-side request forgery",
     "author": "𝙃 𝘼 𝙍 𝙎 𝙃 𝙃 𝘼 𝘼",
     "issues": 1,
-    "stars": 64,
+    "stars": 63,
     "forks": 54,
-    "watchers": 64,
+    "watchers": 63,
     "ci_cd_status": "pass",
     "languages": [
       "TypeScript",
@@ -569,22 +569,22 @@
       "kubernetes-setup",
       "monitoring"
     ],
-    "raw_updated_at": "2026-11-26T06:55:25Z"
+    "raw_updated_at": "2026-12-05T00:58:40Z"
   },
   {
     "repo": "aws-billing-alert-terraform",
     "url": "https://github.com/NotHarshhaa/aws-billing-alert-terraform",
     "description": "𝐓𝐡𝐢𝐬 𝐫𝐞𝐩𝐨𝐬𝐢𝐭𝐨𝐫𝐲 𝐜𝐨𝐧𝐭𝐚𝐢𝐧𝐬 𝐚 𝐓𝐞𝐫𝐫𝐚𝐟𝐨𝐫𝐦 𝐦𝐨𝐝𝐮𝐥𝐞 𝐭𝐡𝐚𝐭 𝐡𝐞𝐥𝐩𝐬 𝐬𝐞𝐭 𝐮𝐩 𝐀𝐖𝐒 𝐛𝐢𝐥𝐥𝐢𝐧𝐠 𝐚𝐥𝐞𝐫𝐭𝐬",
-    "last_updated": "2026-11-19",
+    "last_updated": "2026-12-05",
     "latest_commit": "https://github.com/NotHarshhaa/aws-billing-alert-terraform/commit/b8631399e9220ff26e6e2a7ba3392f6c641ad399",
     "commit_sha": "b8631399e9220ff26e6e2a7ba3392f6c641ad399",
     "commit_date": "2026-11-22",
     "commit_message": "AWS-Billing-Alerts: feat: Refactor billing alert module with new structure and enhanced features",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 59,
+    "stars": 58,
     "forks": 55,
-    "watchers": 59,
+    "watchers": 58,
     "ci_cd_status": "none",
     "languages": [
       "HCL"
@@ -597,7 +597,7 @@
       "terraform",
       "terraform-modules"
     ],
-    "raw_updated_at": "2026-11-19T06:49:05Z"
+    "raw_updated_at": "2026-12-05T00:58:41Z"
   },
   {
     "repo": "ai-platform-engineering-handbook",
@@ -736,16 +736,16 @@
     "repo": "devops-skills",
     "url": "https://github.com/NotHarshhaa/devops-skills",
     "description": "A collection of reusable DevOps Agent Skills for incident response, infrastructure auditing, Kubernetes, Terraform, CI/CD, observability, security, and platform engineering.",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-05",
     "latest_commit": "https://github.com/NotHarshhaa/devops-skills/commit/3605f9452e331d984a2a119e5a00763ecdff23e5",
     "commit_sha": "3605f9452e331d984a2a119e5a00763ecdff23e5",
     "commit_date": "2026-09-19",
     "commit_message": "docs: add comprehensive README files for new skills including `/audit`, `/cost`, `/db-review`, `/docker-review`, `/dr-review`, `/gitops-review`, `/incident`, `/k8s-review`, `/observability`, `/pipeline-review`, `/release-readiness`, `/runbook`, `/security-review`, `/terraform-review`, and `/upgrade-review`",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 24,
+    "stars": 25,
     "forks": 7,
-    "watchers": 24,
+    "watchers": 25,
     "ci_cd_status": "pass",
     "languages": [
       "JavaScript"
@@ -760,7 +760,7 @@
       "devops-skills",
       "skills"
     ],
-    "raw_updated_at": "2026-12-02T11:49:00Z"
+    "raw_updated_at": "2026-12-05T06:29:25Z"
   },
   {
     "repo": "Learning-Prometheus",
@@ -947,12 +947,34 @@
     "raw_updated_at": "2026-11-10T01:10:00Z"
   },
   {
+    "repo": "awesome-devops-cloud",
+    "url": "https://github.com/NotHarshhaa/awesome-devops-cloud",
+    "description": "A curated list for DevOps and Cloud Engineering. Explore the most useful tools, platforms, utilities, and guides — beautifully categorized and easily searchable in one place.",
+    "last_updated": "2026-12-05",
+    "latest_commit": "https://github.com/NotHarshhaa/awesome-devops-cloud/commit/d0a9a3bca984b55babd7750e7159faa4b61d2192",
+    "commit_sha": "d0a9a3bca984b55babd7750e7159faa4b61d2192",
+    "commit_date": "2025-07-22",
+    "commit_message": "awesome-devops-cloud: README: Expand tool listings and enhance contribution guidelines",
+    "author": "NotHarshhaa",
+    "issues": 8,
+    "stars": 15,
+    "forks": 20,
+    "watchers": 15,
+    "ci_cd_status": "none",
+    "languages": [
+      "JavaScript"
+    ],
+    "license": "No license",
+    "topics": [],
+    "raw_updated_at": "2026-12-05T06:30:03Z"
+  },
+  {
     "repo": "github-repo-status-tracker",
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-11-17",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/e6fc3dbc6071c437488640d09512559dc4804bc3",
-    "commit_sha": "e6fc3dbc6071c437488640d09512559dc4804bc3",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/05bde2669d3a8ccfeed7e977861bda2013d691f6",
+    "commit_sha": "05bde2669d3a8ccfeed7e977861bda2013d691f6",
     "commit_date": "2026-12-04",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
@@ -1032,28 +1054,6 @@
       "vercel"
     ],
     "raw_updated_at": "2026-10-29T16:04:36Z"
-  },
-  {
-    "repo": "awesome-devops-cloud",
-    "url": "https://github.com/NotHarshhaa/awesome-devops-cloud",
-    "description": "A curated list for DevOps and Cloud Engineering. Explore the most useful tools, platforms, utilities, and guides — beautifully categorized and easily searchable in one place.",
-    "last_updated": "2026-08-13",
-    "latest_commit": "https://github.com/NotHarshhaa/awesome-devops-cloud/commit/d0a9a3bca984b55babd7750e7159faa4b61d2192",
-    "commit_sha": "d0a9a3bca984b55babd7750e7159faa4b61d2192",
-    "commit_date": "2025-07-22",
-    "commit_message": "awesome-devops-cloud: README: Expand tool listings and enhance contribution guidelines",
-    "author": "NotHarshhaa",
-    "issues": 8,
-    "stars": 14,
-    "forks": 20,
-    "watchers": 14,
-    "ci_cd_status": "none",
-    "languages": [
-      "JavaScript"
-    ],
-    "license": "No license",
-    "topics": [],
-    "raw_updated_at": "2026-08-13T13:46:23Z"
   },
   {
     "repo": "tf-ecr-ecs-gh-deploy",

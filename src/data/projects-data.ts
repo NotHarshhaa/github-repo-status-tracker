@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5663,
+    "stars": 5665,
     "forks": 5043,
     "issues": 30,
-    "lastUpdated": "2026-12-04T12:30:28Z",
+    "lastUpdated": "2026-12-05T04:42:41Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -55,7 +55,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
     "stars": 1343,
-    "forks": 968,
+    "forks": 969,
     "issues": 4,
     "lastUpdated": "2026-12-04T11:34:40Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
@@ -75,10 +75,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/into-the-devops",
       "href": "https://github.com/NotHarshhaa/into-the-devops"
     },
-    "stars": 929,
+    "stars": 928,
     "forks": 546,
     "issues": 0,
-    "lastUpdated": "2026-11-23T21:08:32Z",
+    "lastUpdated": "2026-12-05T00:46:38Z",
     "lastCommit": "1fef40a47764021ca15eb1e227502a6e64787176"
   },
   {
@@ -96,10 +96,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/kubernetes-learning-path",
       "href": "https://github.com/NotHarshhaa/kubernetes-learning-path"
     },
-    "stars": 654,
+    "stars": 653,
     "forks": 238,
     "issues": 4,
-    "lastUpdated": "2026-11-26T14:40:16Z",
+    "lastUpdated": "2026-12-05T00:46:36Z",
     "lastCommit": "734c2cf7233dcca42bbb66203b764f4a462e00dd"
   },
   {
@@ -141,7 +141,7 @@ export const PROJECTS: Project[] = [
     "stars": 383,
     "forks": 279,
     "issues": 3,
-    "lastUpdated": "2026-11-29T03:33:30Z",
+    "lastUpdated": "2026-12-04T23:03:38Z",
     "lastCommit": "e1b590dcb0ce24988a5446f4c3b727f5b3b9d2d0"
   },
   {
@@ -180,10 +180,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/Kubernetes",
       "href": "https://github.com/NotHarshhaa/Kubernetes"
     },
-    "stars": 212,
+    "stars": 211,
     "forks": 213,
     "issues": 0,
-    "lastUpdated": "2026-11-08T09:03:20Z",
+    "lastUpdated": "2026-12-05T00:58:39Z",
     "lastCommit": "45b236f64db0c06a4c4b395111a50f6330a43b58"
   },
   {
@@ -201,10 +201,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps_Setup-Installations",
       "href": "https://github.com/NotHarshhaa/DevOps_Setup-Installations"
     },
-    "stars": 199,
+    "stars": 198,
     "forks": 211,
     "issues": 0,
-    "lastUpdated": "2026-12-01T09:11:57Z",
+    "lastUpdated": "2026-12-05T00:46:37Z",
     "lastCommit": "e44b1dde5f78d1687e8f804ffbe28eff73e2c4b3"
   },
   {
@@ -243,10 +243,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/Certified_Kubernetes_Administrator",
       "href": "https://github.com/NotHarshhaa/Certified_Kubernetes_Administrator"
     },
-    "stars": 167,
+    "stars": 166,
     "forks": 124,
     "issues": 0,
-    "lastUpdated": "2026-12-04T13:26:28Z",
+    "lastUpdated": "2026-12-05T00:46:33Z",
     "lastCommit": "0a7687b7f90931b824ea425b8b9d2372c683cd2a"
   },
   {
@@ -264,10 +264,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/CI-CD_EKS-GitHub_Actions",
       "href": "https://github.com/NotHarshhaa/CI-CD_EKS-GitHub_Actions"
     },
-    "stars": 143,
+    "stars": 142,
     "forks": 121,
     "issues": 1,
-    "lastUpdated": "2026-11-26T11:52:27Z",
+    "lastUpdated": "2026-12-05T00:46:35Z",
     "lastCommit": "773858045c2e2b7c5bd3e9f8de0f5f2d6b6b00df"
   },
   {
@@ -327,10 +327,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/eks-cluster-terraform",
       "href": "https://github.com/NotHarshhaa/eks-cluster-terraform"
     },
-    "stars": 75,
+    "stars": 74,
     "forks": 68,
     "issues": 0,
-    "lastUpdated": "2026-12-01T06:07:31Z",
+    "lastUpdated": "2026-12-05T00:58:38Z",
     "lastCommit": "8cee130086cde25ad260ef8fb17818ceec4ddcd9"
   },
   {
@@ -369,10 +369,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/kubernetes-dashboard",
       "href": "https://github.com/NotHarshhaa/kubernetes-dashboard"
     },
-    "stars": 64,
+    "stars": 63,
     "forks": 54,
     "issues": 1,
-    "lastUpdated": "2026-11-26T06:55:25Z",
+    "lastUpdated": "2026-12-05T00:58:40Z",
     "lastCommit": "14db0e6188e73851faa51989b4a9066cac605dd8"
   },
   {
@@ -390,10 +390,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/aws-billing-alert-terraform",
       "href": "https://github.com/NotHarshhaa/aws-billing-alert-terraform"
     },
-    "stars": 59,
+    "stars": 58,
     "forks": 55,
     "issues": 0,
-    "lastUpdated": "2026-11-19T06:49:05Z",
+    "lastUpdated": "2026-12-05T00:58:41Z",
     "lastCommit": "b8631399e9220ff26e6e2a7ba3392f6c641ad399"
   },
   {
@@ -488,10 +488,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/devops-skills",
       "href": "https://github.com/NotHarshhaa/devops-skills"
     },
-    "stars": 24,
+    "stars": 25,
     "forks": 7,
     "issues": 0,
-    "lastUpdated": "2026-12-02T11:49:00Z",
+    "lastUpdated": "2026-12-05T06:29:25Z",
     "lastCommit": "3605f9452e331d984a2a119e5a00763ecdff23e5"
   },
   {
@@ -619,6 +619,22 @@ export const PROJECTS: Project[] = [
     "lastCommit": "6a322f381ee00547ce805cefbe44570763122679"
   },
   {
+    "title": "Awesome devops cloud",
+    "techStack": [
+      "JavaScript"
+    ],
+    "description": "A curated list for DevOps and Cloud Engineering. Explore the most useful tools, platforms, utilities, and guides — beautifully categorized and easily searchable in one place.",
+    "link": {
+      "label": "github.com/awesome-devops-cloud",
+      "href": "https://github.com/NotHarshhaa/awesome-devops-cloud"
+    },
+    "stars": 15,
+    "forks": 20,
+    "issues": 8,
+    "lastUpdated": "2026-12-05T06:30:03Z",
+    "lastCommit": "d0a9a3bca984b55babd7750e7159faa4b61d2192"
+  },
+  {
     "title": "Github repo status tracker",
     "techStack": [
       "TypeScript",
@@ -636,7 +652,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-11-17T03:46:42Z",
-    "lastCommit": "e6fc3dbc6071c437488640d09512559dc4804bc3"
+    "lastCommit": "05bde2669d3a8ccfeed7e977861bda2013d691f6"
   },
   {
     "title": "Deployment of super  Mario on  Kubernetes using terraform",
@@ -679,22 +695,6 @@ export const PROJECTS: Project[] = [
     "issues": 0,
     "lastUpdated": "2026-10-29T16:04:36Z",
     "lastCommit": "7897add5ad7609c6a6b6c99f25fefc68605c73ec"
-  },
-  {
-    "title": "Awesome devops cloud",
-    "techStack": [
-      "JavaScript"
-    ],
-    "description": "A curated list for DevOps and Cloud Engineering. Explore the most useful tools, platforms, utilities, and guides — beautifully categorized and easily searchable in one place.",
-    "link": {
-      "label": "github.com/awesome-devops-cloud",
-      "href": "https://github.com/NotHarshhaa/awesome-devops-cloud"
-    },
-    "stars": 14,
-    "forks": 20,
-    "issues": 8,
-    "lastUpdated": "2026-08-13T13:46:23Z",
-    "lastCommit": "d0a9a3bca984b55babd7750e7159faa4b61d2192"
   },
   {
     "title": "Tf ecr ecs gh deploy",
