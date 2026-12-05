@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5665,
-    "forks": 5043,
+    "stars": 5678,
+    "forks": 5044,
     "issues": 30,
-    "lastUpdated": "2026-12-05T04:42:41Z",
+    "lastUpdated": "2026-12-05T17:44:45Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -54,10 +54,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Interview-Questions",
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
-    "stars": 1343,
+    "stars": 1344,
     "forks": 969,
     "issues": 4,
-    "lastUpdated": "2026-12-04T11:34:40Z",
+    "lastUpdated": "2026-12-05T15:37:37Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
   },
   {
@@ -180,10 +180,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/Kubernetes",
       "href": "https://github.com/NotHarshhaa/Kubernetes"
     },
-    "stars": 211,
+    "stars": 212,
     "forks": 213,
     "issues": 0,
-    "lastUpdated": "2026-12-05T00:58:39Z",
+    "lastUpdated": "2026-12-05T17:35:16Z",
     "lastCommit": "45b236f64db0c06a4c4b395111a50f6330a43b58"
   },
   {
@@ -405,10 +405,10 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook"
     },
     "stars": 46,
-    "forks": 22,
-    "issues": 1,
+    "forks": 23,
+    "issues": 0,
     "lastUpdated": "2026-11-30T08:21:38Z",
-    "lastCommit": "59a1f388f22ae081ccd7d06a57b3be693dd3d789"
+    "lastCommit": "d489c598972d603f5f82ffdd8ca8fe22a46214f9"
   },
   {
     "title": "Cloud  Native  Dev Ops  Project",
@@ -447,7 +447,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/From-Docker-to-Kubernetes"
     },
     "stars": 35,
-    "forks": 35,
+    "forks": 36,
     "issues": 2,
     "lastUpdated": "2026-11-30T12:41:46Z",
     "lastCommit": "80408e3d8f4838dfe2172a6d2ceab9e533c0680c"
@@ -629,8 +629,8 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/awesome-devops-cloud"
     },
     "stars": 15,
-    "forks": 20,
-    "issues": 8,
+    "forks": 21,
+    "issues": 9,
     "lastUpdated": "2026-12-05T06:30:03Z",
     "lastCommit": "d0a9a3bca984b55babd7750e7159faa4b61d2192"
   },
@@ -652,7 +652,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-11-17T03:46:42Z",
-    "lastCommit": "05bde2669d3a8ccfeed7e977861bda2013d691f6"
+    "lastCommit": "da13e4ab4a50d473c9e5c644aadc5323879f29c1"
   },
   {
     "title": "Deployment of super  Mario on  Kubernetes using terraform",
@@ -802,6 +802,25 @@ export const PROJECTS: Project[] = [
     "lastCommit": "9664378defd5705f45e56f27221fd9c9ca9052d7"
   },
   {
+    "title": "Interviews.prodevopsguytech.com",
+    "techStack": [
+      "MDX",
+      "TypeScript",
+      "CSS",
+      "JavaScript"
+    ],
+    "description": "This project powers a modern web UI designed to help DevOps professionals prepare for interviews with curated, categorized, and regularly updated questions.",
+    "link": {
+      "label": "github.com/interviews.prodevopsguytech.com",
+      "href": "https://github.com/NotHarshhaa/interviews.prodevopsguytech.com"
+    },
+    "stars": 8,
+    "forks": 3,
+    "issues": 0,
+    "lastUpdated": "2026-12-05T11:59:44Z",
+    "lastCommit": "08f3ed4756394bf5b549e4820aaa559a65fb9619"
+  },
+  {
     "title": "Aws infra generator",
     "techStack": [
       "aws",
@@ -920,25 +939,6 @@ export const PROJECTS: Project[] = [
     "issues": 0,
     "lastUpdated": "2026-10-06T17:41:13Z",
     "lastCommit": "d54f10fc513fc2fdd33f92041ae0f9dfaac36c43"
-  },
-  {
-    "title": "Interviews.prodevopsguytech.com",
-    "techStack": [
-      "MDX",
-      "TypeScript",
-      "CSS",
-      "JavaScript"
-    ],
-    "description": "This project powers a modern web UI designed to help DevOps professionals prepare for interviews with curated, categorized, and regularly updated questions.",
-    "link": {
-      "label": "github.com/interviews.prodevopsguytech.com",
-      "href": "https://github.com/NotHarshhaa/interviews.prodevopsguytech.com"
-    },
-    "stars": 7,
-    "forks": 3,
-    "issues": 0,
-    "lastUpdated": "2026-11-25T21:30:52Z",
-    "lastCommit": "08f3ed4756394bf5b549e4820aaa559a65fb9619"
   },
   {
     "title": "Projects.prodevopsguytech.com",

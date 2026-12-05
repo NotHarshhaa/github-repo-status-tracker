@@ -10,9 +10,9 @@
     "commit_message": "DevOps: README: Update README to include new project",
     "author": "NotHarshhaa",
     "issues": 30,
-    "stars": 5665,
-    "forks": 5043,
-    "watchers": 5665,
+    "stars": 5678,
+    "forks": 5044,
+    "watchers": 5678,
     "ci_cd_status": "none",
     "languages": [
       "Java",
@@ -43,22 +43,22 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-05T04:42:41Z"
+    "raw_updated_at": "2026-12-05T17:44:45Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
     "url": "https://github.com/NotHarshhaa/DevOps-Interview-Questions",
     "description": "Collection of 2,200+ DevOps, SRE & Platform Engineering interview questions with in-depth answers covering CI/CD, GitOps, Cloud (AWS, Azure, GCP), Kubernetes, Terraform, OpenTofu, Linux, Observability (OTel/Prometheus), Security, System Design & Incident Debugging. Perfect for all experience levels! 🌟🚀",
-    "last_updated": "2026-12-04",
+    "last_updated": "2026-12-05",
     "latest_commit": "https://github.com/NotHarshhaa/DevOps-Interview-Questions/commit/5081cf61629271e8e723d655db2f58a41ba1f993",
     "commit_sha": "5081cf61629271e8e723d655db2f58a41ba1f993",
     "commit_date": "2026-08-28",
     "commit_message": "DevOps-Interview: feat: Update Code of Conduct and Contributing Guidelines for clarity and inclusivity",
     "author": "NotHarshhaa",
     "issues": 4,
-    "stars": 1343,
+    "stars": 1344,
     "forks": 969,
-    "watchers": 1343,
+    "watchers": 1344,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -76,7 +76,7 @@
       "interview-questions",
       "jenkins-interview"
     ],
-    "raw_updated_at": "2026-12-04T11:34:40Z"
+    "raw_updated_at": "2026-12-05T15:37:37Z"
   },
   {
     "repo": "into-the-devops",
@@ -259,9 +259,9 @@
     "commit_message": "Kubernetes: Update various resource configurations",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 211,
+    "stars": 212,
     "forks": 213,
-    "watchers": 211,
+    "watchers": 212,
     "ci_cd_status": "none",
     "languages": [
       "Dockerfile"
@@ -276,7 +276,7 @@
       "kubernetes-monitoring",
       "kubernetes-operator"
     ],
-    "raw_updated_at": "2026-12-05T00:58:39Z"
+    "raw_updated_at": "2026-12-05T17:35:16Z"
   },
   {
     "repo": "DevOps_Setup-Installations",
@@ -604,14 +604,14 @@
     "url": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook",
     "description": "Production-grade DevOps, MLOps, and Platform Engineering documentation with real-world AI infrastructure design, automation pipelines, and cloud-native architecture patterns.",
     "last_updated": "2026-11-30",
-    "latest_commit": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook/commit/59a1f388f22ae081ccd7d06a57b3be693dd3d789",
-    "commit_sha": "59a1f388f22ae081ccd7d06a57b3be693dd3d789",
-    "commit_date": "2026-12-04",
-    "commit_message": "ai-platform-handbook: Revise memory systems and model context protocol documentation",
+    "latest_commit": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook/commit/d489c598972d603f5f82ffdd8ca8fe22a46214f9",
+    "commit_sha": "d489c598972d603f5f82ffdd8ca8fe22a46214f9",
+    "commit_date": "2026-12-05",
+    "commit_message": "ai-platform-handbook: Revise AI observability, guardrails, and LLMOps documentation",
     "author": "NotHarshhaa",
-    "issues": 1,
+    "issues": 0,
     "stars": 46,
-    "forks": 22,
+    "forks": 23,
     "watchers": 46,
     "ci_cd_status": "none",
     "languages": [],
@@ -673,7 +673,7 @@
     "author": "NotHarshhaa",
     "issues": 2,
     "stars": 35,
-    "forks": 35,
+    "forks": 36,
     "watchers": 35,
     "ci_cd_status": "none",
     "languages": [
@@ -956,9 +956,9 @@
     "commit_date": "2025-07-22",
     "commit_message": "awesome-devops-cloud: README: Expand tool listings and enhance contribution guidelines",
     "author": "NotHarshhaa",
-    "issues": 8,
+    "issues": 9,
     "stars": 15,
-    "forks": 20,
+    "forks": 21,
     "watchers": 15,
     "ci_cd_status": "none",
     "languages": [
@@ -973,9 +973,9 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-11-17",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/05bde2669d3a8ccfeed7e977861bda2013d691f6",
-    "commit_sha": "05bde2669d3a8ccfeed7e977861bda2013d691f6",
-    "commit_date": "2026-12-04",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/da13e4ab4a50d473c9e5c644aadc5323879f29c1",
+    "commit_sha": "da13e4ab4a50d473c9e5c644aadc5323879f29c1",
+    "commit_date": "2026-12-05",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
     "issues": 0,
@@ -1217,6 +1217,31 @@
     "raw_updated_at": "2026-10-28T19:22:43Z"
   },
   {
+    "repo": "interviews.prodevopsguytech.com",
+    "url": "https://github.com/NotHarshhaa/interviews.prodevopsguytech.com",
+    "description": "This project powers a modern web UI designed to help DevOps professionals prepare for interviews with curated, categorized, and regularly updated questions.",
+    "last_updated": "2026-12-05",
+    "latest_commit": "https://github.com/NotHarshhaa/interviews.prodevopsguytech.com/commit/08f3ed4756394bf5b549e4820aaa559a65fb9619",
+    "commit_sha": "08f3ed4756394bf5b549e4820aaa559a65fb9619",
+    "commit_date": "2026-11-28",
+    "commit_message": "interview-hub: feat: enhance documentation and UI components for improved user experience",
+    "author": "NotHarshhaa",
+    "issues": 0,
+    "stars": 8,
+    "forks": 3,
+    "watchers": 8,
+    "ci_cd_status": "none",
+    "languages": [
+      "MDX",
+      "TypeScript",
+      "CSS",
+      "JavaScript"
+    ],
+    "license": "No license",
+    "topics": [],
+    "raw_updated_at": "2026-12-05T11:59:44Z"
+  },
+  {
     "repo": "aws-infra-generator",
     "url": "https://github.com/NotHarshhaa/aws-infra-generator",
     "description": "A platform engineering tool that generates production-ready AWS infrastructure templates using Terraform or CloudFormation based on user-selected services.",
@@ -1390,31 +1415,6 @@
     "license": "No license",
     "topics": [],
     "raw_updated_at": "2026-10-06T17:41:13Z"
-  },
-  {
-    "repo": "interviews.prodevopsguytech.com",
-    "url": "https://github.com/NotHarshhaa/interviews.prodevopsguytech.com",
-    "description": "This project powers a modern web UI designed to help DevOps professionals prepare for interviews with curated, categorized, and regularly updated questions.",
-    "last_updated": "2026-11-25",
-    "latest_commit": "https://github.com/NotHarshhaa/interviews.prodevopsguytech.com/commit/08f3ed4756394bf5b549e4820aaa559a65fb9619",
-    "commit_sha": "08f3ed4756394bf5b549e4820aaa559a65fb9619",
-    "commit_date": "2026-11-28",
-    "commit_message": "interview-hub: feat: enhance documentation and UI components for improved user experience",
-    "author": "NotHarshhaa",
-    "issues": 0,
-    "stars": 7,
-    "forks": 3,
-    "watchers": 7,
-    "ci_cd_status": "none",
-    "languages": [
-      "MDX",
-      "TypeScript",
-      "CSS",
-      "JavaScript"
-    ],
-    "license": "No license",
-    "topics": [],
-    "raw_updated_at": "2026-11-25T21:30:52Z"
   },
   {
     "repo": "projects.prodevopsguytech.com",
