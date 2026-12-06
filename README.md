@@ -1,25 +1,25 @@
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-05%2020%3A05:03.727 UTC-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-06%2006%3A35:41.040 UTC-blue?style=flat-square)
 
 # GitHub Repository Status Tracker
 
 Live status dashboard for [@NotHarshhaa](https://github.com/NotHarshhaa) repositories.
 Updates automatically every 6 hours via GitHub Actions.
 
-**87** repositories tracked · **11,715** combined stars
+**87** repositories tracked · **11,717** combined stars
 
 ---
 
 <!-- START_REPO_STATUS -->
-> **87** repositories · **11,715** stars · **9,522** forks · **77** open issues
+> **87** repositories · **11,717** stars · **9,525** forks · **77** open issues
 
 ### Quick overview
 
 | # | Repository | Stars | Forks | Issues | CI | Updated |
 |:--:|------------|------:|------:|-------:|:--:|---------|
-| 1 | [DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) | 5,678 | 5,044 | 30 | — | 2026-12-05 |
-| 2 | [DevOps-Interview-Questions](https://github.com/NotHarshhaa/DevOps-Interview-Questions) | 1,344 | 969 | 4 | — | 2026-12-05 |
+| 1 | [DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) | 5,678 | 5,045 | 30 | — | 2026-12-05 |
+| 2 | [DevOps-Interview-Questions](https://github.com/NotHarshhaa/DevOps-Interview-Questions) | 1,345 | 969 | 4 | — | 2026-12-05 |
 | 3 | [into-the-devops](https://github.com/NotHarshhaa/into-the-devops) | 928 | 546 | 0 | — | 2026-12-05 |
-| 4 | [kubernetes-learning-path](https://github.com/NotHarshhaa/kubernetes-learning-path) | 653 | 238 | 4 | — | 2026-12-05 |
+| 4 | [kubernetes-learning-path](https://github.com/NotHarshhaa/kubernetes-learning-path) | 654 | 238 | 4 | — | 2026-12-06 |
 | 5 | [kubernetes-projects-learning](https://github.com/NotHarshhaa/kubernetes-projects-learning) | 543 | 408 | 1 | — | 2026-11-29 |
 | 6 | [devops-cheatsheet](https://github.com/NotHarshhaa/devops-cheatsheet) | 383 | 279 | 3 | — | 2026-12-04 |
 | 7 | [devops-tools](https://github.com/NotHarshhaa/devops-tools) | 250 | 167 | 7 | — | 2026-11-26 |
@@ -38,7 +38,7 @@ Updates automatically every 6 hours via GitHub Actions.
 | 20 | [Cloud-Native-DevOps-Project](https://github.com/NotHarshhaa/Cloud-Native-DevOps-Project) | 38 | 45 | 0 | — | 2026-11-27 |
 | 21 | [From-Docker-to-Kubernetes](https://github.com/NotHarshhaa/From-Docker-to-Kubernetes) | 35 | 36 | 2 | — | 2026-11-30 |
 | 22 | [AWS-DevOps_Real-Time_Deployment](https://github.com/NotHarshhaa/AWS-DevOps_Real-Time_Deployment) | 33 | 69 | 0 | — | 2026-11-11 |
-| 23 | [devops-skills](https://github.com/NotHarshhaa/devops-skills) | 25 | 7 | 0 | Pass | 2026-12-05 |
+| 23 | [devops-skills](https://github.com/NotHarshhaa/devops-skills) | 25 | 8 | 0 | Pass | 2026-12-05 |
 | 24 | [Learning-Prometheus](https://github.com/NotHarshhaa/Learning-Prometheus) | 22 | 43 | 0 | — | 2026-07-16 |
 | 25 | [AWS-EKS_Terraform](https://github.com/NotHarshhaa/AWS-EKS_Terraform) | 21 | 57 | 0 | — | 2026-09-14 |
 | 26 | [devops-monitoring-in-a-box](https://github.com/NotHarshhaa/devops-monitoring-in-a-box) | 21 | 24 | 1 | Pass | 2026-10-28 |
@@ -54,7 +54,7 @@ Updates automatically every 6 hours via GitHub Actions.
 | 36 | [Jenkins-Terraform-AWS-Infra](https://github.com/NotHarshhaa/Jenkins-Terraform-AWS-Infra) | 10 | 26 | 0 | — | 2026-04-26 |
 | 37 | [devops-project-generator](https://github.com/NotHarshhaa/devops-project-generator) | 9 | 11 | 0 | — | 2026-11-26 |
 | 38 | [azure-devops-zero-to-hero](https://github.com/NotHarshhaa/azure-devops-zero-to-hero) | 9 | 11 | 0 | — | 2026-10-28 |
-| 39 | [interviews.prodevopsguytech.com](https://github.com/NotHarshhaa/interviews.prodevopsguytech.com) | 8 | 3 | 0 | — | 2026-12-05 |
+| 39 | [interviews.prodevopsguytech.com](https://github.com/NotHarshhaa/interviews.prodevopsguytech.com) | 8 | 4 | 0 | — | 2026-12-05 |
 | 40 | [aws-infra-generator](https://github.com/NotHarshhaa/aws-infra-generator) | 8 | 5 | 0 | — | 2026-11-11 |
 | 41 | [devops-incident-agent](https://github.com/NotHarshhaa/devops-incident-agent) | 8 | 5 | 7 | Pass | 2026-10-28 |
 | 42 | [prodevopsguytech.com](https://github.com/NotHarshhaa/prodevopsguytech.com) | 7 | 3 | 0 | — | 2025-09-20 |
@@ -113,7 +113,7 @@ Updates automatically every 6 hours via GitHub Actions.
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/DevOps-Projects">DevOps-Projects</a></strong>
   &nbsp;·&nbsp; ⭐ 5,678
-  &nbsp;·&nbsp; 🍴 5,044
+  &nbsp;·&nbsp; 🍴 5,045
   &nbsp;·&nbsp; CI —
   <br><sub>🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, a...</sub>
 </summary>
@@ -140,7 +140,7 @@ Updates automatically every 6 hours via GitHub Actions.
 <details>
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/DevOps-Interview-Questions">DevOps-Interview-Questions</a></strong>
-  &nbsp;·&nbsp; ⭐ 1,344
+  &nbsp;·&nbsp; ⭐ 1,345
   &nbsp;·&nbsp; 🍴 969
   &nbsp;·&nbsp; CI —
   <br><sub>Collection of 2,200+ DevOps, SRE & Platform Engineering interview questions with in-depth answers covering CI/CD, GitOps, Cloud (AWS, Azu...</sub>
@@ -196,7 +196,7 @@ Updates automatically every 6 hours via GitHub Actions.
 <details>
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/kubernetes-learning-path">kubernetes-learning-path</a></strong>
-  &nbsp;·&nbsp; ⭐ 653
+  &nbsp;·&nbsp; ⭐ 654
   &nbsp;·&nbsp; 🍴 238
   &nbsp;·&nbsp; CI —
   <br><sub>A roadmap to learn Kubernetes from scratch (Beginner to Advanced level)</sub>
@@ -213,7 +213,7 @@ Updates automatically every 6 hours via GitHub Actions.
 | **Latest commit** | [K8S-Roadmap: feat: Add Kubernetes learning resources](https://github.com/NotHarshhaa/kubernetes-learning-path/commit/734c2cf7233dcca42bbb66203b764f4a462e00dd) |
 | **Commit date** | `2025-03-08` |
 | **Author** | `NotHarshhaa` |
-| **Repo updated** | `2026-12-05` |
+| **Repo updated** | `2026-12-06` |
 | **License** | `No license` |
 | **Languages** | _None detected_ |
 | **Topics** | `beginner` · `kubernetes` · `kubernetes-best-practices` · `kubernetes-deployment` · `kubernetes-roadmap` · `kubernetes-setup` |
@@ -630,8 +630,8 @@ Updates automatically every 6 hours via GitHub Actions.
 
 | | |
 |---|---|
-| **Latest commit** | [ai-platform-handbook: Revise AI observability, guardrails, and LLMOps documentation](https://github.com/NotHarshhaa/ai-platform-engineering-handbook/commit/d489c598972d603f5f82ffdd8ca8fe22a46214f9) |
-| **Commit date** | `2026-12-05` |
+| **Latest commit** | [ai-platform-handbook: Revise AI agent fundamentals, frameworks, and patterns documentation](https://github.com/NotHarshhaa/ai-platform-engineering-handbook/commit/36338f0ab91cc03a454731e65f1e5f5c82a21452) |
+| **Commit date** | `2026-12-06` |
 | **Author** | `NotHarshhaa` |
 | **Repo updated** | `2026-11-30` |
 | **License** | `MIT License` |
@@ -729,7 +729,7 @@ Updates automatically every 6 hours via GitHub Actions.
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/devops-skills">devops-skills</a></strong>
   &nbsp;·&nbsp; ⭐ 25
-  &nbsp;·&nbsp; 🍴 7
+  &nbsp;·&nbsp; 🍴 8
   &nbsp;·&nbsp; CI Pass
   <br><sub>A collection of reusable DevOps Agent Skills for incident response, infrastructure auditing, Kubernetes, Terraform, CI/CD, observability,...</sub>
 </summary>
@@ -966,7 +966,7 @@ Updates automatically every 6 hours via GitHub Actions.
 
 | | |
 |---|---|
-| **Latest commit** | [chore: update repository status [skip ci]](https://github.com/NotHarshhaa/github-repo-status-tracker/commit/da13e4ab4a50d473c9e5c644aadc5323879f29c1) |
+| **Latest commit** | [chore: update repository status [skip ci]](https://github.com/NotHarshhaa/github-repo-status-tracker/commit/d6d4a07b5e8d8acd7827a399b6c585d758ecfc34) |
 | **Commit date** | `2026-12-05` |
 | **Author** | `NotHarshhaa` |
 | **Repo updated** | `2026-11-17` |
@@ -1177,7 +1177,7 @@ Updates automatically every 6 hours via GitHub Actions.
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/interviews.prodevopsguytech.com">interviews.prodevopsguytech.com</a></strong>
   &nbsp;·&nbsp; ⭐ 8
-  &nbsp;·&nbsp; 🍴 3
+  &nbsp;·&nbsp; 🍴 4
   &nbsp;·&nbsp; CI —
   <br><sub>This project powers a modern web UI designed to help DevOps professionals prepare for interviews with curated, categorized, and regularly...</sub>
 </summary>

@@ -11,7 +11,7 @@
     "author": "NotHarshhaa",
     "issues": 30,
     "stars": 5678,
-    "forks": 5044,
+    "forks": 5045,
     "watchers": 5678,
     "ci_cd_status": "none",
     "languages": [
@@ -56,9 +56,9 @@
     "commit_message": "DevOps-Interview: feat: Update Code of Conduct and Contributing Guidelines for clarity and inclusivity",
     "author": "NotHarshhaa",
     "issues": 4,
-    "stars": 1344,
+    "stars": 1345,
     "forks": 969,
-    "watchers": 1344,
+    "watchers": 1345,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -76,7 +76,7 @@
       "interview-questions",
       "jenkins-interview"
     ],
-    "raw_updated_at": "2026-12-05T15:37:37Z"
+    "raw_updated_at": "2026-12-05T21:37:06Z"
   },
   {
     "repo": "into-the-devops",
@@ -126,16 +126,16 @@
     "repo": "kubernetes-learning-path",
     "url": "https://github.com/NotHarshhaa/kubernetes-learning-path",
     "description": "𝘼 𝙧𝙤𝙖𝙙𝙢𝙖𝙥 𝙩𝙤 𝙡𝙚𝙖𝙧𝙣 𝙆𝙪𝙗𝙚𝙧𝙣𝙚𝙩𝙚𝙨 𝙛𝙧𝙤𝙢 𝙨𝙘𝙧𝙖𝙩𝙘𝙝 (𝘽𝙚𝙜𝙞𝙣𝙣𝙚𝙧 𝙩𝙤 𝘼𝙙𝙫𝙖𝙣𝙘𝙚𝙙 𝙡𝙚𝙫𝙚𝙡)",
-    "last_updated": "2026-12-05",
+    "last_updated": "2026-12-06",
     "latest_commit": "https://github.com/NotHarshhaa/kubernetes-learning-path/commit/734c2cf7233dcca42bbb66203b764f4a462e00dd",
     "commit_sha": "734c2cf7233dcca42bbb66203b764f4a462e00dd",
     "commit_date": "2025-03-08",
     "commit_message": "K8S-Roadmap: feat: Add Kubernetes learning resources",
     "author": "NotHarshhaa",
     "issues": 4,
-    "stars": 653,
+    "stars": 654,
     "forks": 238,
-    "watchers": 653,
+    "watchers": 654,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -149,7 +149,7 @@
       "leraning",
       "roadmap"
     ],
-    "raw_updated_at": "2026-12-05T00:46:36Z"
+    "raw_updated_at": "2026-12-06T05:16:21Z"
   },
   {
     "repo": "kubernetes-projects-learning",
@@ -604,10 +604,10 @@
     "url": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook",
     "description": "Production-grade DevOps, MLOps, and Platform Engineering documentation with real-world AI infrastructure design, automation pipelines, and cloud-native architecture patterns.",
     "last_updated": "2026-11-30",
-    "latest_commit": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook/commit/d489c598972d603f5f82ffdd8ca8fe22a46214f9",
-    "commit_sha": "d489c598972d603f5f82ffdd8ca8fe22a46214f9",
-    "commit_date": "2026-12-05",
-    "commit_message": "ai-platform-handbook: Revise AI observability, guardrails, and LLMOps documentation",
+    "latest_commit": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook/commit/36338f0ab91cc03a454731e65f1e5f5c82a21452",
+    "commit_sha": "36338f0ab91cc03a454731e65f1e5f5c82a21452",
+    "commit_date": "2026-12-06",
+    "commit_message": "ai-platform-handbook: Revise AI agent fundamentals, frameworks, and patterns documentation",
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 46,
@@ -744,7 +744,7 @@
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 25,
-    "forks": 7,
+    "forks": 8,
     "watchers": 25,
     "ci_cd_status": "pass",
     "languages": [
@@ -973,8 +973,8 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-11-17",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/da13e4ab4a50d473c9e5c644aadc5323879f29c1",
-    "commit_sha": "da13e4ab4a50d473c9e5c644aadc5323879f29c1",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/d6d4a07b5e8d8acd7827a399b6c585d758ecfc34",
+    "commit_sha": "d6d4a07b5e8d8acd7827a399b6c585d758ecfc34",
     "commit_date": "2026-12-05",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
@@ -1228,7 +1228,7 @@
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 8,
-    "forks": 3,
+    "forks": 4,
     "watchers": 8,
     "ci_cd_status": "none",
     "languages": [
