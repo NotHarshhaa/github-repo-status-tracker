@@ -1,22 +1,22 @@
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-06%2006%3A35:41.040 UTC-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-06%2020%3A04:09.100 UTC-blue?style=flat-square)
 
 # GitHub Repository Status Tracker
 
 Live status dashboard for [@NotHarshhaa](https://github.com/NotHarshhaa) repositories.
 Updates automatically every 6 hours via GitHub Actions.
 
-**87** repositories tracked · **11,717** combined stars
+**87** repositories tracked · **11,720** combined stars
 
 ---
 
 <!-- START_REPO_STATUS -->
-> **87** repositories · **11,717** stars · **9,525** forks · **77** open issues
+> **87** repositories · **11,720** stars · **9,527** forks · **78** open issues
 
 ### Quick overview
 
 | # | Repository | Stars | Forks | Issues | CI | Updated |
 |:--:|------------|------:|------:|-------:|:--:|---------|
-| 1 | [DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) | 5,678 | 5,045 | 30 | — | 2026-12-05 |
+| 1 | [DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) | 5,681 | 5,047 | 30 | — | 2026-12-06 |
 | 2 | [DevOps-Interview-Questions](https://github.com/NotHarshhaa/DevOps-Interview-Questions) | 1,345 | 969 | 4 | — | 2026-12-05 |
 | 3 | [into-the-devops](https://github.com/NotHarshhaa/into-the-devops) | 928 | 546 | 0 | — | 2026-12-05 |
 | 4 | [kubernetes-learning-path](https://github.com/NotHarshhaa/kubernetes-learning-path) | 654 | 238 | 4 | — | 2026-12-06 |
@@ -32,7 +32,7 @@ Updates automatically every 6 hours via GitHub Actions.
 | 14 | [azure-all_in_one](https://github.com/NotHarshhaa/azure-all_in_one) | 94 | 61 | 0 | — | 2026-10-21 |
 | 15 | [eks-cluster-terraform](https://github.com/NotHarshhaa/eks-cluster-terraform) | 74 | 68 | 0 | — | 2026-12-05 |
 | 16 | [DevOps-Tool-Installer](https://github.com/NotHarshhaa/DevOps-Tool-Installer) | 66 | 70 | 0 | — | 2026-11-24 |
-| 17 | [kubernetes-dashboard](https://github.com/NotHarshhaa/kubernetes-dashboard) | 63 | 54 | 1 | Pass | 2026-12-05 |
+| 17 | [kubernetes-dashboard](https://github.com/NotHarshhaa/kubernetes-dashboard) | 63 | 54 | 2 | Pass | 2026-12-05 |
 | 18 | [aws-billing-alert-terraform](https://github.com/NotHarshhaa/aws-billing-alert-terraform) | 58 | 55 | 0 | — | 2026-12-05 |
 | 19 | [ai-platform-engineering-handbook](https://github.com/NotHarshhaa/ai-platform-engineering-handbook) | 46 | 23 | 0 | — | 2026-11-30 |
 | 20 | [Cloud-Native-DevOps-Project](https://github.com/NotHarshhaa/Cloud-Native-DevOps-Project) | 38 | 45 | 0 | — | 2026-11-27 |
@@ -112,8 +112,8 @@ Updates automatically every 6 hours via GitHub Actions.
 <details>
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/DevOps-Projects">DevOps-Projects</a></strong>
-  &nbsp;·&nbsp; ⭐ 5,678
-  &nbsp;·&nbsp; 🍴 5,045
+  &nbsp;·&nbsp; ⭐ 5,681
+  &nbsp;·&nbsp; 🍴 5,047
   &nbsp;·&nbsp; CI —
   <br><sub>🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, a...</sub>
 </summary>
@@ -129,7 +129,7 @@ Updates automatically every 6 hours via GitHub Actions.
 | **Latest commit** | [DevOps: README: Update README to include new project](https://github.com/NotHarshhaa/DevOps-Projects/commit/7482982bb88f59e1a1bd1d5e57600d69a1c48d2d) |
 | **Commit date** | `2026-09-04` |
 | **Author** | `NotHarshhaa` |
-| **Repo updated** | `2026-12-05` |
+| **Repo updated** | `2026-12-06` |
 | **License** | `No license` |
 | **Languages** | `Java` · `TypeScript` · `CSS` · `JavaScript` · `HCL` |
 | **Topics** | `aws` · `beginner-friendly` · `devops` · `devops-learning` · `devops-poc` · `devops-project` |
@@ -630,7 +630,7 @@ Updates automatically every 6 hours via GitHub Actions.
 
 | | |
 |---|---|
-| **Latest commit** | [ai-platform-handbook: Revise AI agent fundamentals, frameworks, and patterns documentation](https://github.com/NotHarshhaa/ai-platform-engineering-handbook/commit/36338f0ab91cc03a454731e65f1e5f5c82a21452) |
+| **Latest commit** | [ai-platform-handbook: Update RAG and AI agent documentation for clarity and completeness](https://github.com/NotHarshhaa/ai-platform-engineering-handbook/commit/7596b3d9794a87f7d973deedd0a44afb00e0c22f) |
 | **Commit date** | `2026-12-06` |
 | **Author** | `NotHarshhaa` |
 | **Repo updated** | `2026-11-30` |
@@ -966,8 +966,8 @@ Updates automatically every 6 hours via GitHub Actions.
 
 | | |
 |---|---|
-| **Latest commit** | [chore: update repository status [skip ci]](https://github.com/NotHarshhaa/github-repo-status-tracker/commit/d6d4a07b5e8d8acd7827a399b6c585d758ecfc34) |
-| **Commit date** | `2026-12-05` |
+| **Latest commit** | [chore: update repository status [skip ci]](https://github.com/NotHarshhaa/github-repo-status-tracker/commit/3672b984ccee9d50c9ea9cd9cbb9c089f4d27af5) |
+| **Commit date** | `2026-12-06` |
 | **Author** | `NotHarshhaa` |
 | **Repo updated** | `2026-11-17` |
 | **License** | `MIT License` |
