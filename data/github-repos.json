@@ -3,16 +3,16 @@
     "repo": "DevOps-Projects",
     "url": "https://github.com/NotHarshhaa/DevOps-Projects",
     "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-08",
     "latest_commit": "https://github.com/NotHarshhaa/DevOps-Projects/commit/7482982bb88f59e1a1bd1d5e57600d69a1c48d2d",
     "commit_sha": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d",
     "commit_date": "2026-09-04",
     "commit_message": "DevOps: README: Update README to include new project",
     "author": "NotHarshhaa",
     "issues": 30,
-    "stars": 5684,
-    "forks": 5048,
-    "watchers": 5684,
+    "stars": 5718,
+    "forks": 5072,
+    "watchers": 5718,
     "ci_cd_status": "none",
     "languages": [
       "Java",
@@ -43,7 +43,7 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-07T05:53:58Z"
+    "raw_updated_at": "2026-12-08T01:22:10Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
@@ -76,22 +76,22 @@
       "interview-questions",
       "jenkins-interview"
     ],
-    "raw_updated_at": "2026-12-07T05:50:13Z"
+    "raw_updated_at": "2026-12-07T19:03:12Z"
   },
   {
     "repo": "into-the-devops",
     "url": "https://github.com/NotHarshhaa/into-the-devops",
     "description": "𝖫𝗂𝗇𝗎𝗑, 𝖩𝖾𝗇𝗄𝗂𝗇𝗌, 𝖠𝖶𝖲, 𝖲𝖱𝖤, 𝖯𝗋𝗈𝗆𝖾𝗍𝗁𝖾𝗎𝗌, 𝖣𝗈𝖼𝗄𝖾𝗋, 𝖯𝗒𝗍𝗁𝗈𝗇, 𝖠𝗇𝗌𝗂𝖻𝗅𝖾, 𝖦𝗂𝗍, 𝖪𝗎𝖻𝖾𝗋𝗇𝖾𝗍𝖾𝗌, 𝖳𝖾𝗋𝗋𝖺𝖿𝗈𝗋𝗆, 𝖮𝗉𝖾𝗇𝖲𝗍𝖺𝖼𝗄, 𝖲𝖰𝖫, 𝖭𝗈𝖲𝖰𝖫, 𝖠𝗓𝗎𝗋𝖾, 𝖦𝖢𝖯, 𝖣𝖭𝖲, 𝖤𝗅𝖺𝗌𝗍𝗂𝖼, 𝖭𝖾𝗍𝗐𝗈𝗋𝗄, 𝖵𝗂𝗋𝗍𝗎𝖺𝗅𝗂𝗓𝖺𝗍𝗂𝗈𝗇. 𝖣𝖾𝗏𝖮𝗉𝗌 𝖨𝗇𝗍𝖾𝗋𝗏𝗂𝖾𝗐 𝖰𝗎𝖾𝗌𝗍𝗂𝗈𝗇𝗌",
-    "last_updated": "2026-12-05",
+    "last_updated": "2026-12-07",
     "latest_commit": "https://github.com/NotHarshhaa/into-the-devops/commit/1fef40a47764021ca15eb1e227502a6e64787176",
     "commit_sha": "1fef40a47764021ca15eb1e227502a6e64787176",
     "commit_date": "2025-06-22",
     "commit_message": "IntoTheDevOps: Enhance CI Script for Comprehensive Checks",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 928,
+    "stars": 929,
     "forks": 546,
-    "watchers": 928,
+    "watchers": 929,
     "ci_cd_status": "none",
     "languages": [
       "Python",
@@ -120,7 +120,7 @@
       "sre",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-05T00:46:38Z"
+    "raw_updated_at": "2026-12-07T16:43:55Z"
   },
   {
     "repo": "kubernetes-learning-path",
@@ -316,16 +316,16 @@
     "repo": "AWS-Projects",
     "url": "https://github.com/NotHarshhaa/AWS-Projects",
     "description": "Real-world AWS projects for aspiring cloud engineers — Beginner to Advanced. Covers AWS services, Infrastructure as Code, CI/CD, containers, serverless, monitoring, and more. Hands-on learning with step-by-step guides.",
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-12-07",
     "latest_commit": "https://github.com/NotHarshhaa/AWS-Projects/commit/bb21262eef476b6ab4430e0997e26f1e6392e07a",
     "commit_sha": "bb21262eef476b6ab4430e0997e26f1e6392e07a",
     "commit_date": "2026-09-29",
     "commit_message": "AWS: AWS-Project-04 detailing on Serverless Bulk Email Notification & Dispatch System",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 171,
-    "forks": 82,
-    "watchers": 171,
+    "stars": 172,
+    "forks": 83,
+    "watchers": 172,
     "ci_cd_status": "none",
     "languages": [
       "Python",
@@ -345,7 +345,7 @@
       "projects",
       "real-time-project"
     ],
-    "raw_updated_at": "2026-11-25T22:22:30Z"
+    "raw_updated_at": "2026-12-07T16:39:31Z"
   },
   {
     "repo": "Certified_Kubernetes_Administrator",
@@ -603,21 +603,21 @@
     "repo": "ai-platform-engineering-handbook",
     "url": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook",
     "description": "Production-grade DevOps, MLOps, and Platform Engineering documentation with real-world AI infrastructure design, automation pipelines, and cloud-native architecture patterns.",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-07",
     "latest_commit": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook/commit/7596b3d9794a87f7d973deedd0a44afb00e0c22f",
     "commit_sha": "7596b3d9794a87f7d973deedd0a44afb00e0c22f",
     "commit_date": "2026-12-06",
     "commit_message": "ai-platform-handbook: Update RAG and AI agent documentation for clarity and completeness",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 46,
+    "stars": 47,
     "forks": 23,
-    "watchers": 46,
+    "watchers": 47,
     "ci_cd_status": "none",
     "languages": [],
     "license": "MIT License",
     "topics": [],
-    "raw_updated_at": "2026-11-30T08:21:38Z"
+    "raw_updated_at": "2026-12-07T11:50:02Z"
   },
   {
     "repo": "Cloud-Native-DevOps-Project",
@@ -973,9 +973,9 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-11-17",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/407e46a0d0749df3e9f74f1c1e0a1ce19b302602",
-    "commit_sha": "407e46a0d0749df3e9f74f1c1e0a1ce19b302602",
-    "commit_date": "2026-12-06",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/0a007f0240bb41faa69e0ef4c60b13c2fccc4ad2",
+    "commit_sha": "0a007f0240bb41faa69e0ef4c60b13c2fccc4ad2",
+    "commit_date": "2026-12-07",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
     "issues": 0,
@@ -1286,7 +1286,7 @@
     "author": "dependabot[bot]",
     "issues": 7,
     "stars": 8,
-    "forks": 5,
+    "forks": 6,
     "watchers": 8,
     "ci_cd_status": "pass",
     "languages": [

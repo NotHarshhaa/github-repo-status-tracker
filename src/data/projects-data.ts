@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5684,
-    "forks": 5048,
+    "stars": 5718,
+    "forks": 5072,
     "issues": 30,
-    "lastUpdated": "2026-12-07T05:53:58Z",
+    "lastUpdated": "2026-12-08T01:22:10Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -57,7 +57,7 @@ export const PROJECTS: Project[] = [
     "stars": 1346,
     "forks": 969,
     "issues": 4,
-    "lastUpdated": "2026-12-07T05:50:13Z",
+    "lastUpdated": "2026-12-07T19:03:12Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
   },
   {
@@ -75,10 +75,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/into-the-devops",
       "href": "https://github.com/NotHarshhaa/into-the-devops"
     },
-    "stars": 928,
+    "stars": 929,
     "forks": 546,
     "issues": 0,
-    "lastUpdated": "2026-12-05T00:46:38Z",
+    "lastUpdated": "2026-12-07T16:43:55Z",
     "lastCommit": "1fef40a47764021ca15eb1e227502a6e64787176"
   },
   {
@@ -222,10 +222,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/AWS-Projects",
       "href": "https://github.com/NotHarshhaa/AWS-Projects"
     },
-    "stars": 171,
-    "forks": 82,
+    "stars": 172,
+    "forks": 83,
     "issues": 0,
-    "lastUpdated": "2026-11-25T22:22:30Z",
+    "lastUpdated": "2026-12-07T16:39:31Z",
     "lastCommit": "bb21262eef476b6ab4430e0997e26f1e6392e07a"
   },
   {
@@ -404,10 +404,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/ai-platform-engineering-handbook",
       "href": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook"
     },
-    "stars": 46,
+    "stars": 47,
     "forks": 23,
     "issues": 0,
-    "lastUpdated": "2026-11-30T08:21:38Z",
+    "lastUpdated": "2026-12-07T11:50:02Z",
     "lastCommit": "7596b3d9794a87f7d973deedd0a44afb00e0c22f"
   },
   {
@@ -652,7 +652,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-11-17T03:46:42Z",
-    "lastCommit": "407e46a0d0749df3e9f74f1c1e0a1ce19b302602"
+    "lastCommit": "0a007f0240bb41faa69e0ef4c60b13c2fccc4ad2"
   },
   {
     "title": "Deployment of super  Mario on  Kubernetes using terraform",
@@ -853,7 +853,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/devops-incident-agent"
     },
     "stars": 8,
-    "forks": 5,
+    "forks": 6,
     "issues": 7,
     "lastUpdated": "2026-10-28T19:22:48Z",
     "lastCommit": "ffc272d5d26758bc89dfff64a2ae878256230568"
