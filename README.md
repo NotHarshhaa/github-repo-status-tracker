@@ -1,23 +1,23 @@
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-08%2001%3A35:30.684 UTC-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-08%2017%3A53:51.609 UTC-blue?style=flat-square)
 
 # GitHub Repository Status Tracker
 
 Live status dashboard for [@NotHarshhaa](https://github.com/NotHarshhaa) repositories.
 Updates automatically every 6 hours via GitHub Actions.
 
-**87** repositories tracked · **11,761** combined stars
+**87** repositories tracked · **11,770** combined stars
 
 ---
 
 <!-- START_REPO_STATUS -->
-> **87** repositories · **11,761** stars · **9,554** forks · **78** open issues
+> **87** repositories · **11,770** stars · **9,571** forks · **78** open issues
 
 ### Quick overview
 
 | # | Repository | Stars | Forks | Issues | CI | Updated |
 |:--:|------------|------:|------:|-------:|:--:|---------|
-| 1 | [DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) | 5,718 | 5,072 | 30 | — | 2026-12-08 |
-| 2 | [DevOps-Interview-Questions](https://github.com/NotHarshhaa/DevOps-Interview-Questions) | 1,346 | 969 | 4 | — | 2026-12-07 |
+| 1 | [DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) | 5,726 | 5,089 | 30 | — | 2026-12-08 |
+| 2 | [DevOps-Interview-Questions](https://github.com/NotHarshhaa/DevOps-Interview-Questions) | 1,347 | 969 | 4 | — | 2026-12-08 |
 | 3 | [into-the-devops](https://github.com/NotHarshhaa/into-the-devops) | 929 | 546 | 0 | — | 2026-12-07 |
 | 4 | [kubernetes-learning-path](https://github.com/NotHarshhaa/kubernetes-learning-path) | 654 | 238 | 4 | — | 2026-12-06 |
 | 5 | [kubernetes-projects-learning](https://github.com/NotHarshhaa/kubernetes-projects-learning) | 543 | 408 | 1 | — | 2026-11-29 |
@@ -25,7 +25,7 @@ Updates automatically every 6 hours via GitHub Actions.
 | 7 | [devops-tools](https://github.com/NotHarshhaa/devops-tools) | 250 | 167 | 7 | — | 2026-11-26 |
 | 8 | [Kubernetes](https://github.com/NotHarshhaa/Kubernetes) | 212 | 213 | 0 | — | 2026-12-05 |
 | 9 | [DevOps_Setup-Installations](https://github.com/NotHarshhaa/DevOps_Setup-Installations) | 198 | 211 | 0 | — | 2026-12-05 |
-| 10 | [AWS-Projects](https://github.com/NotHarshhaa/AWS-Projects) | 172 | 83 | 0 | — | 2026-12-07 |
+| 10 | [AWS-Projects](https://github.com/NotHarshhaa/AWS-Projects) | 173 | 83 | 0 | — | 2026-12-08 |
 | 11 | [Certified_Kubernetes_Administrator](https://github.com/NotHarshhaa/Certified_Kubernetes_Administrator) | 166 | 124 | 0 | — | 2026-12-05 |
 | 12 | [CI-CD_EKS-GitHub_Actions](https://github.com/NotHarshhaa/CI-CD_EKS-GitHub_Actions) | 142 | 121 | 1 | Fail | 2026-12-05 |
 | 13 | [AWS-GCP-Azure-Cloud-Projects-Workshop](https://github.com/NotHarshhaa/AWS-GCP-Azure-Cloud-Projects-Workshop) | 139 | 61 | 0 | — | 2026-12-04 |
@@ -79,13 +79,13 @@ Updates automatically every 6 hours via GitHub Actions.
 | 61 | [home-of-best-devops-resources](https://github.com/NotHarshhaa/home-of-best-devops-resources) | 3 | 3 | 0 | — | 2025-12-18 |
 | 62 | [prodevopsguytech-v2](https://github.com/NotHarshhaa/prodevopsguytech-v2) | 3 | 3 | 0 | — | 2026-09-14 |
 | 63 | [mlflow-k8s-operator](https://github.com/NotHarshhaa/mlflow-k8s-operator) | 3 | 0 | 0 | Pass | 2026-10-19 |
-| 64 | [terraview](https://github.com/NotHarshhaa/terraview) | 3 | 0 | 0 | Pass | 2026-11-07 |
-| 65 | [devops-agent-kit](https://github.com/NotHarshhaa/devops-agent-kit) | 3 | 0 | 0 | — | 2026-10-28 |
-| 66 | [personal-blog](https://github.com/NotHarshhaa/personal-blog) | 2 | 4 | 0 | — | 2026-10-29 |
-| 67 | [internal-developer-platform-cli](https://github.com/NotHarshhaa/internal-developer-platform-cli) | 2 | 2 | 0 | — | 2026-08-28 |
-| 68 | [kube-ctx-manager](https://github.com/NotHarshhaa/kube-ctx-manager) | 2 | 0 | 0 | — | 2026-07-06 |
-| 69 | [jenkins-plus](https://github.com/NotHarshhaa/jenkins-plus) | 2 | 0 | 0 | Pass | 2026-08-27 |
-| 70 | [kubeguardian](https://github.com/NotHarshhaa/kubeguardian) | 2 | 2 | 0 | Pass | 2026-10-16 |
+| 64 | [devops-agent-kit](https://github.com/NotHarshhaa/devops-agent-kit) | 3 | 0 | 0 | — | 2026-10-28 |
+| 65 | [personal-blog](https://github.com/NotHarshhaa/personal-blog) | 2 | 4 | 0 | — | 2026-10-29 |
+| 66 | [internal-developer-platform-cli](https://github.com/NotHarshhaa/internal-developer-platform-cli) | 2 | 2 | 0 | — | 2026-08-28 |
+| 67 | [kube-ctx-manager](https://github.com/NotHarshhaa/kube-ctx-manager) | 2 | 0 | 0 | — | 2026-07-06 |
+| 68 | [jenkins-plus](https://github.com/NotHarshhaa/jenkins-plus) | 2 | 0 | 0 | Pass | 2026-08-27 |
+| 69 | [kubeguardian](https://github.com/NotHarshhaa/kubeguardian) | 2 | 2 | 0 | Pass | 2026-10-16 |
+| 70 | [terraview](https://github.com/NotHarshhaa/terraview) | 2 | 0 | 0 | Pass | 2026-12-08 |
 | 71 | [slimify](https://github.com/NotHarshhaa/slimify) | 2 | 2 | 0 | Pass | 2026-08-20 |
 | 72 | [pipeline-forge](https://github.com/NotHarshhaa/pipeline-forge) | 1 | 1 | 0 | — | 2026-08-20 |
 | 73 | [shadcn-docs-nuxt-starter](https://github.com/NotHarshhaa/shadcn-docs-nuxt-starter) | 1 | 1 | 0 | — | 2025-05-31 |
@@ -112,8 +112,8 @@ Updates automatically every 6 hours via GitHub Actions.
 <details>
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/DevOps-Projects">DevOps-Projects</a></strong>
-  &nbsp;·&nbsp; ⭐ 5,718
-  &nbsp;·&nbsp; 🍴 5,072
+  &nbsp;·&nbsp; ⭐ 5,726
+  &nbsp;·&nbsp; 🍴 5,089
   &nbsp;·&nbsp; CI —
   <br><sub>🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, a...</sub>
 </summary>
@@ -140,7 +140,7 @@ Updates automatically every 6 hours via GitHub Actions.
 <details>
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/DevOps-Interview-Questions">DevOps-Interview-Questions</a></strong>
-  &nbsp;·&nbsp; ⭐ 1,346
+  &nbsp;·&nbsp; ⭐ 1,347
   &nbsp;·&nbsp; 🍴 969
   &nbsp;·&nbsp; CI —
   <br><sub>Collection of 2,200+ DevOps, SRE & Platform Engineering interview questions with in-depth answers covering CI/CD, GitOps, Cloud (AWS, Azu...</sub>
@@ -157,7 +157,7 @@ Updates automatically every 6 hours via GitHub Actions.
 | **Latest commit** | [DevOps-Interview: feat: Update Code of Conduct and Contributing Guidelines for clarity...](https://github.com/NotHarshhaa/DevOps-Interview-Questions/commit/5081cf61629271e8e723d655db2f58a41ba1f993) |
 | **Commit date** | `2026-08-28` |
 | **Author** | `NotHarshhaa` |
-| **Repo updated** | `2026-12-07` |
+| **Repo updated** | `2026-12-08` |
 | **License** | `No license` |
 | **Languages** | _None detected_ |
 | **Topics** | `aws-interview-questions` · `azure-interview-questions` · `cicd` · `cloud-computing` · `devops` · `devops-interview-questions` |
@@ -364,7 +364,7 @@ Updates automatically every 6 hours via GitHub Actions.
 <details>
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/AWS-Projects">AWS-Projects</a></strong>
-  &nbsp;·&nbsp; ⭐ 172
+  &nbsp;·&nbsp; ⭐ 173
   &nbsp;·&nbsp; 🍴 83
   &nbsp;·&nbsp; CI —
   <br><sub>Real-world AWS projects for aspiring cloud engineers — Beginner to Advanced. Covers AWS services, Infrastructure as Code, CI/CD, containe...</sub>
@@ -381,7 +381,7 @@ Updates automatically every 6 hours via GitHub Actions.
 | **Latest commit** | [AWS: AWS-Project-04 detailing on Serverless Bulk Email Notification & Dispatch System](https://github.com/NotHarshhaa/AWS-Projects/commit/bb21262eef476b6ab4430e0997e26f1e6392e07a) |
 | **Commit date** | `2026-09-29` |
 | **Author** | `NotHarshhaa` |
-| **Repo updated** | `2026-12-07` |
+| **Repo updated** | `2026-12-08` |
 | **License** | `No license` |
 | **Languages** | `Python` · `HTML` |
 | **Topics** | `aws` · `aws-apigateway` · `aws-cli` · `aws-cloud` · `aws-cloudformation` · `aws-ec2` |
@@ -966,8 +966,8 @@ Updates automatically every 6 hours via GitHub Actions.
 
 | | |
 |---|---|
-| **Latest commit** | [chore: update repository status [skip ci]](https://github.com/NotHarshhaa/github-repo-status-tracker/commit/0a007f0240bb41faa69e0ef4c60b13c2fccc4ad2) |
-| **Commit date** | `2026-12-07` |
+| **Latest commit** | [chore: update repository status [skip ci]](https://github.com/NotHarshhaa/github-repo-status-tracker/commit/5065d67b438979c392721fd72398e83e9c0340dc) |
+| **Commit date** | `2026-12-08` |
 | **Author** | `NotHarshhaa` |
 | **Repo updated** | `2026-11-17` |
 | **License** | `MIT License` |
@@ -1022,8 +1022,8 @@ Updates automatically every 6 hours via GitHub Actions.
 
 | | |
 |---|---|
-| **Latest commit** | [cv: feat: enhance layout and functionality across multiple components](https://github.com/NotHarshhaa/cv-portfolio/commit/7897add5ad7609c6a6b6c99f25fefc68605c73ec) |
-| **Commit date** | `2026-11-28` |
+| **Latest commit** | [cv: feat: enhance styling and functionality across components](https://github.com/NotHarshhaa/cv-portfolio/commit/6431c63087789dcc5b91a44c7d6acbce8f647934) |
+| **Commit date** | `2026-12-08` |
 | **Author** | `NotHarshhaa` |
 | **Repo updated** | `2026-10-29` |
 | **License** | `MIT License` |
@@ -1078,8 +1078,8 @@ Updates automatically every 6 hours via GitHub Actions.
 
 | | |
 |---|---|
-| **Latest commit** | [link: feat: update site manifest and enhance HomePage functionality](https://github.com/NotHarshhaa/links-portfolio/commit/1e2bc4cab7f35d1b33f09fdce97f715d293d674d) |
-| **Commit date** | `2026-11-28` |
+| **Latest commit** | [link: feat: enhance global styles and layout components for improved usability](https://github.com/NotHarshhaa/links-portfolio/commit/f9984a921d81f82173ced325b50b9d243d126817) |
+| **Commit date** | `2026-12-08` |
 | **Author** | `NotHarshhaa` |
 | **Repo updated** | `2026-10-29` |
 | **License** | `MIT License` |
@@ -1442,8 +1442,8 @@ Updates automatically every 6 hours via GitHub Actions.
 
 | | |
 |---|---|
-| **Latest commit** | [portfolio: feat: update site manifest and enhance client layout with motion improvements](https://github.com/NotHarshhaa/personal-portfolio/commit/1492bd00156bdf57f277e382ff157c68db75ea3d) |
-| **Commit date** | `2026-11-28` |
+| **Latest commit** | [portfolio: style: enhance global styles and typography across components](https://github.com/NotHarshhaa/personal-portfolio/commit/66448ff8eccbd054280583623c328a080dc69e9a) |
+| **Commit date** | `2026-12-08` |
 | **Author** | `NotHarshhaa` |
 | **Repo updated** | `2026-11-12` |
 | **License** | `MIT License` |
@@ -1872,34 +1872,6 @@ Updates automatically every 6 hours via GitHub Actions.
 
 </details>
 
-<!-- repo:terraview -->
-<details>
-<summary>
-  <strong><a href="https://github.com/NotHarshhaa/terraview">terraview</a></strong>
-  &nbsp;·&nbsp; ⭐ 3
-  &nbsp;·&nbsp; 🍴 0
-  &nbsp;·&nbsp; CI Pass
-  <br><sub>A lightweight, self-hostable, git-native web UI you just drop into any Terraform repo that shows a live resource status grid (created / a...</sub>
-</summary>
-<br>
-
-![Stars](https://img.shields.io/github/stars/NotHarshhaa/terraview?style=flat-square)
-![Forks](https://img.shields.io/github/forks/NotHarshhaa/terraview?style=flat-square)
-![Issues](https://img.shields.io/github/issues/NotHarshhaa/terraview?style=flat-square)
-![Last Commit](https://img.shields.io/github/last-commit/NotHarshhaa/terraview?style=flat-square)
-
-| | |
-|---|---|
-| **Latest commit** | [terraview: Update resource filtering and testing capabilities](https://github.com/NotHarshhaa/terraview/commit/5a8d975a7340da923b8c2bfe6e82c2a4c0bf768f) |
-| **Commit date** | `2026-08-01` |
-| **Author** | `NotHarshhaa` |
-| **Repo updated** | `2026-11-07` |
-| **License** | `Apache License 2.0` |
-| **Languages** | `TypeScript` · `Go` · `CSS` · `Dockerfile` · `Makefile` |
-| **Topics** | _None_ |
-
-</details>
-
 <!-- repo:devops-agent-kit -->
 <details>
 <summary>
@@ -1946,8 +1918,8 @@ Updates automatically every 6 hours via GitHub Actions.
 
 | | |
 |---|---|
-| **Latest commit** | [blog: add banner image support for posts and enhance related components](https://github.com/NotHarshhaa/personal-blog/commit/5f31ad759aa3af33dfedb51688ba0912259b5dc7) |
-| **Commit date** | `2026-12-04` |
+| **Latest commit** | [blog: enhance typography and styling consistency across components](https://github.com/NotHarshhaa/personal-blog/commit/9f59f913638a9229b0a42f52ab9a025f0c9716ed) |
+| **Commit date** | `2026-12-08` |
 | **Author** | `NotHarshhaa` |
 | **Repo updated** | `2026-10-29` |
 | **License** | `MIT License` |
@@ -2065,6 +2037,34 @@ Updates automatically every 6 hours via GitHub Actions.
 | **License** | `MIT License` |
 | **Languages** | `Go` · `Shell` · `Go Template` · `Makefile` · `Dockerfile` |
 | **Topics** | `kubeguard` · `kubeguardian` · `kubernetes` · `kubernetes-cluster` · `kubernetes-monitoring` |
+
+</details>
+
+<!-- repo:terraview -->
+<details>
+<summary>
+  <strong><a href="https://github.com/NotHarshhaa/terraview">terraview</a></strong>
+  &nbsp;·&nbsp; ⭐ 2
+  &nbsp;·&nbsp; 🍴 0
+  &nbsp;·&nbsp; CI Pass
+  <br><sub>A lightweight, self-hostable, git-native web UI you just drop into any Terraform repo that shows a live resource status grid (created / a...</sub>
+</summary>
+<br>
+
+![Stars](https://img.shields.io/github/stars/NotHarshhaa/terraview?style=flat-square)
+![Forks](https://img.shields.io/github/forks/NotHarshhaa/terraview?style=flat-square)
+![Issues](https://img.shields.io/github/issues/NotHarshhaa/terraview?style=flat-square)
+![Last Commit](https://img.shields.io/github/last-commit/NotHarshhaa/terraview?style=flat-square)
+
+| | |
+|---|---|
+| **Latest commit** | [terraview: Update resource filtering and testing capabilities](https://github.com/NotHarshhaa/terraview/commit/5a8d975a7340da923b8c2bfe6e82c2a4c0bf768f) |
+| **Commit date** | `2026-08-01` |
+| **Author** | `NotHarshhaa` |
+| **Repo updated** | `2026-12-08` |
+| **License** | `Apache License 2.0` |
+| **Languages** | `TypeScript` · `Go` · `CSS` · `Dockerfile` · `Makefile` |
+| **Topics** | _None_ |
 
 </details>
 

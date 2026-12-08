@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5718,
-    "forks": 5072,
+    "stars": 5726,
+    "forks": 5089,
     "issues": 30,
-    "lastUpdated": "2026-12-08T01:22:10Z",
+    "lastUpdated": "2026-12-08T16:05:05Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -54,10 +54,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Interview-Questions",
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
-    "stars": 1346,
+    "stars": 1347,
     "forks": 969,
     "issues": 4,
-    "lastUpdated": "2026-12-07T19:03:12Z",
+    "lastUpdated": "2026-12-08T15:37:45Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
   },
   {
@@ -222,10 +222,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/AWS-Projects",
       "href": "https://github.com/NotHarshhaa/AWS-Projects"
     },
-    "stars": 172,
+    "stars": 173,
     "forks": 83,
     "issues": 0,
-    "lastUpdated": "2026-12-07T16:39:31Z",
+    "lastUpdated": "2026-12-08T04:23:53Z",
     "lastCommit": "bb21262eef476b6ab4430e0997e26f1e6392e07a"
   },
   {
@@ -652,7 +652,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-11-17T03:46:42Z",
-    "lastCommit": "0a007f0240bb41faa69e0ef4c60b13c2fccc4ad2"
+    "lastCommit": "5065d67b438979c392721fd72398e83e9c0340dc"
   },
   {
     "title": "Deployment of super  Mario on  Kubernetes using terraform",
@@ -694,7 +694,7 @@ export const PROJECTS: Project[] = [
     "forks": 12,
     "issues": 0,
     "lastUpdated": "2026-10-29T16:04:36Z",
-    "lastCommit": "7897add5ad7609c6a6b6c99f25fefc68605c73ec"
+    "lastCommit": "6431c63087789dcc5b91a44c7d6acbce8f647934"
   },
   {
     "title": "Tf ecr ecs gh deploy",
@@ -736,7 +736,7 @@ export const PROJECTS: Project[] = [
     "forks": 9,
     "issues": 0,
     "lastUpdated": "2026-10-29T15:09:26Z",
-    "lastCommit": "1e2bc4cab7f35d1b33f09fdce97f715d293d674d"
+    "lastCommit": "f9984a921d81f82173ced325b50b9d243d126817"
   },
   {
     "title": "Jenkins  Terraform  A W S  Infra",
@@ -999,7 +999,7 @@ export const PROJECTS: Project[] = [
     "forks": 7,
     "issues": 0,
     "lastUpdated": "2026-11-12T11:18:54Z",
-    "lastCommit": "1492bd00156bdf57f277e382ff157c68db75ea3d"
+    "lastCommit": "66448ff8eccbd054280583623c328a080dc69e9a"
   },
   {
     "title": "Devops mcp",
@@ -1290,26 +1290,6 @@ export const PROJECTS: Project[] = [
     "lastCommit": "9653fc237f4e1b472f15309d09bb46126e52ea97"
   },
   {
-    "title": "Terraview",
-    "techStack": [
-      "TypeScript",
-      "Go",
-      "CSS",
-      "Dockerfile",
-      "Makefile"
-    ],
-    "description": "A lightweight, self-hostable, git-native web UI you just drop into any Terraform repo that shows a live resource status grid (created / active / inactive / not yet provisioned) — categorized by ser...",
-    "link": {
-      "label": "github.com/terraview",
-      "href": "https://github.com/NotHarshhaa/terraview"
-    },
-    "stars": 3,
-    "forks": 0,
-    "issues": 0,
-    "lastUpdated": "2026-11-07T11:43:05Z",
-    "lastCommit": "5a8d975a7340da923b8c2bfe6e82c2a4c0bf768f"
-  },
-  {
     "title": "Devops agent kit",
     "techStack": [
       "Python",
@@ -1346,7 +1326,7 @@ export const PROJECTS: Project[] = [
     "forks": 4,
     "issues": 0,
     "lastUpdated": "2026-10-29T17:47:46Z",
-    "lastCommit": "5f31ad759aa3af33dfedb51688ba0912259b5dc7"
+    "lastCommit": "9f59f913638a9229b0a42f52ab9a025f0c9716ed"
   },
   {
     "title": "Internal developer platform cli",
@@ -1428,6 +1408,26 @@ export const PROJECTS: Project[] = [
     "issues": 0,
     "lastUpdated": "2026-10-16T05:59:40Z",
     "lastCommit": "dca4f7d86d5a3c5589fb9e3a09ee4fdf4fedcbac"
+  },
+  {
+    "title": "Terraview",
+    "techStack": [
+      "TypeScript",
+      "Go",
+      "CSS",
+      "Dockerfile",
+      "Makefile"
+    ],
+    "description": "A lightweight, self-hostable, git-native web UI you just drop into any Terraform repo that shows a live resource status grid (created / active / inactive / not yet provisioned) — categorized by ser...",
+    "link": {
+      "label": "github.com/terraview",
+      "href": "https://github.com/NotHarshhaa/terraview"
+    },
+    "stars": 2,
+    "forks": 0,
+    "issues": 0,
+    "lastUpdated": "2026-12-08T12:18:17Z",
+    "lastCommit": "5a8d975a7340da923b8c2bfe6e82c2a4c0bf768f"
   },
   {
     "title": "Slimify",
