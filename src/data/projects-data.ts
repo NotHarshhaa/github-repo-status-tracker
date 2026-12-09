@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5729,
-    "forks": 5091,
+    "stars": 5735,
+    "forks": 5097,
     "issues": 30,
-    "lastUpdated": "2026-12-09T02:45:52Z",
+    "lastUpdated": "2026-12-09T10:28:41Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -55,7 +55,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
     "stars": 1349,
-    "forks": 970,
+    "forks": 969,
     "issues": 4,
     "lastUpdated": "2026-12-08T21:44:08Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
@@ -96,10 +96,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/kubernetes-learning-path",
       "href": "https://github.com/NotHarshhaa/kubernetes-learning-path"
     },
-    "stars": 654,
+    "stars": 655,
     "forks": 238,
     "issues": 4,
-    "lastUpdated": "2026-12-06T05:16:21Z",
+    "lastUpdated": "2026-12-09T06:21:29Z",
     "lastCommit": "734c2cf7233dcca42bbb66203b764f4a462e00dd"
   },
   {
@@ -243,10 +243,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/Certified_Kubernetes_Administrator",
       "href": "https://github.com/NotHarshhaa/Certified_Kubernetes_Administrator"
     },
-    "stars": 166,
+    "stars": 167,
     "forks": 125,
     "issues": 0,
-    "lastUpdated": "2026-12-05T00:46:33Z",
+    "lastUpdated": "2026-12-09T15:25:56Z",
     "lastCommit": "0a7687b7f90931b824ea425b8b9d2372c683cd2a"
   },
   {
@@ -652,7 +652,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-11-17T03:46:42Z",
-    "lastCommit": "eb2c961bf1a7aa04c233fb4cbb85f398ddcad083"
+    "lastCommit": "d25960d89e04fd45106afcac6c4ed875d5c6b15f"
   },
   {
     "title": "Deployment of super  Mario on  Kubernetes using terraform",
@@ -694,7 +694,7 @@ export const PROJECTS: Project[] = [
     "forks": 12,
     "issues": 0,
     "lastUpdated": "2026-10-29T16:04:36Z",
-    "lastCommit": "6431c63087789dcc5b91a44c7d6acbce8f647934"
+    "lastCommit": "0c7092c444b3d35324cf5ae90013dcb3bf12d9c3"
   },
   {
     "title": "Tf ecr ecs gh deploy",
@@ -1079,7 +1079,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/mlops-project-generator"
     },
     "stars": 5,
-    "forks": 2,
+    "forks": 3,
     "issues": 0,
     "lastUpdated": "2026-11-26T06:55:19Z",
     "lastCommit": "e740ecd845db39da345c9b0db937d0161c6701aa"
