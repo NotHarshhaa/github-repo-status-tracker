@@ -3,16 +3,16 @@
     "repo": "DevOps-Projects",
     "url": "https://github.com/NotHarshhaa/DevOps-Projects",
     "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
-    "last_updated": "2026-12-08",
+    "last_updated": "2026-12-09",
     "latest_commit": "https://github.com/NotHarshhaa/DevOps-Projects/commit/7482982bb88f59e1a1bd1d5e57600d69a1c48d2d",
     "commit_sha": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d",
     "commit_date": "2026-09-04",
     "commit_message": "DevOps: README: Update README to include new project",
     "author": "NotHarshhaa",
     "issues": 30,
-    "stars": 5726,
-    "forks": 5089,
-    "watchers": 5726,
+    "stars": 5729,
+    "forks": 5091,
+    "watchers": 5729,
     "ci_cd_status": "none",
     "languages": [
       "Java",
@@ -43,7 +43,7 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-08T16:05:05Z"
+    "raw_updated_at": "2026-12-09T02:45:52Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
@@ -56,9 +56,9 @@
     "commit_message": "DevOps-Interview: feat: Update Code of Conduct and Contributing Guidelines for clarity and inclusivity",
     "author": "NotHarshhaa",
     "issues": 4,
-    "stars": 1347,
-    "forks": 969,
-    "watchers": 1347,
+    "stars": 1349,
+    "forks": 970,
+    "watchers": 1349,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -76,7 +76,7 @@
       "interview-questions",
       "jenkins-interview"
     ],
-    "raw_updated_at": "2026-12-08T15:37:45Z"
+    "raw_updated_at": "2026-12-08T21:44:08Z"
   },
   {
     "repo": "into-the-devops",
@@ -359,7 +359,7 @@
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 166,
-    "forks": 124,
+    "forks": 125,
     "watchers": 166,
     "ci_cd_status": "none",
     "languages": [],
@@ -973,8 +973,8 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-11-17",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/5065d67b438979c392721fd72398e83e9c0340dc",
-    "commit_sha": "5065d67b438979c392721fd72398e83e9c0340dc",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/eb2c961bf1a7aa04c233fb4cbb85f398ddcad083",
+    "commit_sha": "eb2c961bf1a7aa04c233fb4cbb85f398ddcad083",
     "commit_date": "2026-12-08",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
