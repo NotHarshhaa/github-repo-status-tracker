@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5735,
-    "forks": 5097,
+    "stars": 5737,
+    "forks": 5102,
     "issues": 30,
-    "lastUpdated": "2026-12-09T10:28:41Z",
+    "lastUpdated": "2026-12-10T10:27:50Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -54,10 +54,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Interview-Questions",
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
-    "stars": 1349,
-    "forks": 969,
+    "stars": 1352,
+    "forks": 970,
     "issues": 4,
-    "lastUpdated": "2026-12-08T21:44:08Z",
+    "lastUpdated": "2026-12-10T12:24:45Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
   },
   {
@@ -75,10 +75,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/into-the-devops",
       "href": "https://github.com/NotHarshhaa/into-the-devops"
     },
-    "stars": 929,
+    "stars": 930,
     "forks": 546,
     "issues": 0,
-    "lastUpdated": "2026-12-07T16:43:55Z",
+    "lastUpdated": "2026-12-10T11:41:36Z",
     "lastCommit": "1fef40a47764021ca15eb1e227502a6e64787176"
   },
   {
@@ -139,7 +139,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/devops-cheatsheet"
     },
     "stars": 383,
-    "forks": 279,
+    "forks": 280,
     "issues": 3,
     "lastUpdated": "2026-12-04T23:03:38Z",
     "lastCommit": "e1b590dcb0ce24988a5446f4c3b727f5b3b9d2d0"
@@ -180,10 +180,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/Kubernetes",
       "href": "https://github.com/NotHarshhaa/Kubernetes"
     },
-    "stars": 212,
+    "stars": 213,
     "forks": 213,
     "issues": 0,
-    "lastUpdated": "2026-12-05T17:35:16Z",
+    "lastUpdated": "2026-12-10T13:20:26Z",
     "lastCommit": "45b236f64db0c06a4c4b395111a50f6330a43b58"
   },
   {
@@ -652,7 +652,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-11-17T03:46:42Z",
-    "lastCommit": "d25960d89e04fd45106afcac6c4ed875d5c6b15f"
+    "lastCommit": "fce013cd2059aca1f4bb0dc04b728d72ee2142e8"
   },
   {
     "title": "Deployment of super  Mario on  Kubernetes using terraform",
@@ -694,7 +694,7 @@ export const PROJECTS: Project[] = [
     "forks": 12,
     "issues": 0,
     "lastUpdated": "2026-10-29T16:04:36Z",
-    "lastCommit": "0c7092c444b3d35324cf5ae90013dcb3bf12d9c3"
+    "lastCommit": "c28b07aa9cd9dd243beb3b4ea4ee71f6d797cd6e"
   },
   {
     "title": "Tf ecr ecs gh deploy",
@@ -999,7 +999,7 @@ export const PROJECTS: Project[] = [
     "forks": 7,
     "issues": 0,
     "lastUpdated": "2026-11-12T11:18:54Z",
-    "lastCommit": "66448ff8eccbd054280583623c328a080dc69e9a"
+    "lastCommit": "3a77919092c4011e0d3753e10360c109aeeb400b"
   },
   {
     "title": "Devops mcp",
@@ -1266,7 +1266,7 @@ export const PROJECTS: Project[] = [
     "forks": 3,
     "issues": 0,
     "lastUpdated": "2026-09-14T18:12:41Z",
-    "lastCommit": "f367a1c6d6a5f9af5978c0c87fd54e4076c721b9"
+    "lastCommit": "19fb3c839736a1798ce1dadec5347d099a233f14"
   },
   {
     "title": "Mlflow k8s operator",
