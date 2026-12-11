@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5737,
-    "forks": 5102,
+    "stars": 5742,
+    "forks": 5104,
     "issues": 30,
-    "lastUpdated": "2026-12-10T10:27:50Z",
+    "lastUpdated": "2026-12-11T09:00:08Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -55,7 +55,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
     "stars": 1352,
-    "forks": 970,
+    "forks": 972,
     "issues": 4,
     "lastUpdated": "2026-12-10T12:24:45Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
@@ -371,7 +371,7 @@ export const PROJECTS: Project[] = [
     },
     "stars": 63,
     "forks": 54,
-    "issues": 2,
+    "issues": 3,
     "lastUpdated": "2026-12-05T00:58:40Z",
     "lastCommit": "14db0e6188e73851faa51989b4a9066cac605dd8"
   },
@@ -593,7 +593,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/Zomato-Clone"
     },
     "stars": 17,
-    "forks": 89,
+    "forks": 90,
     "issues": 2,
     "lastUpdated": "2026-09-04T05:47:24Z",
     "lastCommit": "823466a188d4853ca15308d6194a49d04582b685"
@@ -652,7 +652,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-11-17T03:46:42Z",
-    "lastCommit": "fce013cd2059aca1f4bb0dc04b728d72ee2142e8"
+    "lastCommit": "6701f7b3521249b229c400a34a91581dc5afbff3"
   },
   {
     "title": "Deployment of super  Mario on  Kubernetes using terraform",
