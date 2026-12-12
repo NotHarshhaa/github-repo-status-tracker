@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5747,
-    "forks": 5112,
+    "stars": 5749,
+    "forks": 5114,
     "issues": 30,
-    "lastUpdated": "2026-12-12T02:43:21Z",
+    "lastUpdated": "2026-12-12T17:13:59Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -54,10 +54,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Interview-Questions",
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
-    "stars": 1354,
-    "forks": 973,
+    "stars": 1357,
+    "forks": 975,
     "issues": 4,
-    "lastUpdated": "2026-12-11T16:48:55Z",
+    "lastUpdated": "2026-12-12T14:47:44Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
   },
   {
@@ -97,7 +97,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/kubernetes-learning-path"
     },
     "stars": 655,
-    "forks": 238,
+    "forks": 237,
     "issues": 4,
     "lastUpdated": "2026-12-09T06:21:29Z",
     "lastCommit": "734c2cf7233dcca42bbb66203b764f4a462e00dd"
@@ -117,10 +117,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/kubernetes-projects-learning",
       "href": "https://github.com/NotHarshhaa/kubernetes-projects-learning"
     },
-    "stars": 543,
-    "forks": 408,
+    "stars": 544,
+    "forks": 410,
     "issues": 1,
-    "lastUpdated": "2026-11-29T13:08:35Z",
+    "lastUpdated": "2026-12-12T12:48:33Z",
     "lastCommit": "b41f9b2c64f34c6dfa81db03b0997a21f9ec10e6"
   },
   {
@@ -223,7 +223,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/AWS-Projects"
     },
     "stars": 173,
-    "forks": 83,
+    "forks": 84,
     "issues": 0,
     "lastUpdated": "2026-12-08T04:23:53Z",
     "lastCommit": "bb21262eef476b6ab4430e0997e26f1e6392e07a"
@@ -348,10 +348,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Tool-Installer",
       "href": "https://github.com/NotHarshhaa/DevOps-Tool-Installer"
     },
-    "stars": 66,
+    "stars": 65,
     "forks": 70,
     "issues": 0,
-    "lastUpdated": "2026-11-24T07:51:15Z",
+    "lastUpdated": "2026-12-12T06:07:24Z",
     "lastCommit": "e958464ecacb0bde6d3741faa37a9071c74fc486"
   },
   {
@@ -408,7 +408,7 @@ export const PROJECTS: Project[] = [
     "forks": 23,
     "issues": 0,
     "lastUpdated": "2026-12-07T11:50:02Z",
-    "lastCommit": "67146db7b3557c2996849b856b238eeed1fac1b1"
+    "lastCommit": "b1938ce1844be7fbfc935a0970f736374ee07fab"
   },
   {
     "title": "Cloud  Native  Dev Ops  Project",
@@ -652,7 +652,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-11-17T03:46:42Z",
-    "lastCommit": "7efadb094aa7ea9cd1c0de29dcb5a60374b3ec48"
+    "lastCommit": "8a2a59620e6721677c17ea4b72805325a8afca98"
   },
   {
     "title": "Deployment of super  Mario on  Kubernetes using terraform",
@@ -694,7 +694,7 @@ export const PROJECTS: Project[] = [
     "forks": 12,
     "issues": 0,
     "lastUpdated": "2026-10-29T16:04:36Z",
-    "lastCommit": "c28b07aa9cd9dd243beb3b4ea4ee71f6d797cd6e"
+    "lastCommit": "7ff1572f22dd028dcc9e581f8e05a38363c1e446"
   },
   {
     "title": "Tf ecr ecs gh deploy",
@@ -736,7 +736,7 @@ export const PROJECTS: Project[] = [
     "forks": 9,
     "issues": 0,
     "lastUpdated": "2026-10-29T15:09:26Z",
-    "lastCommit": "f9984a921d81f82173ced325b50b9d243d126817"
+    "lastCommit": "4e1dc8c1678add9d280f4253b9b8661d541a8f78"
   },
   {
     "title": "Jenkins  Terraform  A W S  Infra",
@@ -999,7 +999,7 @@ export const PROJECTS: Project[] = [
     "forks": 7,
     "issues": 0,
     "lastUpdated": "2026-11-12T11:18:54Z",
-    "lastCommit": "3a77919092c4011e0d3753e10360c109aeeb400b"
+    "lastCommit": "1d2c099f93c0ffdec6f595f9d1b147287a6811ec"
   },
   {
     "title": "Devops mcp",
@@ -1079,7 +1079,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/mlops-project-generator"
     },
     "stars": 5,
-    "forks": 3,
+    "forks": 2,
     "issues": 0,
     "lastUpdated": "2026-11-26T06:55:19Z",
     "lastCommit": "e740ecd845db39da345c9b0db937d0161c6701aa"
@@ -1326,7 +1326,7 @@ export const PROJECTS: Project[] = [
     "forks": 4,
     "issues": 0,
     "lastUpdated": "2026-10-29T17:47:46Z",
-    "lastCommit": "9f59f913638a9229b0a42f52ab9a025f0c9716ed"
+    "lastCommit": "573ecbd3cf218928d83ecdad08695228607b5a7e"
   },
   {
     "title": "Internal developer platform cli",
