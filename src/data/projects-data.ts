@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5749,
-    "forks": 5114,
+    "stars": 5750,
+    "forks": 5116,
     "issues": 30,
-    "lastUpdated": "2026-12-12T17:13:59Z",
+    "lastUpdated": "2026-12-12T23:54:20Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -55,7 +55,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
     "stars": 1357,
-    "forks": 975,
+    "forks": 977,
     "issues": 4,
     "lastUpdated": "2026-12-12T14:47:44Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
@@ -75,10 +75,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/into-the-devops",
       "href": "https://github.com/NotHarshhaa/into-the-devops"
     },
-    "stars": 930,
+    "stars": 931,
     "forks": 546,
     "issues": 0,
-    "lastUpdated": "2026-12-10T11:41:36Z",
+    "lastUpdated": "2026-12-13T10:41:28Z",
     "lastCommit": "1fef40a47764021ca15eb1e227502a6e64787176"
   },
   {
@@ -96,10 +96,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/kubernetes-learning-path",
       "href": "https://github.com/NotHarshhaa/kubernetes-learning-path"
     },
-    "stars": 655,
+    "stars": 656,
     "forks": 237,
     "issues": 4,
-    "lastUpdated": "2026-12-09T06:21:29Z",
+    "lastUpdated": "2026-12-13T08:59:45Z",
     "lastCommit": "734c2cf7233dcca42bbb66203b764f4a462e00dd"
   },
   {
@@ -425,10 +425,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/Cloud-Native-DevOps-Project",
       "href": "https://github.com/NotHarshhaa/Cloud-Native-DevOps-Project"
     },
-    "stars": 38,
+    "stars": 39,
     "forks": 46,
     "issues": 0,
-    "lastUpdated": "2026-11-27T19:59:27Z",
+    "lastUpdated": "2026-12-13T12:11:22Z",
     "lastCommit": "ea965ee4cb61c67bf94f244fdb58081c56c2e0a3"
   },
   {
@@ -447,7 +447,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/From-Docker-to-Kubernetes"
     },
     "stars": 35,
-    "forks": 36,
+    "forks": 37,
     "issues": 2,
     "lastUpdated": "2026-11-30T12:41:46Z",
     "lastCommit": "80408e3d8f4838dfe2172a6d2ceab9e533c0680c"
@@ -508,10 +508,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/Learning-Prometheus",
       "href": "https://github.com/NotHarshhaa/Learning-Prometheus"
     },
-    "stars": 22,
+    "stars": 23,
     "forks": 43,
     "issues": 0,
-    "lastUpdated": "2026-07-16T17:33:32Z",
+    "lastUpdated": "2026-12-13T08:59:46Z",
     "lastCommit": "c79e4344f3531c08ab27ced74bfa2b018d8fe4e0"
   },
   {
@@ -652,7 +652,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-11-17T03:46:42Z",
-    "lastCommit": "8a2a59620e6721677c17ea4b72805325a8afca98"
+    "lastCommit": "e06ba0a6e16e4367b5fae531930dc80313e0f19a"
   },
   {
     "title": "Deployment of super  Mario on  Kubernetes using terraform",
@@ -694,7 +694,7 @@ export const PROJECTS: Project[] = [
     "forks": 12,
     "issues": 0,
     "lastUpdated": "2026-10-29T16:04:36Z",
-    "lastCommit": "7ff1572f22dd028dcc9e581f8e05a38363c1e446"
+    "lastCommit": "9060887f9e3c9dff6007cbaf55009676a8e12f15"
   },
   {
     "title": "Tf ecr ecs gh deploy",
@@ -736,7 +736,7 @@ export const PROJECTS: Project[] = [
     "forks": 9,
     "issues": 0,
     "lastUpdated": "2026-10-29T15:09:26Z",
-    "lastCommit": "4e1dc8c1678add9d280f4253b9b8661d541a8f78"
+    "lastCommit": "0f4377ab9ad768e9a1ea0661739b8c01aab3b421"
   },
   {
     "title": "Jenkins  Terraform  A W S  Infra",
@@ -999,7 +999,7 @@ export const PROJECTS: Project[] = [
     "forks": 7,
     "issues": 0,
     "lastUpdated": "2026-11-12T11:18:54Z",
-    "lastCommit": "1d2c099f93c0ffdec6f595f9d1b147287a6811ec"
+    "lastCommit": "e7d4495acf013d9cf95815f86d1948b0659f8be6"
   },
   {
     "title": "Devops mcp",
@@ -1326,7 +1326,7 @@ export const PROJECTS: Project[] = [
     "forks": 4,
     "issues": 0,
     "lastUpdated": "2026-10-29T17:47:46Z",
-    "lastCommit": "573ecbd3cf218928d83ecdad08695228607b5a7e"
+    "lastCommit": "73e73db520568d652c8188292e9a314604c738a7"
   },
   {
     "title": "Internal developer platform cli",
