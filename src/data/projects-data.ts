@@ -34,9 +34,9 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
     "stars": 5750,
-    "forks": 5116,
+    "forks": 5120,
     "issues": 30,
-    "lastUpdated": "2026-12-12T23:54:20Z",
+    "lastUpdated": "2026-12-14T02:46:36Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -54,10 +54,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Interview-Questions",
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
-    "stars": 1357,
-    "forks": 977,
+    "stars": 1358,
+    "forks": 979,
     "issues": 4,
-    "lastUpdated": "2026-12-12T14:47:44Z",
+    "lastUpdated": "2026-12-14T05:35:14Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
   },
   {
@@ -75,10 +75,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/into-the-devops",
       "href": "https://github.com/NotHarshhaa/into-the-devops"
     },
-    "stars": 931,
+    "stars": 930,
     "forks": 546,
     "issues": 0,
-    "lastUpdated": "2026-12-13T10:41:28Z",
+    "lastUpdated": "2026-12-13T19:23:59Z",
     "lastCommit": "1fef40a47764021ca15eb1e227502a6e64787176"
   },
   {
@@ -223,7 +223,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/AWS-Projects"
     },
     "stars": 173,
-    "forks": 84,
+    "forks": 85,
     "issues": 0,
     "lastUpdated": "2026-12-08T04:23:53Z",
     "lastCommit": "bb21262eef476b6ab4430e0997e26f1e6392e07a"
@@ -405,10 +405,10 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook"
     },
     "stars": 47,
-    "forks": 23,
+    "forks": 24,
     "issues": 0,
     "lastUpdated": "2026-12-07T11:50:02Z",
-    "lastCommit": "b1938ce1844be7fbfc935a0970f736374ee07fab"
+    "lastCommit": "3115a6b2f114b947edd277b083e09f2fbd6007c5"
   },
   {
     "title": "Cloud  Native  Dev Ops  Project",
@@ -652,7 +652,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-11-17T03:46:42Z",
-    "lastCommit": "e06ba0a6e16e4367b5fae531930dc80313e0f19a"
+    "lastCommit": "7d0df1021ced24af8a2d83dbabbb33cdf3fa55a6"
   },
   {
     "title": "Deployment of super  Mario on  Kubernetes using terraform",
