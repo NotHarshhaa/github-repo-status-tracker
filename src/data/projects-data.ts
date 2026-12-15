@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5750,
-    "forks": 5120,
+    "stars": 5754,
+    "forks": 5129,
     "issues": 30,
-    "lastUpdated": "2026-12-14T02:46:36Z",
+    "lastUpdated": "2026-12-15T08:54:10Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -54,10 +54,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Interview-Questions",
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
-    "stars": 1358,
-    "forks": 979,
+    "stars": 1359,
+    "forks": 982,
     "issues": 4,
-    "lastUpdated": "2026-12-14T05:35:14Z",
+    "lastUpdated": "2026-12-15T04:08:44Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
   },
   {
@@ -75,10 +75,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/into-the-devops",
       "href": "https://github.com/NotHarshhaa/into-the-devops"
     },
-    "stars": 930,
+    "stars": 931,
     "forks": 546,
     "issues": 0,
-    "lastUpdated": "2026-12-13T19:23:59Z",
+    "lastUpdated": "2026-12-15T08:53:28Z",
     "lastCommit": "1fef40a47764021ca15eb1e227502a6e64787176"
   },
   {
@@ -96,10 +96,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/kubernetes-learning-path",
       "href": "https://github.com/NotHarshhaa/kubernetes-learning-path"
     },
-    "stars": 656,
+    "stars": 657,
     "forks": 237,
     "issues": 4,
-    "lastUpdated": "2026-12-13T08:59:45Z",
+    "lastUpdated": "2026-12-15T08:53:47Z",
     "lastCommit": "734c2cf7233dcca42bbb66203b764f4a462e00dd"
   },
   {
@@ -117,10 +117,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/kubernetes-projects-learning",
       "href": "https://github.com/NotHarshhaa/kubernetes-projects-learning"
     },
-    "stars": 544,
-    "forks": 410,
+    "stars": 545,
+    "forks": 411,
     "issues": 1,
-    "lastUpdated": "2026-12-12T12:48:33Z",
+    "lastUpdated": "2026-12-15T04:09:30Z",
     "lastCommit": "b41f9b2c64f34c6dfa81db03b0997a21f9ec10e6"
   },
   {
@@ -139,7 +139,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/devops-cheatsheet"
     },
     "stars": 383,
-    "forks": 280,
+    "forks": 281,
     "issues": 3,
     "lastUpdated": "2026-12-04T23:03:38Z",
     "lastCommit": "e1b590dcb0ce24988a5446f4c3b727f5b3b9d2d0"
@@ -160,8 +160,8 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/devops-tools"
     },
     "stars": 250,
-    "forks": 167,
-    "issues": 7,
+    "forks": 168,
+    "issues": 8,
     "lastUpdated": "2026-11-26T11:52:36Z",
     "lastCommit": "4fb93a63c45c598d63c2cde701653f0fa6c7bc92"
   },
@@ -222,10 +222,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/AWS-Projects",
       "href": "https://github.com/NotHarshhaa/AWS-Projects"
     },
-    "stars": 173,
+    "stars": 174,
     "forks": 85,
     "issues": 0,
-    "lastUpdated": "2026-12-08T04:23:53Z",
+    "lastUpdated": "2026-12-14T17:30:02Z",
     "lastCommit": "bb21262eef476b6ab4430e0997e26f1e6392e07a"
   },
   {
@@ -408,7 +408,7 @@ export const PROJECTS: Project[] = [
     "forks": 24,
     "issues": 0,
     "lastUpdated": "2026-12-07T11:50:02Z",
-    "lastCommit": "3115a6b2f114b947edd277b083e09f2fbd6007c5"
+    "lastCommit": "152444202be535ccee5d6afd13843de4bfc66f42"
   },
   {
     "title": "Cloud  Native  Dev Ops  Project",
@@ -652,7 +652,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-11-17T03:46:42Z",
-    "lastCommit": "7d0df1021ced24af8a2d83dbabbb33cdf3fa55a6"
+    "lastCommit": "7fe20cd1546735549944ef9ea98e1f5cc77f149b"
   },
   {
     "title": "Deployment of super  Mario on  Kubernetes using terraform",
@@ -694,7 +694,7 @@ export const PROJECTS: Project[] = [
     "forks": 12,
     "issues": 0,
     "lastUpdated": "2026-10-29T16:04:36Z",
-    "lastCommit": "9060887f9e3c9dff6007cbaf55009676a8e12f15"
+    "lastCommit": "959c64cf0f0a3f4a648bd8e78ced4dd582e25261"
   },
   {
     "title": "Tf ecr ecs gh deploy",
@@ -736,7 +736,7 @@ export const PROJECTS: Project[] = [
     "forks": 9,
     "issues": 0,
     "lastUpdated": "2026-10-29T15:09:26Z",
-    "lastCommit": "0f4377ab9ad768e9a1ea0661739b8c01aab3b421"
+    "lastCommit": "a3cd56ab6d0a05524ed9f3b1a293be6d287196a2"
   },
   {
     "title": "Jenkins  Terraform  A W S  Infra",
@@ -1326,7 +1326,7 @@ export const PROJECTS: Project[] = [
     "forks": 4,
     "issues": 0,
     "lastUpdated": "2026-10-29T17:47:46Z",
-    "lastCommit": "73e73db520568d652c8188292e9a314604c738a7"
+    "lastCommit": "21e5d3c9cd5f79ae109ff5b2e767ad9f0fcf221f"
   },
   {
     "title": "Internal developer platform cli",
