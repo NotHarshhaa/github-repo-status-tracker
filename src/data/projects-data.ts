@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5757,
-    "forks": 5132,
+    "stars": 5759,
+    "forks": 5134,
     "issues": 30,
-    "lastUpdated": "2026-12-16T03:35:00Z",
+    "lastUpdated": "2026-12-16T16:49:48Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -54,10 +54,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Interview-Questions",
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
-    "stars": 1361,
+    "stars": 1362,
     "forks": 983,
     "issues": 4,
-    "lastUpdated": "2026-12-15T14:43:14Z",
+    "lastUpdated": "2026-12-16T09:00:58Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
   },
   {
@@ -159,10 +159,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/devops-tools",
       "href": "https://github.com/NotHarshhaa/devops-tools"
     },
-    "stars": 250,
+    "stars": 251,
     "forks": 168,
     "issues": 8,
-    "lastUpdated": "2026-11-26T11:52:36Z",
+    "lastUpdated": "2026-12-16T09:53:13Z",
     "lastCommit": "4fb93a63c45c598d63c2cde701653f0fa6c7bc92"
   },
   {
@@ -371,7 +371,7 @@ export const PROJECTS: Project[] = [
     },
     "stars": 63,
     "forks": 54,
-    "issues": 3,
+    "issues": 4,
     "lastUpdated": "2026-12-05T00:58:40Z",
     "lastCommit": "14db0e6188e73851faa51989b4a9066cac605dd8"
   },
@@ -599,6 +599,26 @@ export const PROJECTS: Project[] = [
     "lastCommit": "823466a188d4853ca15308d6194a49d04582b685"
   },
   {
+    "title": "Github repo status tracker",
+    "techStack": [
+      "TypeScript",
+      "Python",
+      "Shell",
+      "JavaScript",
+      "CSS"
+    ],
+    "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in th...",
+    "link": {
+      "label": "github.com/github-repo-status-tracker",
+      "href": "https://github.com/NotHarshhaa/github-repo-status-tracker"
+    },
+    "stars": 16,
+    "forks": 20,
+    "issues": 0,
+    "lastUpdated": "2026-12-16T11:07:59Z",
+    "lastCommit": "04ef08b237a6cedaca1d9e1b4a2383494e7ce9dc"
+  },
+  {
     "title": "Devops project templates",
     "techStack": [
       "HCL",
@@ -633,26 +653,6 @@ export const PROJECTS: Project[] = [
     "issues": 9,
     "lastUpdated": "2026-12-05T06:30:03Z",
     "lastCommit": "d0a9a3bca984b55babd7750e7159faa4b61d2192"
-  },
-  {
-    "title": "Github repo status tracker",
-    "techStack": [
-      "TypeScript",
-      "Python",
-      "Shell",
-      "JavaScript",
-      "CSS"
-    ],
-    "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in th...",
-    "link": {
-      "label": "github.com/github-repo-status-tracker",
-      "href": "https://github.com/NotHarshhaa/github-repo-status-tracker"
-    },
-    "stars": 15,
-    "forks": 20,
-    "issues": 0,
-    "lastUpdated": "2026-11-17T03:46:42Z",
-    "lastCommit": "c30f41491152935a7facb920b58f667ce121173f"
   },
   {
     "title": "Deployment of super  Mario on  Kubernetes using terraform",

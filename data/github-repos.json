@@ -10,9 +10,9 @@
     "commit_message": "DevOps: README: Update README to include new project",
     "author": "NotHarshhaa",
     "issues": 30,
-    "stars": 5757,
-    "forks": 5132,
-    "watchers": 5757,
+    "stars": 5759,
+    "forks": 5134,
+    "watchers": 5759,
     "ci_cd_status": "none",
     "languages": [
       "Java",
@@ -43,22 +43,22 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-16T03:35:00Z"
+    "raw_updated_at": "2026-12-16T16:49:48Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
     "url": "https://github.com/NotHarshhaa/DevOps-Interview-Questions",
     "description": "Collection of 2,200+ DevOps, SRE & Platform Engineering interview questions with in-depth answers covering CI/CD, GitOps, Cloud (AWS, Azure, GCP), Kubernetes, Terraform, OpenTofu, Linux, Observability (OTel/Prometheus), Security, System Design & Incident Debugging. Perfect for all experience levels! 🌟🚀",
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-16",
     "latest_commit": "https://github.com/NotHarshhaa/DevOps-Interview-Questions/commit/5081cf61629271e8e723d655db2f58a41ba1f993",
     "commit_sha": "5081cf61629271e8e723d655db2f58a41ba1f993",
     "commit_date": "2026-08-28",
     "commit_message": "DevOps-Interview: feat: Update Code of Conduct and Contributing Guidelines for clarity and inclusivity",
     "author": "NotHarshhaa",
     "issues": 4,
-    "stars": 1361,
+    "stars": 1362,
     "forks": 983,
-    "watchers": 1361,
+    "watchers": 1362,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -76,7 +76,7 @@
       "interview-questions",
       "jenkins-interview"
     ],
-    "raw_updated_at": "2026-12-15T14:43:14Z"
+    "raw_updated_at": "2026-12-16T09:00:58Z"
   },
   {
     "repo": "into-the-devops",
@@ -220,16 +220,16 @@
     "repo": "devops-tools",
     "url": "https://github.com/NotHarshhaa/devops-tools",
     "description": "A comprehensive collection of essential DevOps tools for development, deployment, monitoring, automation, security, and more. Whether you're a beginner exploring DevOps or a seasoned engineer looking for the best tools, this repository has everything you need!",
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-16",
     "latest_commit": "https://github.com/NotHarshhaa/devops-tools/commit/4fb93a63c45c598d63c2cde701653f0fa6c7bc92",
     "commit_sha": "4fb93a63c45c598d63c2cde701653f0fa6c7bc92",
     "commit_date": "2026-11-02",
     "commit_message": "DevOps-Tools: Expand README with new tools and categories for enhanced resource coverage",
     "author": "NotHarshhaa",
     "issues": 8,
-    "stars": 250,
+    "stars": 251,
     "forks": 168,
-    "watchers": 250,
+    "watchers": 251,
     "ci_cd_status": "none",
     "languages": [
       "TypeScript",
@@ -246,7 +246,7 @@
       "devopstoolkit",
       "devopstools"
     ],
-    "raw_updated_at": "2026-11-26T11:52:36Z"
+    "raw_updated_at": "2026-12-16T09:53:13Z"
   },
   {
     "repo": "Kubernetes",
@@ -547,7 +547,7 @@
     "commit_date": "2026-11-09",
     "commit_message": "fix: potential fix for code scanning alert no. 129: Server-side request forgery",
     "author": "𝙃 𝘼 𝙍 𝙎 𝙃 𝙃 𝘼 𝘼",
-    "issues": 3,
+    "issues": 4,
     "stars": 63,
     "forks": 54,
     "watchers": 63,
@@ -921,6 +921,32 @@
     "raw_updated_at": "2026-09-04T05:47:24Z"
   },
   {
+    "repo": "github-repo-status-tracker",
+    "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
+    "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
+    "last_updated": "2026-12-16",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/04ef08b237a6cedaca1d9e1b4a2383494e7ce9dc",
+    "commit_sha": "04ef08b237a6cedaca1d9e1b4a2383494e7ce9dc",
+    "commit_date": "2026-12-16",
+    "commit_message": "chore: update repository status [skip ci]",
+    "author": "NotHarshhaa",
+    "issues": 0,
+    "stars": 16,
+    "forks": 20,
+    "watchers": 16,
+    "ci_cd_status": "none",
+    "languages": [
+      "TypeScript",
+      "Python",
+      "Shell",
+      "JavaScript",
+      "CSS"
+    ],
+    "license": "MIT License",
+    "topics": [],
+    "raw_updated_at": "2026-12-16T11:07:59Z"
+  },
+  {
     "repo": "devops-project-templates",
     "url": "https://github.com/NotHarshhaa/devops-project-templates",
     "description": "A collection of production-ready DevOps & Cloud project templates designed for DevOps Engineers, Cloud Engineers, and Platform Engineers.",
@@ -967,32 +993,6 @@
     "license": "No license",
     "topics": [],
     "raw_updated_at": "2026-12-05T06:30:03Z"
-  },
-  {
-    "repo": "github-repo-status-tracker",
-    "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
-    "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
-    "last_updated": "2026-11-17",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/c30f41491152935a7facb920b58f667ce121173f",
-    "commit_sha": "c30f41491152935a7facb920b58f667ce121173f",
-    "commit_date": "2026-12-15",
-    "commit_message": "chore: update repository status [skip ci]",
-    "author": "NotHarshhaa",
-    "issues": 0,
-    "stars": 15,
-    "forks": 20,
-    "watchers": 15,
-    "ci_cd_status": "none",
-    "languages": [
-      "TypeScript",
-      "Python",
-      "Shell",
-      "JavaScript",
-      "CSS"
-    ],
-    "license": "MIT License",
-    "topics": [],
-    "raw_updated_at": "2026-11-17T03:46:42Z"
   },
   {
     "repo": "Deployment-of-super-Mario-on-Kubernetes-using-terraform",
