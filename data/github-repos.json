@@ -11,7 +11,7 @@
     "author": "NotHarshhaa",
     "issues": 30,
     "stars": 5762,
-    "forks": 5139,
+    "forks": 5140,
     "watchers": 5762,
     "ci_cd_status": "none",
     "languages": [
@@ -49,16 +49,16 @@
     "repo": "DevOps-Interview-Questions",
     "url": "https://github.com/NotHarshhaa/DevOps-Interview-Questions",
     "description": "Collection of 2,200+ DevOps, SRE & Platform Engineering interview questions with in-depth answers covering CI/CD, GitOps, Cloud (AWS, Azure, GCP), Kubernetes, Terraform, OpenTofu, Linux, Observability (OTel/Prometheus), Security, System Design & Incident Debugging. Perfect for all experience levels! 🌟🚀",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-17",
     "latest_commit": "https://github.com/NotHarshhaa/DevOps-Interview-Questions/commit/5081cf61629271e8e723d655db2f58a41ba1f993",
     "commit_sha": "5081cf61629271e8e723d655db2f58a41ba1f993",
     "commit_date": "2026-08-28",
     "commit_message": "DevOps-Interview: feat: Update Code of Conduct and Contributing Guidelines for clarity and inclusivity",
     "author": "NotHarshhaa",
     "issues": 4,
-    "stars": 1362,
+    "stars": 1366,
     "forks": 983,
-    "watchers": 1362,
+    "watchers": 1366,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -76,22 +76,22 @@
       "interview-questions",
       "jenkins-interview"
     ],
-    "raw_updated_at": "2026-12-16T09:00:58Z"
+    "raw_updated_at": "2026-12-17T19:39:03Z"
   },
   {
     "repo": "into-the-devops",
     "url": "https://github.com/NotHarshhaa/into-the-devops",
     "description": "𝖫𝗂𝗇𝗎𝗑, 𝖩𝖾𝗇𝗄𝗂𝗇𝗌, 𝖠𝖶𝖲, 𝖲𝖱𝖤, 𝖯𝗋𝗈𝗆𝖾𝗍𝗁𝖾𝗎𝗌, 𝖣𝗈𝖼𝗄𝖾𝗋, 𝖯𝗒𝗍𝗁𝗈𝗇, 𝖠𝗇𝗌𝗂𝖻𝗅𝖾, 𝖦𝗂𝗍, 𝖪𝗎𝖻𝖾𝗋𝗇𝖾𝗍𝖾𝗌, 𝖳𝖾𝗋𝗋𝖺𝖿𝗈𝗋𝗆, 𝖮𝗉𝖾𝗇𝖲𝗍𝖺𝖼𝗄, 𝖲𝖰𝖫, 𝖭𝗈𝖲𝖰𝖫, 𝖠𝗓𝗎𝗋𝖾, 𝖦𝖢𝖯, 𝖣𝖭𝖲, 𝖤𝗅𝖺𝗌𝗍𝗂𝖼, 𝖭𝖾𝗍𝗐𝗈𝗋𝗄, 𝖵𝗂𝗋𝗍𝗎𝖺𝗅𝗂𝗓𝖺𝗍𝗂𝗈𝗇. 𝖣𝖾𝗏𝖮𝗉𝗌 𝖨𝗇𝗍𝖾𝗋𝗏𝗂𝖾𝗐 𝖰𝗎𝖾𝗌𝗍𝗂𝗈𝗇𝗌",
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-17",
     "latest_commit": "https://github.com/NotHarshhaa/into-the-devops/commit/1fef40a47764021ca15eb1e227502a6e64787176",
     "commit_sha": "1fef40a47764021ca15eb1e227502a6e64787176",
     "commit_date": "2025-06-22",
     "commit_message": "IntoTheDevOps: Enhance CI Script for Comprehensive Checks",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 931,
+    "stars": 932,
     "forks": 547,
-    "watchers": 931,
+    "watchers": 932,
     "ci_cd_status": "none",
     "languages": [
       "Python",
@@ -120,7 +120,7 @@
       "sre",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-15T08:53:28Z"
+    "raw_updated_at": "2026-12-17T13:19:21Z"
   },
   {
     "repo": "kubernetes-learning-path",
@@ -226,9 +226,9 @@
     "commit_date": "2026-11-02",
     "commit_message": "DevOps-Tools: Expand README with new tools and categories for enhanced resource coverage",
     "author": "NotHarshhaa",
-    "issues": 8,
+    "issues": 9,
     "stars": 251,
-    "forks": 168,
+    "forks": 169,
     "watchers": 251,
     "ci_cd_status": "none",
     "languages": [
@@ -282,16 +282,16 @@
     "repo": "DevOps_Setup-Installations",
     "url": "https://github.com/NotHarshhaa/DevOps_Setup-Installations",
     "description": "Comprehensive repository covering the installation and setup of essential DevOps and DevSecOps tools",
-    "last_updated": "2026-12-05",
+    "last_updated": "2026-12-17",
     "latest_commit": "https://github.com/NotHarshhaa/DevOps_Setup-Installations/commit/e44b1dde5f78d1687e8f804ffbe28eff73e2c4b3",
     "commit_sha": "e44b1dde5f78d1687e8f804ffbe28eff73e2c4b3",
     "commit_date": "2026-04-24",
     "commit_message": "DevOps-Guides: README: Update structure and content for improved navigation and clarity",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 198,
-    "forks": 211,
-    "watchers": 198,
+    "stars": 197,
+    "forks": 210,
+    "watchers": 197,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -310,7 +310,7 @@
       "tools-and-automation",
       "tools-installer"
     ],
-    "raw_updated_at": "2026-12-05T00:46:37Z"
+    "raw_updated_at": "2026-12-17T19:18:28Z"
   },
   {
     "repo": "AWS-Projects",
@@ -324,7 +324,7 @@
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 174,
-    "forks": 85,
+    "forks": 86,
     "watchers": 174,
     "ci_cd_status": "none",
     "languages": [
@@ -925,8 +925,8 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-12-16",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/abc39e1f453ca7894fbea4cdb60cabb93f3f3d50",
-    "commit_sha": "abc39e1f453ca7894fbea4cdb60cabb93f3f3d50",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/221df79159e1dd89fd7095e10aabb29dc33b4938",
+    "commit_sha": "221df79159e1dd89fd7095e10aabb29dc33b4938",
     "commit_date": "2026-12-17",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
@@ -1006,7 +1006,7 @@
     "author": "NotHarshhaa",
     "issues": 1,
     "stars": 14,
-    "forks": 37,
+    "forks": 38,
     "watchers": 14,
     "ci_cd_status": "none",
     "languages": [

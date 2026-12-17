@@ -34,7 +34,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
     "stars": 5762,
-    "forks": 5139,
+    "forks": 5140,
     "issues": 30,
     "lastUpdated": "2026-12-17T02:40:12Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
@@ -54,10 +54,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Interview-Questions",
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
-    "stars": 1362,
+    "stars": 1366,
     "forks": 983,
     "issues": 4,
-    "lastUpdated": "2026-12-16T09:00:58Z",
+    "lastUpdated": "2026-12-17T19:39:03Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
   },
   {
@@ -75,10 +75,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/into-the-devops",
       "href": "https://github.com/NotHarshhaa/into-the-devops"
     },
-    "stars": 931,
+    "stars": 932,
     "forks": 547,
     "issues": 0,
-    "lastUpdated": "2026-12-15T08:53:28Z",
+    "lastUpdated": "2026-12-17T13:19:21Z",
     "lastCommit": "1fef40a47764021ca15eb1e227502a6e64787176"
   },
   {
@@ -160,8 +160,8 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/devops-tools"
     },
     "stars": 251,
-    "forks": 168,
-    "issues": 8,
+    "forks": 169,
+    "issues": 9,
     "lastUpdated": "2026-12-16T09:53:13Z",
     "lastCommit": "4fb93a63c45c598d63c2cde701653f0fa6c7bc92"
   },
@@ -201,10 +201,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps_Setup-Installations",
       "href": "https://github.com/NotHarshhaa/DevOps_Setup-Installations"
     },
-    "stars": 198,
-    "forks": 211,
+    "stars": 197,
+    "forks": 210,
     "issues": 0,
-    "lastUpdated": "2026-12-05T00:46:37Z",
+    "lastUpdated": "2026-12-17T19:18:28Z",
     "lastCommit": "e44b1dde5f78d1687e8f804ffbe28eff73e2c4b3"
   },
   {
@@ -223,7 +223,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/AWS-Projects"
     },
     "stars": 174,
-    "forks": 85,
+    "forks": 86,
     "issues": 0,
     "lastUpdated": "2026-12-14T17:30:02Z",
     "lastCommit": "bb21262eef476b6ab4430e0997e26f1e6392e07a"
@@ -616,7 +616,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "abc39e1f453ca7894fbea4cdb60cabb93f3f3d50"
+    "lastCommit": "221df79159e1dd89fd7095e10aabb29dc33b4938"
   },
   {
     "title": "Devops project templates",
@@ -670,7 +670,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/Deployment-of-super-Mario-on-Kubernetes-using-terraform"
     },
     "stars": 14,
-    "forks": 37,
+    "forks": 38,
     "issues": 1,
     "lastUpdated": "2026-09-04T05:31:17Z",
     "lastCommit": "882896355b69b1f3a94deed097829db93756f1ae"
