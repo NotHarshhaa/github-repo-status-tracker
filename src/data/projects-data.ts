@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5760,
-    "forks": 5134,
+    "stars": 5762,
+    "forks": 5136,
     "issues": 30,
-    "lastUpdated": "2026-12-16T20:54:53Z",
+    "lastUpdated": "2026-12-17T02:40:12Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -243,10 +243,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/Certified_Kubernetes_Administrator",
       "href": "https://github.com/NotHarshhaa/Certified_Kubernetes_Administrator"
     },
-    "stars": 167,
+    "stars": 166,
     "forks": 125,
     "issues": 0,
-    "lastUpdated": "2026-12-09T15:25:56Z",
+    "lastUpdated": "2026-12-17T00:56:42Z",
     "lastCommit": "0a7687b7f90931b824ea425b8b9d2372c683cd2a"
   },
   {
@@ -616,7 +616,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "cf212de396a703895020a72d26466cf3b58c4cd0"
+    "lastCommit": "052656189e61f06c4d14406b4495d42a9794c514"
   },
   {
     "title": "Devops project templates",
