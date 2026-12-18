@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5762,
-    "forks": 5140,
+    "stars": 5764,
+    "forks": 5142,
     "issues": 30,
-    "lastUpdated": "2026-12-17T02:40:12Z",
+    "lastUpdated": "2026-12-18T08:05:57Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -55,7 +55,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
     "stars": 1366,
-    "forks": 983,
+    "forks": 984,
     "issues": 4,
     "lastUpdated": "2026-12-17T19:39:03Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
@@ -467,10 +467,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/AWS-DevOps_Real-Time_Deployment",
       "href": "https://github.com/NotHarshhaa/AWS-DevOps_Real-Time_Deployment"
     },
-    "stars": 33,
+    "stars": 34,
     "forks": 69,
     "issues": 0,
-    "lastUpdated": "2026-11-11T09:20:59Z",
+    "lastUpdated": "2026-12-18T10:27:11Z",
     "lastCommit": "8e46b103e4c3722786a9a042eb4c1c8e6a13a4a8"
   },
   {
@@ -616,7 +616,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "01c1e7aafe20e1b307d8d1aa0f8ac27a07ca1acb"
+    "lastCommit": "d44b9f98e191798edf40f1c45116718fa935365c"
   },
   {
     "title": "Devops project templates",
@@ -694,7 +694,7 @@ export const PROJECTS: Project[] = [
     "forks": 12,
     "issues": 0,
     "lastUpdated": "2026-10-29T16:04:36Z",
-    "lastCommit": "959c64cf0f0a3f4a648bd8e78ced4dd582e25261"
+    "lastCommit": "7e4da8f67eec7fa8e84276885cb0b2a3140039ff"
   },
   {
     "title": "Tf ecr ecs gh deploy",
@@ -736,7 +736,7 @@ export const PROJECTS: Project[] = [
     "forks": 9,
     "issues": 0,
     "lastUpdated": "2026-10-29T15:09:26Z",
-    "lastCommit": "a3cd56ab6d0a05524ed9f3b1a293be6d287196a2"
+    "lastCommit": "7c593bbe422420e5d4fb3e188db50056b500d9a8"
   },
   {
     "title": "Jenkins  Terraform  A W S  Infra",
@@ -999,7 +999,7 @@ export const PROJECTS: Project[] = [
     "forks": 7,
     "issues": 0,
     "lastUpdated": "2026-11-12T11:18:54Z",
-    "lastCommit": "e7d4495acf013d9cf95815f86d1948b0659f8be6"
+    "lastCommit": "c37eb7749579f94168ab4152d14b31ac6b38a640"
   },
   {
     "title": "Devops mcp",
@@ -1326,7 +1326,7 @@ export const PROJECTS: Project[] = [
     "forks": 4,
     "issues": 0,
     "lastUpdated": "2026-10-29T17:47:46Z",
-    "lastCommit": "21e5d3c9cd5f79ae109ff5b2e767ad9f0fcf221f"
+    "lastCommit": "b603cd9ed10bc603ed13e6ea91cbf6fad13c3ac4"
   },
   {
     "title": "Internal developer platform cli",
