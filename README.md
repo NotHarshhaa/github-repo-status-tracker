@@ -1,23 +1,23 @@
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-18%2012%3A14:55.086 UTC-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-18%2021%3A43:03.749 UTC-blue?style=flat-square)
 
 # GitHub Repository Status Tracker
 
 Live status dashboard for [@NotHarshhaa](https://github.com/NotHarshhaa) repositories.
 Updates automatically every 6 hours via GitHub Actions.
 
-**87** repositories tracked · **11,840** combined stars
+**87** repositories tracked · **11,844** combined stars
 
 ---
 
 <!-- START_REPO_STATUS -->
-> **87** repositories · **11,840** stars · **9,654** forks · **82** open issues
+> **87** repositories · **11,844** stars · **9,655** forks · **82** open issues
 
 ### Quick overview
 
 | # | Repository | Stars | Forks | Issues | CI | Updated |
 |:--:|------------|------:|------:|-------:|:--:|---------|
-| 1 | [DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) | 5,764 | 5,142 | 30 | — | 2026-12-18 |
-| 2 | [DevOps-Interview-Questions](https://github.com/NotHarshhaa/DevOps-Interview-Questions) | 1,366 | 984 | 4 | — | 2026-12-17 |
+| 1 | [DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) | 5,766 | 5,144 | 30 | — | 2026-12-18 |
+| 2 | [DevOps-Interview-Questions](https://github.com/NotHarshhaa/DevOps-Interview-Questions) | 1,366 | 983 | 4 | — | 2026-12-17 |
 | 3 | [into-the-devops](https://github.com/NotHarshhaa/into-the-devops) | 932 | 547 | 0 | — | 2026-12-17 |
 | 4 | [kubernetes-learning-path](https://github.com/NotHarshhaa/kubernetes-learning-path) | 657 | 237 | 4 | — | 2026-12-15 |
 | 5 | [kubernetes-projects-learning](https://github.com/NotHarshhaa/kubernetes-projects-learning) | 545 | 411 | 1 | — | 2026-12-15 |
@@ -35,7 +35,7 @@ Updates automatically every 6 hours via GitHub Actions.
 | 17 | [kubernetes-dashboard](https://github.com/NotHarshhaa/kubernetes-dashboard) | 63 | 54 | 4 | Pass | 2026-12-05 |
 | 18 | [aws-billing-alert-terraform](https://github.com/NotHarshhaa/aws-billing-alert-terraform) | 58 | 55 | 0 | — | 2026-12-05 |
 | 19 | [ai-platform-engineering-handbook](https://github.com/NotHarshhaa/ai-platform-engineering-handbook) | 47 | 24 | 0 | — | 2026-12-07 |
-| 20 | [Cloud-Native-DevOps-Project](https://github.com/NotHarshhaa/Cloud-Native-DevOps-Project) | 39 | 46 | 0 | — | 2026-12-13 |
+| 20 | [Cloud-Native-DevOps-Project](https://github.com/NotHarshhaa/Cloud-Native-DevOps-Project) | 40 | 46 | 0 | — | 2026-12-18 |
 | 21 | [From-Docker-to-Kubernetes](https://github.com/NotHarshhaa/From-Docker-to-Kubernetes) | 35 | 37 | 2 | — | 2026-11-30 |
 | 22 | [AWS-DevOps_Real-Time_Deployment](https://github.com/NotHarshhaa/AWS-DevOps_Real-Time_Deployment) | 34 | 69 | 0 | — | 2026-12-18 |
 | 23 | [devops-skills](https://github.com/NotHarshhaa/devops-skills) | 25 | 8 | 0 | Pass | 2026-12-05 |
@@ -52,7 +52,7 @@ Updates automatically every 6 hours via GitHub Actions.
 | 34 | [tf-ecr-ecs-gh-deploy](https://github.com/NotHarshhaa/tf-ecr-ecs-gh-deploy) | 11 | 25 | 0 | — | 2026-06-11 |
 | 35 | [links-portfolio](https://github.com/NotHarshhaa/links-portfolio) | 11 | 9 | 0 | — | 2026-10-29 |
 | 36 | [Jenkins-Terraform-AWS-Infra](https://github.com/NotHarshhaa/Jenkins-Terraform-AWS-Infra) | 10 | 26 | 0 | — | 2026-04-26 |
-| 37 | [devops-project-generator](https://github.com/NotHarshhaa/devops-project-generator) | 9 | 11 | 0 | — | 2026-11-26 |
+| 37 | [devops-project-generator](https://github.com/NotHarshhaa/devops-project-generator) | 10 | 11 | 0 | — | 2026-12-18 |
 | 38 | [azure-devops-zero-to-hero](https://github.com/NotHarshhaa/azure-devops-zero-to-hero) | 9 | 11 | 0 | — | 2026-10-28 |
 | 39 | [interviews.prodevopsguytech.com](https://github.com/NotHarshhaa/interviews.prodevopsguytech.com) | 8 | 4 | 0 | — | 2026-12-05 |
 | 40 | [aws-infra-generator](https://github.com/NotHarshhaa/aws-infra-generator) | 8 | 5 | 0 | — | 2026-11-11 |
@@ -112,8 +112,8 @@ Updates automatically every 6 hours via GitHub Actions.
 <details>
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/DevOps-Projects">DevOps-Projects</a></strong>
-  &nbsp;·&nbsp; ⭐ 5,764
-  &nbsp;·&nbsp; 🍴 5,142
+  &nbsp;·&nbsp; ⭐ 5,766
+  &nbsp;·&nbsp; 🍴 5,144
   &nbsp;·&nbsp; CI —
   <br><sub>🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, a...</sub>
 </summary>
@@ -141,7 +141,7 @@ Updates automatically every 6 hours via GitHub Actions.
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/DevOps-Interview-Questions">DevOps-Interview-Questions</a></strong>
   &nbsp;·&nbsp; ⭐ 1,366
-  &nbsp;·&nbsp; 🍴 984
+  &nbsp;·&nbsp; 🍴 983
   &nbsp;·&nbsp; CI —
   <br><sub>Collection of 2,200+ DevOps, SRE & Platform Engineering interview questions with in-depth answers covering CI/CD, GitOps, Cloud (AWS, Azu...</sub>
 </summary>
@@ -644,7 +644,7 @@ Updates automatically every 6 hours via GitHub Actions.
 <details>
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/Cloud-Native-DevOps-Project">Cloud-Native-DevOps-Project</a></strong>
-  &nbsp;·&nbsp; ⭐ 39
+  &nbsp;·&nbsp; ⭐ 40
   &nbsp;·&nbsp; 🍴 46
   &nbsp;·&nbsp; CI —
   <br><sub>Build & deploy a Cloud-Native Full-Stack Application using Terraform, Jenkins, Docker & Kubernetes – all on AWS! 💥</sub>
@@ -661,7 +661,7 @@ Updates automatically every 6 hours via GitHub Actions.
 | **Latest commit** | [cloud-native-project: README: Revise documentation and enhance Terraform configurations](https://github.com/NotHarshhaa/Cloud-Native-DevOps-Project/commit/ea965ee4cb61c67bf94f244fdb58081c56c2e0a3) |
 | **Commit date** | `2026-11-22` |
 | **Author** | `NotHarshhaa` |
-| **Repo updated** | `2026-12-13` |
+| **Repo updated** | `2026-12-18` |
 | **License** | `No license` |
 | **Languages** | `HCL` · `JavaScript` · `Shell` · `Dockerfile` |
 | **Topics** | `aws` · `aws-project` · `cloud-native` · `cloud-native-applications` · `db` · `devops` |
@@ -910,7 +910,7 @@ Updates automatically every 6 hours via GitHub Actions.
 
 | | |
 |---|---|
-| **Latest commit** | [chore: update repository status [skip ci]](https://github.com/NotHarshhaa/github-repo-status-tracker/commit/d44b9f98e191798edf40f1c45116718fa935365c) |
+| **Latest commit** | [chore: update repository status [skip ci]](https://github.com/NotHarshhaa/github-repo-status-tracker/commit/6ac1095f9d8c893b1aa69a01e9c630d570f03ffc) |
 | **Commit date** | `2026-12-18` |
 | **Author** | `NotHarshhaa` |
 | **Repo updated** | `2026-12-16` |
@@ -1120,7 +1120,7 @@ Updates automatically every 6 hours via GitHub Actions.
 <details>
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/devops-project-generator">devops-project-generator</a></strong>
-  &nbsp;·&nbsp; ⭐ 9
+  &nbsp;·&nbsp; ⭐ 10
   &nbsp;·&nbsp; 🍴 11
   &nbsp;·&nbsp; CI —
   <br><sub>A CLI & UI Tool that generates production-ready DevOps repositories based on user-selected options like CI/CD, infrastructure, deployment...</sub>
@@ -1137,7 +1137,7 @@ Updates automatically every 6 hours via GitHub Actions.
 | **Latest commit** | [devops-gen: Add new icons and manifest for enhanced branding and user experience](https://github.com/NotHarshhaa/devops-project-generator/commit/da9b3b007c801f0fddfdf9d89ec51dcd50f27925) |
 | **Commit date** | `2026-11-11` |
 | **Author** | `NotHarshhaa` |
-| **Repo updated** | `2026-11-26` |
+| **Repo updated** | `2026-12-18` |
 | **License** | `MIT License` |
 | **Languages** | `TypeScript` · `Python` · `Jinja` · `Shell` · `CSS` |
 | **Topics** | `devops` · `devops-gen` · `devops-project` · `devops-project-generator` · `project-gen` · `project-generator` |
@@ -1918,7 +1918,7 @@ Updates automatically every 6 hours via GitHub Actions.
 
 | | |
 |---|---|
-| **Latest commit** | [blog: enhance home page layout with latest article feature and topic classification](https://github.com/NotHarshhaa/personal-blog/commit/b603cd9ed10bc603ed13e6ea91cbf6fad13c3ac4) |
+| **Latest commit** | [blog: refine design system, editor components, and navigation UI](https://github.com/NotHarshhaa/personal-blog/commit/aa1b8782698235e5dfa690c33ddfdfae1d99dc2a) |
 | **Commit date** | `2026-12-18` |
 | **Author** | `NotHarshhaa` |
 | **Repo updated** | `2026-10-29` |

@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5764,
-    "forks": 5142,
+    "stars": 5766,
+    "forks": 5144,
     "issues": 30,
-    "lastUpdated": "2026-12-18T08:05:57Z",
+    "lastUpdated": "2026-12-18T16:07:03Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -55,7 +55,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
     "stars": 1366,
-    "forks": 984,
+    "forks": 983,
     "issues": 4,
     "lastUpdated": "2026-12-17T19:39:03Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
@@ -425,10 +425,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/Cloud-Native-DevOps-Project",
       "href": "https://github.com/NotHarshhaa/Cloud-Native-DevOps-Project"
     },
-    "stars": 39,
+    "stars": 40,
     "forks": 46,
     "issues": 0,
-    "lastUpdated": "2026-12-13T12:11:22Z",
+    "lastUpdated": "2026-12-18T15:49:42Z",
     "lastCommit": "ea965ee4cb61c67bf94f244fdb58081c56c2e0a3"
   },
   {
@@ -616,7 +616,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "d44b9f98e191798edf40f1c45116718fa935365c"
+    "lastCommit": "6ac1095f9d8c893b1aa69a01e9c630d570f03ffc"
   },
   {
     "title": "Devops project templates",
@@ -774,10 +774,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/devops-project-generator",
       "href": "https://github.com/NotHarshhaa/devops-project-generator"
     },
-    "stars": 9,
+    "stars": 10,
     "forks": 11,
     "issues": 0,
-    "lastUpdated": "2026-11-26T06:55:12Z",
+    "lastUpdated": "2026-12-18T16:06:59Z",
     "lastCommit": "da9b3b007c801f0fddfdf9d89ec51dcd50f27925"
   },
   {
@@ -1326,7 +1326,7 @@ export const PROJECTS: Project[] = [
     "forks": 4,
     "issues": 0,
     "lastUpdated": "2026-10-29T17:47:46Z",
-    "lastCommit": "b603cd9ed10bc603ed13e6ea91cbf6fad13c3ac4"
+    "lastCommit": "aa1b8782698235e5dfa690c33ddfdfae1d99dc2a"
   },
   {
     "title": "Internal developer platform cli",

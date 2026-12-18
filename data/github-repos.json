@@ -10,9 +10,9 @@
     "commit_message": "DevOps: README: Update README to include new project",
     "author": "NotHarshhaa",
     "issues": 30,
-    "stars": 5764,
-    "forks": 5142,
-    "watchers": 5764,
+    "stars": 5766,
+    "forks": 5144,
+    "watchers": 5766,
     "ci_cd_status": "none",
     "languages": [
       "Java",
@@ -43,7 +43,7 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-18T08:05:57Z"
+    "raw_updated_at": "2026-12-18T16:07:03Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
@@ -57,7 +57,7 @@
     "author": "NotHarshhaa",
     "issues": 4,
     "stars": 1366,
-    "forks": 984,
+    "forks": 983,
     "watchers": 1366,
     "ci_cd_status": "none",
     "languages": [],
@@ -623,16 +623,16 @@
     "repo": "Cloud-Native-DevOps-Project",
     "url": "https://github.com/NotHarshhaa/Cloud-Native-DevOps-Project",
     "description": "Build & deploy a Cloud-Native Full-Stack Application using Terraform, Jenkins, Docker & Kubernetes – all on AWS! 💥",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-18",
     "latest_commit": "https://github.com/NotHarshhaa/Cloud-Native-DevOps-Project/commit/ea965ee4cb61c67bf94f244fdb58081c56c2e0a3",
     "commit_sha": "ea965ee4cb61c67bf94f244fdb58081c56c2e0a3",
     "commit_date": "2026-11-22",
     "commit_message": "cloud-native-project: README: Revise documentation and enhance Terraform configurations",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 39,
+    "stars": 40,
     "forks": 46,
-    "watchers": 39,
+    "watchers": 40,
     "ci_cd_status": "none",
     "languages": [
       "HCL",
@@ -659,7 +659,7 @@
       "sonarqube",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-13T12:11:22Z"
+    "raw_updated_at": "2026-12-18T15:49:42Z"
   },
   {
     "repo": "From-Docker-to-Kubernetes",
@@ -925,8 +925,8 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-12-16",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/d44b9f98e191798edf40f1c45116718fa935365c",
-    "commit_sha": "d44b9f98e191798edf40f1c45116718fa935365c",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/6ac1095f9d8c893b1aa69a01e9c630d570f03ffc",
+    "commit_sha": "6ac1095f9d8c893b1aa69a01e9c630d570f03ffc",
     "commit_date": "2026-12-18",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
@@ -1151,16 +1151,16 @@
     "repo": "devops-project-generator",
     "url": "https://github.com/NotHarshhaa/devops-project-generator",
     "description": "A CLI & UI Tool that generates production-ready DevOps repositories based on user-selected options like CI/CD, infrastructure, deployment, environments, observability, and security.",
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-18",
     "latest_commit": "https://github.com/NotHarshhaa/devops-project-generator/commit/da9b3b007c801f0fddfdf9d89ec51dcd50f27925",
     "commit_sha": "da9b3b007c801f0fddfdf9d89ec51dcd50f27925",
     "commit_date": "2026-11-11",
     "commit_message": "devops-gen: Add new icons and manifest for enhanced branding and user experience",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 9,
+    "stars": 10,
     "forks": 11,
-    "watchers": 9,
+    "watchers": 10,
     "ci_cd_status": "none",
     "languages": [
       "TypeScript",
@@ -1178,7 +1178,7 @@
       "project-gen",
       "project-generator"
     ],
-    "raw_updated_at": "2026-11-26T06:55:12Z"
+    "raw_updated_at": "2026-12-18T16:06:59Z"
   },
   {
     "repo": "azure-devops-zero-to-hero",
@@ -1945,10 +1945,10 @@
     "url": "https://github.com/NotHarshhaa/personal-blog",
     "description": "A personal blog site for DevOps & Cloud, AI Space based on Typescript, Next.js, TailwindCSS.",
     "last_updated": "2026-10-29",
-    "latest_commit": "https://github.com/NotHarshhaa/personal-blog/commit/b603cd9ed10bc603ed13e6ea91cbf6fad13c3ac4",
-    "commit_sha": "b603cd9ed10bc603ed13e6ea91cbf6fad13c3ac4",
+    "latest_commit": "https://github.com/NotHarshhaa/personal-blog/commit/aa1b8782698235e5dfa690c33ddfdfae1d99dc2a",
+    "commit_sha": "aa1b8782698235e5dfa690c33ddfdfae1d99dc2a",
     "commit_date": "2026-12-18",
-    "commit_message": "blog: enhance home page layout with latest article feature and topic classification",
+    "commit_message": "blog: refine design system, editor components, and navigation UI",
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 2,
