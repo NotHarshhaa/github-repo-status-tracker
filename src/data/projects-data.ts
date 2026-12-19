@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5766,
+    "stars": 5767,
     "forks": 5144,
     "issues": 30,
-    "lastUpdated": "2026-12-18T16:07:03Z",
+    "lastUpdated": "2026-12-19T02:47:30Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -616,7 +616,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "6ac1095f9d8c893b1aa69a01e9c630d570f03ffc"
+    "lastCommit": "5684f906769ca7f1bcdb9f35c4eb7ea8323c17fb"
   },
   {
     "title": "Devops project templates",
