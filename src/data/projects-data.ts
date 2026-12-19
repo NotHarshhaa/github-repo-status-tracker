@@ -34,7 +34,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
     "stars": 5770,
-    "forks": 5145,
+    "forks": 5146,
     "issues": 30,
     "lastUpdated": "2026-12-19T10:16:58Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
@@ -54,10 +54,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Interview-Questions",
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
-    "stars": 1366,
+    "stars": 1365,
     "forks": 983,
     "issues": 4,
-    "lastUpdated": "2026-12-17T19:39:03Z",
+    "lastUpdated": "2026-12-19T14:17:50Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
   },
   {
@@ -75,10 +75,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/into-the-devops",
       "href": "https://github.com/NotHarshhaa/into-the-devops"
     },
-    "stars": 932,
+    "stars": 933,
     "forks": 547,
     "issues": 0,
-    "lastUpdated": "2026-12-17T13:19:21Z",
+    "lastUpdated": "2026-12-19T12:57:47Z",
     "lastCommit": "1fef40a47764021ca15eb1e227502a6e64787176"
   },
   {
@@ -616,7 +616,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "089abfb03e8c71ac8e1a3d091a56e3957d80b0c7"
+    "lastCommit": "e4a5d72739b0995c4c45079914846a682fccdf6f"
   },
   {
     "title": "Devops project templates",
