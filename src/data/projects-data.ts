@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5773,
-    "forks": 5151,
+    "stars": 5814,
+    "forks": 5175,
     "issues": 30,
-    "lastUpdated": "2026-12-21T02:40:46Z",
+    "lastUpdated": "2026-12-21T14:35:09Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -55,7 +55,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
     "stars": 1367,
-    "forks": 983,
+    "forks": 984,
     "issues": 4,
     "lastUpdated": "2026-12-20T15:52:10Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
@@ -76,7 +76,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/into-the-devops"
     },
     "stars": 933,
-    "forks": 547,
+    "forks": 548,
     "issues": 0,
     "lastUpdated": "2026-12-21T02:40:46Z",
     "lastCommit": "1fef40a47764021ca15eb1e227502a6e64787176"
@@ -572,7 +572,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/AWS-Terraform-Workshop"
     },
     "stars": 18,
-    "forks": 26,
+    "forks": 27,
     "issues": 1,
     "lastUpdated": "2026-06-04T09:26:19Z",
     "lastCommit": "dc06ce5ad9f1db755497112ed59a65cbfc1379b9"
@@ -616,7 +616,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "63e6806cff05d79d3c2cad0c947f7b2b2b2b8ca4"
+    "lastCommit": "349cad033e226ec35f49607eb71aba0f08ff4642"
   },
   {
     "title": "Devops project templates",
