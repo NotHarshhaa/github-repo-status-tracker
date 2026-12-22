@@ -10,9 +10,9 @@
     "commit_message": "DevOps: README: Update README to include new project",
     "author": "NotHarshhaa",
     "issues": 30,
-    "stars": 5814,
-    "forks": 5175,
-    "watchers": 5814,
+    "stars": 5843,
+    "forks": 5190,
+    "watchers": 5843,
     "ci_cd_status": "none",
     "languages": [
       "Java",
@@ -43,22 +43,22 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-21T14:35:09Z"
+    "raw_updated_at": "2026-12-21T23:57:34Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
     "url": "https://github.com/NotHarshhaa/DevOps-Interview-Questions",
     "description": "Collection of 2,200+ DevOps, SRE & Platform Engineering interview questions with in-depth answers covering CI/CD, GitOps, Cloud (AWS, Azure, GCP), Kubernetes, Terraform, OpenTofu, Linux, Observability (OTel/Prometheus), Security, System Design & Incident Debugging. Perfect for all experience levels! 🌟🚀",
-    "last_updated": "2026-12-20",
+    "last_updated": "2026-12-21",
     "latest_commit": "https://github.com/NotHarshhaa/DevOps-Interview-Questions/commit/5081cf61629271e8e723d655db2f58a41ba1f993",
     "commit_sha": "5081cf61629271e8e723d655db2f58a41ba1f993",
     "commit_date": "2026-08-28",
     "commit_message": "DevOps-Interview: feat: Update Code of Conduct and Contributing Guidelines for clarity and inclusivity",
     "author": "NotHarshhaa",
     "issues": 4,
-    "stars": 1367,
+    "stars": 1368,
     "forks": 984,
-    "watchers": 1367,
+    "watchers": 1368,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -76,7 +76,7 @@
       "interview-questions",
       "jenkins-interview"
     ],
-    "raw_updated_at": "2026-12-20T15:52:10Z"
+    "raw_updated_at": "2026-12-21T14:44:43Z"
   },
   {
     "repo": "into-the-devops",
@@ -134,7 +134,7 @@
     "author": "NotHarshhaa",
     "issues": 4,
     "stars": 657,
-    "forks": 237,
+    "forks": 238,
     "watchers": 657,
     "ci_cd_status": "none",
     "languages": [],
@@ -260,7 +260,7 @@
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 213,
-    "forks": 213,
+    "forks": 214,
     "watchers": 213,
     "ci_cd_status": "none",
     "languages": [
@@ -323,9 +323,9 @@
     "commit_message": "AWS: AWS-Project-04 detailing on Serverless Bulk Email Notification & Dispatch System",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 175,
-    "forks": 86,
-    "watchers": 175,
+    "stars": 176,
+    "forks": 87,
+    "watchers": 176,
     "ci_cd_status": "none",
     "languages": [
       "Python",
@@ -345,7 +345,7 @@
       "projects",
       "real-time-project"
     ],
-    "raw_updated_at": "2026-12-21T03:43:52Z"
+    "raw_updated_at": "2026-12-21T17:53:17Z"
   },
   {
     "repo": "Certified_Kubernetes_Administrator",
@@ -631,7 +631,7 @@
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 40,
-    "forks": 46,
+    "forks": 47,
     "watchers": 40,
     "ci_cd_status": "none",
     "languages": [
@@ -925,8 +925,8 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-12-16",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/349cad033e226ec35f49607eb71aba0f08ff4642",
-    "commit_sha": "349cad033e226ec35f49607eb71aba0f08ff4642",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/c0bfe919cab7ff84964a1baa490d8bc385e4b069",
+    "commit_sha": "c0bfe919cab7ff84964a1baa490d8bc385e4b069",
     "commit_date": "2026-12-21",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
@@ -958,7 +958,7 @@
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 15,
-    "forks": 5,
+    "forks": 6,
     "watchers": 15,
     "ci_cd_status": "fail",
     "languages": [
