@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5864,
-    "forks": 5201,
+    "stars": 5871,
+    "forks": 5204,
     "issues": 30,
-    "lastUpdated": "2026-12-22T12:23:07Z",
+    "lastUpdated": "2026-12-22T21:55:17Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -139,7 +139,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/devops-cheatsheet"
     },
     "stars": 383,
-    "forks": 281,
+    "forks": 282,
     "issues": 3,
     "lastUpdated": "2026-12-04T23:03:38Z",
     "lastCommit": "e1b590dcb0ce24988a5446f4c3b727f5b3b9d2d0"
@@ -285,10 +285,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/AWS-GCP-Azure-Cloud-Projects-Workshop",
       "href": "https://github.com/NotHarshhaa/AWS-GCP-Azure-Cloud-Projects-Workshop"
     },
-    "stars": 139,
+    "stars": 140,
     "forks": 61,
     "issues": 0,
-    "lastUpdated": "2026-12-04T12:28:01Z",
+    "lastUpdated": "2026-12-22T20:09:23Z",
     "lastCommit": "2918d6d05e02dd981ef9a89bcf7202afde64d6e3"
   },
   {
@@ -371,7 +371,7 @@ export const PROJECTS: Project[] = [
     },
     "stars": 63,
     "forks": 54,
-    "issues": 4,
+    "issues": 5,
     "lastUpdated": "2026-12-05T00:58:40Z",
     "lastCommit": "14db0e6188e73851faa51989b4a9066cac605dd8"
   },
@@ -616,7 +616,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "d2e8c2e285a627f1265c43eafd70f0f46eb85a9f"
+    "lastCommit": "ec634815110a672f29924c90f5243116762d1c13"
   },
   {
     "title": "Devops project templates",

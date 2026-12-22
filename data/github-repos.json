@@ -10,9 +10,9 @@
     "commit_message": "DevOps: README: Update README to include new project",
     "author": "NotHarshhaa",
     "issues": 30,
-    "stars": 5864,
-    "forks": 5201,
-    "watchers": 5864,
+    "stars": 5871,
+    "forks": 5204,
+    "watchers": 5871,
     "ci_cd_status": "none",
     "languages": [
       "Java",
@@ -43,7 +43,7 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-22T12:23:07Z"
+    "raw_updated_at": "2026-12-22T21:55:17Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
@@ -193,7 +193,7 @@
     "author": "NotHarshhaa",
     "issues": 3,
     "stars": 383,
-    "forks": 281,
+    "forks": 282,
     "watchers": 383,
     "ci_cd_status": "none",
     "languages": [],
@@ -416,16 +416,16 @@
     "repo": "AWS-GCP-Azure-Cloud-Projects-Workshop",
     "url": "https://github.com/NotHarshhaa/AWS-GCP-Azure-Cloud-Projects-Workshop",
     "description": "A complete, hands-on collection of AWS, Google Cloud (GCP), and Microsoft Azure projects designed to help you gain real-world experience, build your portfolio, and prepare for certifications.",
-    "last_updated": "2026-12-04",
+    "last_updated": "2026-12-22",
     "latest_commit": "https://github.com/NotHarshhaa/AWS-GCP-Azure-Cloud-Projects-Workshop/commit/2918d6d05e02dd981ef9a89bcf7202afde64d6e3",
     "commit_sha": "2918d6d05e02dd981ef9a89bcf7202afde64d6e3",
     "commit_date": "2025-11-11",
     "commit_message": "aws-gcp-azure: README: Add banner image to README",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 139,
+    "stars": 140,
     "forks": 61,
-    "watchers": 139,
+    "watchers": 140,
     "ci_cd_status": "none",
     "languages": [],
     "license": "MIT License",
@@ -439,7 +439,7 @@
       "projects",
       "workshop"
     ],
-    "raw_updated_at": "2026-12-04T12:28:01Z"
+    "raw_updated_at": "2026-12-22T20:09:23Z"
   },
   {
     "repo": "azure-all_in_one",
@@ -547,7 +547,7 @@
     "commit_date": "2026-11-09",
     "commit_message": "fix: potential fix for code scanning alert no. 129: Server-side request forgery",
     "author": "𝙃 𝘼 𝙍 𝙎 𝙃 𝙃 𝘼 𝘼",
-    "issues": 4,
+    "issues": 5,
     "stars": 63,
     "forks": 54,
     "watchers": 63,
@@ -925,8 +925,8 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-12-16",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/d2e8c2e285a627f1265c43eafd70f0f46eb85a9f",
-    "commit_sha": "d2e8c2e285a627f1265c43eafd70f0f46eb85a9f",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/ec634815110a672f29924c90f5243116762d1c13",
+    "commit_sha": "ec634815110a672f29924c90f5243116762d1c13",
     "commit_date": "2026-12-22",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
