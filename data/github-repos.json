@@ -3,16 +3,16 @@
     "repo": "DevOps-Projects",
     "url": "https://github.com/NotHarshhaa/DevOps-Projects",
     "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
-    "last_updated": "2026-12-21",
+    "last_updated": "2026-12-22",
     "latest_commit": "https://github.com/NotHarshhaa/DevOps-Projects/commit/7482982bb88f59e1a1bd1d5e57600d69a1c48d2d",
     "commit_sha": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d",
     "commit_date": "2026-09-04",
     "commit_message": "DevOps: README: Update README to include new project",
     "author": "NotHarshhaa",
     "issues": 30,
-    "stars": 5843,
-    "forks": 5190,
-    "watchers": 5843,
+    "stars": 5864,
+    "forks": 5201,
+    "watchers": 5864,
     "ci_cd_status": "none",
     "languages": [
       "Java",
@@ -43,7 +43,7 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-21T23:57:34Z"
+    "raw_updated_at": "2026-12-22T12:23:07Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
@@ -90,7 +90,7 @@
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 933,
-    "forks": 548,
+    "forks": 547,
     "watchers": 933,
     "ci_cd_status": "none",
     "languages": [
@@ -252,16 +252,16 @@
     "repo": "Kubernetes",
     "url": "https://github.com/NotHarshhaa/Kubernetes",
     "description": "📌 Master Kubernetes in One Place! From basic deployments to advanced real-time applications, this repository is a one-stop solution to learn, deploy, and manage applications in Kubernetes like a pro!  ",
-    "last_updated": "2026-12-10",
+    "last_updated": "2026-12-22",
     "latest_commit": "https://github.com/NotHarshhaa/Kubernetes/commit/45b236f64db0c06a4c4b395111a50f6330a43b58",
     "commit_sha": "45b236f64db0c06a4c4b395111a50f6330a43b58",
     "commit_date": "2026-09-30",
     "commit_message": "Kubernetes: Update various resource configurations",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 213,
+    "stars": 214,
     "forks": 214,
-    "watchers": 213,
+    "watchers": 214,
     "ci_cd_status": "none",
     "languages": [
       "Dockerfile"
@@ -276,7 +276,7 @@
       "kubernetes-monitoring",
       "kubernetes-operator"
     ],
-    "raw_updated_at": "2026-12-10T13:20:26Z"
+    "raw_updated_at": "2026-12-22T06:14:59Z"
   },
   {
     "repo": "DevOps_Setup-Installations",
@@ -925,9 +925,9 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-12-16",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/c0bfe919cab7ff84964a1baa490d8bc385e4b069",
-    "commit_sha": "c0bfe919cab7ff84964a1baa490d8bc385e4b069",
-    "commit_date": "2026-12-21",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/d2e8c2e285a627f1265c43eafd70f0f46eb85a9f",
+    "commit_sha": "d2e8c2e285a627f1265c43eafd70f0f46eb85a9f",
+    "commit_date": "2026-12-22",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
     "issues": 0,
