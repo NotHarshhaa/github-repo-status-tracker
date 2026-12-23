@@ -10,9 +10,9 @@
     "commit_message": "DevOps: README: Update README to include new project",
     "author": "NotHarshhaa",
     "issues": 30,
-    "stars": 5874,
-    "forks": 5208,
-    "watchers": 5874,
+    "stars": 5879,
+    "forks": 5211,
+    "watchers": 5879,
     "ci_cd_status": "none",
     "languages": [
       "Java",
@@ -43,7 +43,7 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-23T07:57:16Z"
+    "raw_updated_at": "2026-12-23T22:39:36Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
@@ -57,7 +57,7 @@
     "author": "NotHarshhaa",
     "issues": 4,
     "stars": 1368,
-    "forks": 983,
+    "forks": 984,
     "watchers": 1368,
     "ci_cd_status": "none",
     "languages": [],
@@ -126,16 +126,16 @@
     "repo": "kubernetes-learning-path",
     "url": "https://github.com/NotHarshhaa/kubernetes-learning-path",
     "description": "𝘼 𝙧𝙤𝙖𝙙𝙢𝙖𝙥 𝙩𝙤 𝙡𝙚𝙖𝙧𝙣 𝙆𝙪𝙗𝙚𝙧𝙣𝙚𝙩𝙚𝙨 𝙛𝙧𝙤𝙢 𝙨𝙘𝙧𝙖𝙩𝙘𝙝 (𝘽𝙚𝙜𝙞𝙣𝙣𝙚𝙧 𝙩𝙤 𝘼𝙙𝙫𝙖𝙣𝙘𝙚𝙙 𝙡𝙚𝙫𝙚𝙡)",
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-23",
     "latest_commit": "https://github.com/NotHarshhaa/kubernetes-learning-path/commit/734c2cf7233dcca42bbb66203b764f4a462e00dd",
     "commit_sha": "734c2cf7233dcca42bbb66203b764f4a462e00dd",
     "commit_date": "2025-03-08",
     "commit_message": "K8S-Roadmap: feat: Add Kubernetes learning resources",
     "author": "NotHarshhaa",
     "issues": 4,
-    "stars": 657,
+    "stars": 659,
     "forks": 238,
-    "watchers": 657,
+    "watchers": 659,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -149,7 +149,7 @@
       "leraning",
       "roadmap"
     ],
-    "raw_updated_at": "2026-12-15T08:53:47Z"
+    "raw_updated_at": "2026-12-23T19:25:40Z"
   },
   {
     "repo": "kubernetes-projects-learning",
@@ -163,7 +163,7 @@
     "author": "NotHarshhaa",
     "issues": 1,
     "stars": 546,
-    "forks": 411,
+    "forks": 412,
     "watchers": 546,
     "ci_cd_status": "none",
     "languages": [],
@@ -925,8 +925,8 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-12-16",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/c0e24f9932f0b12b8fcb29ee9cccab0eda8a0045",
-    "commit_sha": "c0e24f9932f0b12b8fcb29ee9cccab0eda8a0045",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/085006e7cdd065a10e942f4bbadf81d990820842",
+    "commit_sha": "085006e7cdd065a10e942f4bbadf81d990820842",
     "commit_date": "2026-12-23",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
@@ -982,9 +982,9 @@
     "commit_date": "2025-07-22",
     "commit_message": "awesome-devops-cloud: README: Expand tool listings and enhance contribution guidelines",
     "author": "NotHarshhaa",
-    "issues": 9,
+    "issues": 10,
     "stars": 15,
-    "forks": 21,
+    "forks": 22,
     "watchers": 15,
     "ci_cd_status": "none",
     "languages": [

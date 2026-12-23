@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5874,
-    "forks": 5208,
+    "stars": 5879,
+    "forks": 5211,
     "issues": 30,
-    "lastUpdated": "2026-12-23T07:57:16Z",
+    "lastUpdated": "2026-12-23T22:39:36Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -55,7 +55,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
     "stars": 1368,
-    "forks": 983,
+    "forks": 984,
     "issues": 4,
     "lastUpdated": "2026-12-21T14:44:43Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
@@ -96,10 +96,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/kubernetes-learning-path",
       "href": "https://github.com/NotHarshhaa/kubernetes-learning-path"
     },
-    "stars": 657,
+    "stars": 659,
     "forks": 238,
     "issues": 4,
-    "lastUpdated": "2026-12-15T08:53:47Z",
+    "lastUpdated": "2026-12-23T19:25:40Z",
     "lastCommit": "734c2cf7233dcca42bbb66203b764f4a462e00dd"
   },
   {
@@ -118,7 +118,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/kubernetes-projects-learning"
     },
     "stars": 546,
-    "forks": 411,
+    "forks": 412,
     "issues": 1,
     "lastUpdated": "2026-12-20T21:47:43Z",
     "lastCommit": "b41f9b2c64f34c6dfa81db03b0997a21f9ec10e6"
@@ -616,7 +616,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "c0e24f9932f0b12b8fcb29ee9cccab0eda8a0045"
+    "lastCommit": "085006e7cdd065a10e942f4bbadf81d990820842"
   },
   {
     "title": "Devops project templates",
@@ -649,8 +649,8 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/awesome-devops-cloud"
     },
     "stars": 15,
-    "forks": 21,
-    "issues": 9,
+    "forks": 22,
+    "issues": 10,
     "lastUpdated": "2026-12-05T06:30:03Z",
     "lastCommit": "d0a9a3bca984b55babd7750e7159faa4b61d2192"
   },
