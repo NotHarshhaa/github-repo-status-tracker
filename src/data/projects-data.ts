@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5883,
-    "forks": 5214,
+    "stars": 5886,
+    "forks": 5216,
     "issues": 30,
-    "lastUpdated": "2026-12-24T11:43:41Z",
+    "lastUpdated": "2026-12-24T19:37:44Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -398,7 +398,12 @@ export const PROJECTS: Project[] = [
   },
   {
     "title": "Ai platform engineering handbook",
-    "techStack": [],
+    "techStack": [
+      "Astro",
+      "TypeScript",
+      "CSS",
+      "JavaScript"
+    ],
     "description": "Production-grade DevOps, MLOps, and Platform Engineering documentation with real-world AI infrastructure design, automation pipelines, and cloud-native architecture patterns.",
     "link": {
       "label": "github.com/ai-platform-engineering-handbook",
@@ -407,8 +412,8 @@ export const PROJECTS: Project[] = [
     "stars": 47,
     "forks": 24,
     "issues": 0,
-    "lastUpdated": "2026-12-07T11:50:02Z",
-    "lastCommit": "152444202be535ccee5d6afd13843de4bfc66f42"
+    "lastUpdated": "2026-12-24T17:45:04Z",
+    "lastCommit": "315479c956e6d0489de740c5558fd6b449c90f8c"
   },
   {
     "title": "Cloud  Native  Dev Ops  Project",
@@ -616,7 +621,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "71e4e14827716c63718ed6be3f00c174a5ca0a67"
+    "lastCommit": "863ff66e55412587313f71fcba03a429fb798bc1"
   },
   {
     "title": "Devops project templates",

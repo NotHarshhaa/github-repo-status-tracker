@@ -1,22 +1,22 @@
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-24%2013%3A30:13.212 UTC-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-24%2022%3A36:49.498 UTC-blue?style=flat-square)
 
 # GitHub Repository Status Tracker
 
 Live status dashboard for [@NotHarshhaa](https://github.com/NotHarshhaa) repositories.
 Updates automatically every 6 hours via GitHub Actions.
 
-**87** repositories tracked · **11,976** combined stars
+**87** repositories tracked · **11,979** combined stars
 
 ---
 
 <!-- START_REPO_STATUS -->
-> **87** repositories · **11,976** stars · **9,738** forks · **84** open issues
+> **87** repositories · **11,979** stars · **9,740** forks · **84** open issues
 
 ### Quick overview
 
 | # | Repository | Stars | Forks | Issues | CI | Updated |
 |:--:|------------|------:|------:|-------:|:--:|---------|
-| 1 | [DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) | 5,883 | 5,214 | 30 | — | 2026-12-24 |
+| 1 | [DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) | 5,886 | 5,216 | 30 | — | 2026-12-24 |
 | 2 | [DevOps-Interview-Questions](https://github.com/NotHarshhaa/DevOps-Interview-Questions) | 1,370 | 986 | 4 | — | 2026-12-24 |
 | 3 | [into-the-devops](https://github.com/NotHarshhaa/into-the-devops) | 933 | 547 | 0 | — | 2026-12-21 |
 | 4 | [kubernetes-learning-path](https://github.com/NotHarshhaa/kubernetes-learning-path) | 659 | 238 | 4 | — | 2026-12-23 |
@@ -34,7 +34,7 @@ Updates automatically every 6 hours via GitHub Actions.
 | 16 | [DevOps-Tool-Installer](https://github.com/NotHarshhaa/DevOps-Tool-Installer) | 65 | 70 | 0 | — | 2026-12-12 |
 | 17 | [kubernetes-dashboard](https://github.com/NotHarshhaa/kubernetes-dashboard) | 63 | 55 | 5 | Pass | 2026-12-05 |
 | 18 | [aws-billing-alert-terraform](https://github.com/NotHarshhaa/aws-billing-alert-terraform) | 58 | 55 | 0 | — | 2026-12-05 |
-| 19 | [ai-platform-engineering-handbook](https://github.com/NotHarshhaa/ai-platform-engineering-handbook) | 47 | 24 | 0 | — | 2026-12-07 |
+| 19 | [ai-platform-engineering-handbook](https://github.com/NotHarshhaa/ai-platform-engineering-handbook) | 47 | 24 | 0 | — | 2026-12-24 |
 | 20 | [Cloud-Native-DevOps-Project](https://github.com/NotHarshhaa/Cloud-Native-DevOps-Project) | 40 | 47 | 0 | — | 2026-12-18 |
 | 21 | [From-Docker-to-Kubernetes](https://github.com/NotHarshhaa/From-Docker-to-Kubernetes) | 35 | 37 | 2 | — | 2026-11-30 |
 | 22 | [AWS-DevOps_Real-Time_Deployment](https://github.com/NotHarshhaa/AWS-DevOps_Real-Time_Deployment) | 34 | 69 | 0 | — | 2026-12-18 |
@@ -100,7 +100,7 @@ Updates automatically every 6 hours via GitHub Actions.
 | 82 | [pod-why-dead](https://github.com/NotHarshhaa/pod-why-dead) | 0 | 0 | 0 | Pass | 2026-05-01 |
 | 83 | [homebrew-tap](https://github.com/NotHarshhaa/homebrew-tap) | 0 | 0 | 0 | — | 2026-06-22 |
 | 84 | [terraview-action](https://github.com/NotHarshhaa/terraview-action) | 0 | 0 | 0 | Pass | 2026-08-20 |
-| 85 | [cost-digest-bot](https://github.com/NotHarshhaa/cost-digest-bot) | 0 | 1 | 0 | Fail | 2026-04-03 |
+| 85 | [cost-digest-bot](https://github.com/NotHarshhaa/cost-digest-bot) | 0 | 1 | 0 | — | 2026-04-03 |
 | 86 | [aws-ghost](https://github.com/NotHarshhaa/aws-ghost) | 0 | 1 | 2 | Pass | 2026-05-30 |
 | 87 | [ctxlean](https://github.com/NotHarshhaa/ctxlean) | 0 | 0 | 0 | — | 2026-08-08 |
 
@@ -112,8 +112,8 @@ Updates automatically every 6 hours via GitHub Actions.
 <details>
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/DevOps-Projects">DevOps-Projects</a></strong>
-  &nbsp;·&nbsp; ⭐ 5,883
-  &nbsp;·&nbsp; 🍴 5,214
+  &nbsp;·&nbsp; ⭐ 5,886
+  &nbsp;·&nbsp; 🍴 5,216
   &nbsp;·&nbsp; CI —
   <br><sub>🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, a...</sub>
 </summary>
@@ -630,12 +630,12 @@ Updates automatically every 6 hours via GitHub Actions.
 
 | | |
 |---|---|
-| **Latest commit** | [ai-platform-handbook: Update Hugo module configuration language filters](https://github.com/NotHarshhaa/ai-platform-engineering-handbook/commit/152444202be535ccee5d6afd13843de4bfc66f42) |
-| **Commit date** | `2026-12-14` |
+| **Latest commit** | [ai-platform-handbook: Initialize Astro-based documentation site using Starlight and Tai...](https://github.com/NotHarshhaa/ai-platform-engineering-handbook/commit/315479c956e6d0489de740c5558fd6b449c90f8c) |
+| **Commit date** | `2026-12-24` |
 | **Author** | `NotHarshhaa` |
-| **Repo updated** | `2026-12-07` |
+| **Repo updated** | `2026-12-24` |
 | **License** | `MIT License` |
-| **Languages** | _None detected_ |
+| **Languages** | `Astro` · `TypeScript` · `CSS` · `JavaScript` |
 | **Topics** | _None_ |
 
 </details>
@@ -910,7 +910,7 @@ Updates automatically every 6 hours via GitHub Actions.
 
 | | |
 |---|---|
-| **Latest commit** | [chore: update repository status [skip ci]](https://github.com/NotHarshhaa/github-repo-status-tracker/commit/71e4e14827716c63718ed6be3f00c174a5ca0a67) |
+| **Latest commit** | [chore: update repository status [skip ci]](https://github.com/NotHarshhaa/github-repo-status-tracker/commit/863ff66e55412587313f71fcba03a429fb798bc1) |
 | **Commit date** | `2026-12-24` |
 | **Author** | `NotHarshhaa` |
 | **Repo updated** | `2026-12-16` |
@@ -2466,7 +2466,7 @@ Updates automatically every 6 hours via GitHub Actions.
   <strong><a href="https://github.com/NotHarshhaa/cost-digest-bot">cost-digest-bot</a></strong>
   &nbsp;·&nbsp; ⭐ 0
   &nbsp;·&nbsp; 🍴 1
-  &nbsp;·&nbsp; CI Fail
+  &nbsp;·&nbsp; CI —
   <br><sub>A daily Slack bot that pulls your AWS cloud spend, diffs it against last week, and posts a clean human-readable cost summary with anomaly...</sub>
 </summary>
 <br>
