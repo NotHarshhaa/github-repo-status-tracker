@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5879,
-    "forks": 5212,
+    "stars": 5883,
+    "forks": 5214,
     "issues": 30,
-    "lastUpdated": "2026-12-23T22:39:36Z",
+    "lastUpdated": "2026-12-24T11:43:41Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -54,10 +54,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Interview-Questions",
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
-    "stars": 1368,
-    "forks": 984,
+    "stars": 1370,
+    "forks": 986,
     "issues": 4,
-    "lastUpdated": "2026-12-21T14:44:43Z",
+    "lastUpdated": "2026-12-24T08:00:00Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
   },
   {
@@ -117,10 +117,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/kubernetes-projects-learning",
       "href": "https://github.com/NotHarshhaa/kubernetes-projects-learning"
     },
-    "stars": 546,
+    "stars": 547,
     "forks": 412,
     "issues": 1,
-    "lastUpdated": "2026-12-20T21:47:43Z",
+    "lastUpdated": "2026-12-24T07:52:02Z",
     "lastCommit": "b41f9b2c64f34c6dfa81db03b0997a21f9ec10e6"
   },
   {
@@ -370,7 +370,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/kubernetes-dashboard"
     },
     "stars": 63,
-    "forks": 54,
+    "forks": 55,
     "issues": 5,
     "lastUpdated": "2026-12-05T00:58:40Z",
     "lastCommit": "14db0e6188e73851faa51989b4a9066cac605dd8"
@@ -616,7 +616,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "5714e70cf31e32f7c58f1462ff41068bf9318f94"
+    "lastCommit": "71e4e14827716c63718ed6be3f00c174a5ca0a67"
   },
   {
     "title": "Devops project templates",
@@ -1572,7 +1572,7 @@ export const PROJECTS: Project[] = [
     "forks": 0,
     "issues": 0,
     "lastUpdated": "2026-09-07T07:01:38Z",
-    "lastCommit": "aa9f45b12925e41f0cfc023e1d1fa882e83ff8a8"
+    "lastCommit": "cf6287b5c288239ad9fa39851b6352fc63b17eda"
   },
   {
     "title": "Mainframe mcp server",
