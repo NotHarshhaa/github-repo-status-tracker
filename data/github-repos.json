@@ -11,7 +11,7 @@
     "author": "NotHarshhaa",
     "issues": 30,
     "stars": 5879,
-    "forks": 5211,
+    "forks": 5212,
     "watchers": 5879,
     "ci_cd_status": "none",
     "languages": [
@@ -282,16 +282,16 @@
     "repo": "DevOps_Setup-Installations",
     "url": "https://github.com/NotHarshhaa/DevOps_Setup-Installations",
     "description": "Comprehensive repository covering the installation and setup of essential DevOps and DevSecOps tools",
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-23",
     "latest_commit": "https://github.com/NotHarshhaa/DevOps_Setup-Installations/commit/e44b1dde5f78d1687e8f804ffbe28eff73e2c4b3",
     "commit_sha": "e44b1dde5f78d1687e8f804ffbe28eff73e2c4b3",
     "commit_date": "2026-04-24",
     "commit_message": "DevOps-Guides: README: Update structure and content for improved navigation and clarity",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 197,
+    "stars": 198,
     "forks": 210,
-    "watchers": 197,
+    "watchers": 198,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -310,7 +310,7 @@
       "tools-and-automation",
       "tools-installer"
     ],
-    "raw_updated_at": "2026-12-17T19:18:28Z"
+    "raw_updated_at": "2026-12-23T22:55:46Z"
   },
   {
     "repo": "AWS-Projects",
@@ -925,8 +925,8 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-12-16",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/085006e7cdd065a10e942f4bbadf81d990820842",
-    "commit_sha": "085006e7cdd065a10e942f4bbadf81d990820842",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/5714e70cf31e32f7c58f1462ff41068bf9318f94",
+    "commit_sha": "5714e70cf31e32f7c58f1462ff41068bf9318f94",
     "commit_date": "2026-12-23",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
