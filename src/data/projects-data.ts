@@ -409,10 +409,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/ai-platform-engineering-handbook",
       "href": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook"
     },
-    "stars": 47,
-    "forks": 24,
+    "stars": 48,
+    "forks": 26,
     "issues": 0,
-    "lastUpdated": "2026-12-24T17:45:04Z",
+    "lastUpdated": "2026-12-24T22:55:03Z",
     "lastCommit": "315479c956e6d0489de740c5558fd6b449c90f8c"
   },
   {
@@ -621,7 +621,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "863ff66e55412587313f71fcba03a429fb798bc1"
+    "lastCommit": "239183912d0013af8fcc285555a291dac2d7c4dc"
   },
   {
     "title": "Devops project templates",
