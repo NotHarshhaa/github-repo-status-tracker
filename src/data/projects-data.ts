@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5886,
-    "forks": 5216,
+    "stars": 5889,
+    "forks": 5218,
     "issues": 30,
-    "lastUpdated": "2026-12-24T19:37:44Z",
+    "lastUpdated": "2026-12-25T12:40:44Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -54,10 +54,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Interview-Questions",
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
-    "stars": 1370,
+    "stars": 1371,
     "forks": 986,
     "issues": 4,
-    "lastUpdated": "2026-12-24T08:00:00Z",
+    "lastUpdated": "2026-12-25T06:25:30Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
   },
   {
@@ -598,7 +598,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/Zomato-Clone"
     },
     "stars": 17,
-    "forks": 90,
+    "forks": 91,
     "issues": 2,
     "lastUpdated": "2026-09-04T05:47:24Z",
     "lastCommit": "823466a188d4853ca15308d6194a49d04582b685"
@@ -621,7 +621,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "239183912d0013af8fcc285555a291dac2d7c4dc"
+    "lastCommit": "0c352226ae5d4f89017b4f1b24a34cb1796f0134"
   },
   {
     "title": "Devops project templates",
@@ -655,7 +655,7 @@ export const PROJECTS: Project[] = [
     },
     "stars": 15,
     "forks": 22,
-    "issues": 10,
+    "issues": 11,
     "lastUpdated": "2026-12-05T06:30:03Z",
     "lastCommit": "d0a9a3bca984b55babd7750e7159faa4b61d2192"
   },
@@ -716,10 +716,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/tf-ecr-ecs-gh-deploy",
       "href": "https://github.com/NotHarshhaa/tf-ecr-ecs-gh-deploy"
     },
-    "stars": 11,
+    "stars": 12,
     "forks": 25,
     "issues": 0,
-    "lastUpdated": "2026-06-11T21:58:36Z",
+    "lastUpdated": "2026-12-25T11:53:41Z",
     "lastCommit": "76a6209746bbf4c0fa3463bcc89ea9fad47ec9d1"
   },
   {

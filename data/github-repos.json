@@ -3,16 +3,16 @@
     "repo": "DevOps-Projects",
     "url": "https://github.com/NotHarshhaa/DevOps-Projects",
     "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "latest_commit": "https://github.com/NotHarshhaa/DevOps-Projects/commit/7482982bb88f59e1a1bd1d5e57600d69a1c48d2d",
     "commit_sha": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d",
     "commit_date": "2026-09-04",
     "commit_message": "DevOps: README: Update README to include new project",
     "author": "NotHarshhaa",
     "issues": 30,
-    "stars": 5886,
-    "forks": 5216,
-    "watchers": 5886,
+    "stars": 5889,
+    "forks": 5218,
+    "watchers": 5889,
     "ci_cd_status": "none",
     "languages": [
       "Java",
@@ -43,22 +43,22 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-24T19:37:44Z"
+    "raw_updated_at": "2026-12-25T12:40:44Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
     "url": "https://github.com/NotHarshhaa/DevOps-Interview-Questions",
     "description": "Collection of 2,200+ DevOps, SRE & Platform Engineering interview questions with in-depth answers covering CI/CD, GitOps, Cloud (AWS, Azure, GCP), Kubernetes, Terraform, OpenTofu, Linux, Observability (OTel/Prometheus), Security, System Design & Incident Debugging. Perfect for all experience levels! 🌟🚀",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "latest_commit": "https://github.com/NotHarshhaa/DevOps-Interview-Questions/commit/5081cf61629271e8e723d655db2f58a41ba1f993",
     "commit_sha": "5081cf61629271e8e723d655db2f58a41ba1f993",
     "commit_date": "2026-08-28",
     "commit_message": "DevOps-Interview: feat: Update Code of Conduct and Contributing Guidelines for clarity and inclusivity",
     "author": "NotHarshhaa",
     "issues": 4,
-    "stars": 1370,
+    "stars": 1371,
     "forks": 986,
-    "watchers": 1370,
+    "watchers": 1371,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -76,7 +76,7 @@
       "interview-questions",
       "jenkins-interview"
     ],
-    "raw_updated_at": "2026-12-24T08:00:00Z"
+    "raw_updated_at": "2026-12-25T06:25:30Z"
   },
   {
     "repo": "into-the-devops",
@@ -904,7 +904,7 @@
     "author": "NotHarshhaa",
     "issues": 2,
     "stars": 17,
-    "forks": 90,
+    "forks": 91,
     "watchers": 17,
     "ci_cd_status": "none",
     "languages": [
@@ -930,9 +930,9 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-12-16",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/239183912d0013af8fcc285555a291dac2d7c4dc",
-    "commit_sha": "239183912d0013af8fcc285555a291dac2d7c4dc",
-    "commit_date": "2026-12-24",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/0c352226ae5d4f89017b4f1b24a34cb1796f0134",
+    "commit_sha": "0c352226ae5d4f89017b4f1b24a34cb1796f0134",
+    "commit_date": "2026-12-25",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
     "issues": 0,
@@ -987,7 +987,7 @@
     "commit_date": "2025-07-22",
     "commit_message": "awesome-devops-cloud: README: Expand tool listings and enhance contribution guidelines",
     "author": "NotHarshhaa",
-    "issues": 10,
+    "issues": 11,
     "stars": 15,
     "forks": 22,
     "watchers": 15,
@@ -1064,16 +1064,16 @@
     "repo": "tf-ecr-ecs-gh-deploy",
     "url": "https://github.com/NotHarshhaa/tf-ecr-ecs-gh-deploy",
     "description": "This project automates the deployment of a Python application to AWS Elastic Container Service (ECS) using GitHub Actions, Docker, and Terraform.",
-    "last_updated": "2026-06-11",
+    "last_updated": "2026-12-25",
     "latest_commit": "https://github.com/NotHarshhaa/tf-ecr-ecs-gh-deploy/commit/76a6209746bbf4c0fa3463bcc89ea9fad47ec9d1",
     "commit_sha": "76a6209746bbf4c0fa3463bcc89ea9fad47ec9d1",
     "commit_date": "2025-03-28",
     "commit_message": "CI/CD with GitHub Actions: Update Docker configuration for improved performance and enhanced .dockerignore",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 11,
+    "stars": 12,
     "forks": 25,
-    "watchers": 11,
+    "watchers": 12,
     "ci_cd_status": "none",
     "languages": [
       "HCL",
@@ -1089,7 +1089,7 @@
       "python-aws",
       "terraform"
     ],
-    "raw_updated_at": "2026-06-11T21:58:36Z"
+    "raw_updated_at": "2026-12-25T11:53:41Z"
   },
   {
     "repo": "links-portfolio",
@@ -2055,7 +2055,7 @@
     "stars": 2,
     "forks": 0,
     "watchers": 2,
-    "ci_cd_status": "pass",
+    "ci_cd_status": "none",
     "languages": [
       "TypeScript",
       "Groovy",
