@@ -10,9 +10,9 @@
     "commit_message": "DevOps: README: Update README to include new project",
     "author": "NotHarshhaa",
     "issues": 30,
-    "stars": 5889,
+    "stars": 5890,
     "forks": 5218,
-    "watchers": 5889,
+    "watchers": 5890,
     "ci_cd_status": "none",
     "languages": [
       "Java",
@@ -43,7 +43,7 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-25T12:40:44Z"
+    "raw_updated_at": "2026-12-25T14:06:54Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
@@ -56,9 +56,9 @@
     "commit_message": "DevOps-Interview: feat: Update Code of Conduct and Contributing Guidelines for clarity and inclusivity",
     "author": "NotHarshhaa",
     "issues": 4,
-    "stars": 1371,
-    "forks": 986,
-    "watchers": 1371,
+    "stars": 1372,
+    "forks": 987,
+    "watchers": 1372,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -76,7 +76,7 @@
       "interview-questions",
       "jenkins-interview"
     ],
-    "raw_updated_at": "2026-12-25T06:25:30Z"
+    "raw_updated_at": "2026-12-25T13:53:32Z"
   },
   {
     "repo": "into-the-devops",
@@ -741,16 +741,16 @@
     "repo": "devops-skills",
     "url": "https://github.com/NotHarshhaa/devops-skills",
     "description": "A collection of reusable DevOps Agent Skills for incident response, infrastructure auditing, Kubernetes, Terraform, CI/CD, observability, security, and platform engineering.",
-    "last_updated": "2026-12-05",
+    "last_updated": "2026-12-25",
     "latest_commit": "https://github.com/NotHarshhaa/devops-skills/commit/3605f9452e331d984a2a119e5a00763ecdff23e5",
     "commit_sha": "3605f9452e331d984a2a119e5a00763ecdff23e5",
     "commit_date": "2026-09-19",
     "commit_message": "docs: add comprehensive README files for new skills including `/audit`, `/cost`, `/db-review`, `/docker-review`, `/dr-review`, `/gitops-review`, `/incident`, `/k8s-review`, `/observability`, `/pipeline-review`, `/release-readiness`, `/runbook`, `/security-review`, `/terraform-review`, and `/upgrade-review`",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 25,
+    "stars": 26,
     "forks": 8,
-    "watchers": 25,
+    "watchers": 26,
     "ci_cd_status": "pass",
     "languages": [
       "JavaScript"
@@ -765,7 +765,7 @@
       "devops-skills",
       "skills"
     ],
-    "raw_updated_at": "2026-12-05T06:29:25Z"
+    "raw_updated_at": "2026-12-25T19:23:36Z"
   },
   {
     "repo": "Learning-Prometheus",
@@ -930,8 +930,8 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-12-16",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/0c352226ae5d4f89017b4f1b24a34cb1796f0134",
-    "commit_sha": "0c352226ae5d4f89017b4f1b24a34cb1796f0134",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/409140bbdf0ef103314ff7a6afa7585ed959cec4",
+    "commit_sha": "409140bbdf0ef103314ff7a6afa7585ed959cec4",
     "commit_date": "2026-12-25",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
@@ -965,7 +965,7 @@
     "stars": 15,
     "forks": 6,
     "watchers": 15,
-    "ci_cd_status": "fail",
+    "ci_cd_status": "none",
     "languages": [
       "HCL",
       "Shell",
