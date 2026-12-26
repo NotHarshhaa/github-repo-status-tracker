@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5893,
-    "forks": 5219,
+    "stars": 5894,
+    "forks": 5220,
     "issues": 30,
-    "lastUpdated": "2026-12-26T11:36:31Z",
+    "lastUpdated": "2026-12-26T19:45:26Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -55,7 +55,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
     "stars": 1372,
-    "forks": 989,
+    "forks": 990,
     "issues": 4,
     "lastUpdated": "2026-12-25T13:53:32Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
@@ -75,10 +75,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/into-the-devops",
       "href": "https://github.com/NotHarshhaa/into-the-devops"
     },
-    "stars": 933,
+    "stars": 934,
     "forks": 547,
     "issues": 0,
-    "lastUpdated": "2026-12-21T02:40:46Z",
+    "lastUpdated": "2026-12-26T18:04:47Z",
     "lastCommit": "1fef40a47764021ca15eb1e227502a6e64787176"
   },
   {
@@ -410,7 +410,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook"
     },
     "stars": 48,
-    "forks": 26,
+    "forks": 27,
     "issues": 0,
     "lastUpdated": "2026-12-24T22:55:03Z",
     "lastCommit": "315479c956e6d0489de740c5558fd6b449c90f8c"
@@ -621,7 +621,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "e47cc0490b1102a040a3ba07d3b1991f8f33800c"
+    "lastCommit": "861f81bbc93b66171f63a188c1af0cb9a6ebcf32"
   },
   {
     "title": "Devops project templates",
@@ -655,7 +655,7 @@ export const PROJECTS: Project[] = [
     },
     "stars": 15,
     "forks": 22,
-    "issues": 11,
+    "issues": 12,
     "lastUpdated": "2026-12-05T06:30:03Z",
     "lastCommit": "d0a9a3bca984b55babd7750e7159faa4b61d2192"
   },
