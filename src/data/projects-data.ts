@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5896,
-    "forks": 5220,
+    "stars": 5900,
+    "forks": 5225,
     "issues": 30,
-    "lastUpdated": "2026-12-27T03:24:50Z",
+    "lastUpdated": "2026-12-27T12:11:42Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -54,10 +54,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Interview-Questions",
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
-    "stars": 1372,
+    "stars": 1374,
     "forks": 990,
     "issues": 4,
-    "lastUpdated": "2026-12-25T13:53:32Z",
+    "lastUpdated": "2026-12-27T08:37:01Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
   },
   {
@@ -159,10 +159,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/devops-tools",
       "href": "https://github.com/NotHarshhaa/devops-tools"
     },
-    "stars": 252,
+    "stars": 253,
     "forks": 169,
     "issues": 9,
-    "lastUpdated": "2026-12-21T01:41:41Z",
+    "lastUpdated": "2026-12-27T07:25:03Z",
     "lastCommit": "4fb93a63c45c598d63c2cde701653f0fa6c7bc92"
   },
   {
@@ -413,7 +413,7 @@ export const PROJECTS: Project[] = [
     "forks": 27,
     "issues": 0,
     "lastUpdated": "2026-12-24T22:55:03Z",
-    "lastCommit": "315479c956e6d0489de740c5558fd6b449c90f8c"
+    "lastCommit": "9b9b0812ffb3f9a17f0166d577a3e08340c226ef"
   },
   {
     "title": "Cloud  Native  Dev Ops  Project",
@@ -621,7 +621,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "7322070d7c982875d81dae90d565eb2593ecdc7f"
+    "lastCommit": "823c559953ef0b3955354d295b289d4df48bd5a9"
   },
   {
     "title": "Devops project templates",
