@@ -10,9 +10,9 @@
     "commit_message": "DevOps: README: Update README to include new project",
     "author": "NotHarshhaa",
     "issues": 30,
-    "stars": 5900,
-    "forks": 5225,
-    "watchers": 5900,
+    "stars": 5903,
+    "forks": 5228,
+    "watchers": 5903,
     "ci_cd_status": "none",
     "languages": [
       "Java",
@@ -43,7 +43,7 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-27T12:11:42Z"
+    "raw_updated_at": "2026-12-27T19:32:15Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
@@ -56,9 +56,9 @@
     "commit_message": "DevOps-Interview: feat: Update Code of Conduct and Contributing Guidelines for clarity and inclusivity",
     "author": "NotHarshhaa",
     "issues": 4,
-    "stars": 1374,
+    "stars": 1375,
     "forks": 990,
-    "watchers": 1374,
+    "watchers": 1375,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -76,7 +76,7 @@
       "interview-questions",
       "jenkins-interview"
     ],
-    "raw_updated_at": "2026-12-27T08:37:01Z"
+    "raw_updated_at": "2026-12-27T21:51:18Z"
   },
   {
     "repo": "into-the-devops",
@@ -191,7 +191,7 @@
     "commit_date": "2026-10-29",
     "commit_message": "DevOps-Cheatsheet: chore: Remove obsolete configuration and assets",
     "author": "NotHarshhaa",
-    "issues": 3,
+    "issues": 4,
     "stars": 383,
     "forks": 282,
     "watchers": 383,
@@ -324,7 +324,7 @@
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 176,
-    "forks": 87,
+    "forks": 88,
     "watchers": 176,
     "ci_cd_status": "none",
     "languages": [
@@ -604,10 +604,10 @@
     "url": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook",
     "description": "Production-grade DevOps, MLOps, and Platform Engineering documentation with real-world AI infrastructure design, automation pipelines, and cloud-native architecture patterns.",
     "last_updated": "2026-12-24",
-    "latest_commit": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook/commit/9b9b0812ffb3f9a17f0166d577a3e08340c226ef",
-    "commit_sha": "9b9b0812ffb3f9a17f0166d577a3e08340c226ef",
+    "latest_commit": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook/commit/21fb4a253bdd40415a2374c370dae5a00997c38e",
+    "commit_sha": "21fb4a253bdd40415a2374c370dae5a00997c38e",
     "commit_date": "2026-12-27",
-    "commit_message": "ai-platform-handbook: Improve docs-next UI and add dotted pictures for sections and weeks",
+    "commit_message": "ai-platform-handbook: Fix mistakes, simplify beginner explanations and update Telugu pages",
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 48,
@@ -930,8 +930,8 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-12-16",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/823c559953ef0b3955354d295b289d4df48bd5a9",
-    "commit_sha": "823c559953ef0b3955354d295b289d4df48bd5a9",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/e13d5c8befadfc3be9679362c00b2732f4a0aa39",
+    "commit_sha": "e13d5c8befadfc3be9679362c00b2732f4a0aa39",
     "commit_date": "2026-12-27",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",

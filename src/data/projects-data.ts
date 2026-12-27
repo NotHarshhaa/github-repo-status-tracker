@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5900,
-    "forks": 5225,
+    "stars": 5903,
+    "forks": 5228,
     "issues": 30,
-    "lastUpdated": "2026-12-27T12:11:42Z",
+    "lastUpdated": "2026-12-27T19:32:15Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -54,10 +54,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Interview-Questions",
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
-    "stars": 1374,
+    "stars": 1375,
     "forks": 990,
     "issues": 4,
-    "lastUpdated": "2026-12-27T08:37:01Z",
+    "lastUpdated": "2026-12-27T21:51:18Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
   },
   {
@@ -140,7 +140,7 @@ export const PROJECTS: Project[] = [
     },
     "stars": 383,
     "forks": 282,
-    "issues": 3,
+    "issues": 4,
     "lastUpdated": "2026-12-04T23:03:38Z",
     "lastCommit": "e1b590dcb0ce24988a5446f4c3b727f5b3b9d2d0"
   },
@@ -223,7 +223,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/AWS-Projects"
     },
     "stars": 176,
-    "forks": 87,
+    "forks": 88,
     "issues": 0,
     "lastUpdated": "2026-12-21T17:53:17Z",
     "lastCommit": "bb21262eef476b6ab4430e0997e26f1e6392e07a"
@@ -413,7 +413,7 @@ export const PROJECTS: Project[] = [
     "forks": 27,
     "issues": 0,
     "lastUpdated": "2026-12-24T22:55:03Z",
-    "lastCommit": "9b9b0812ffb3f9a17f0166d577a3e08340c226ef"
+    "lastCommit": "21fb4a253bdd40415a2374c370dae5a00997c38e"
   },
   {
     "title": "Cloud  Native  Dev Ops  Project",
@@ -621,7 +621,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "823c559953ef0b3955354d295b289d4df48bd5a9"
+    "lastCommit": "e13d5c8befadfc3be9679362c00b2732f4a0aa39"
   },
   {
     "title": "Devops project templates",

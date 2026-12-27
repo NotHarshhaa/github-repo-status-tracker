@@ -1,31 +1,31 @@
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-27%2012%3A52:13.654 UTC-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-27%2021%3A58:44.263 UTC-blue?style=flat-square)
 
 # GitHub Repository Status Tracker
 
 Live status dashboard for [@NotHarshhaa](https://github.com/NotHarshhaa) repositories.
 Updates automatically every 6 hours via GitHub Actions.
 
-**87** repositories tracked · **12,003** combined stars
+**87** repositories tracked · **12,007** combined stars
 
 ---
 
 <!-- START_REPO_STATUS -->
-> **87** repositories · **12,003** stars · **9,757** forks · **86** open issues
+> **87** repositories · **12,007** stars · **9,761** forks · **87** open issues
 
 ### Quick overview
 
 | # | Repository | Stars | Forks | Issues | CI | Updated |
 |:--:|------------|------:|------:|-------:|:--:|---------|
-| 1 | [DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) | 5,900 | 5,225 | 30 | — | 2026-12-27 |
-| 2 | [DevOps-Interview-Questions](https://github.com/NotHarshhaa/DevOps-Interview-Questions) | 1,374 | 990 | 4 | — | 2026-12-27 |
+| 1 | [DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) | 5,903 | 5,228 | 30 | — | 2026-12-27 |
+| 2 | [DevOps-Interview-Questions](https://github.com/NotHarshhaa/DevOps-Interview-Questions) | 1,375 | 990 | 4 | — | 2026-12-27 |
 | 3 | [into-the-devops](https://github.com/NotHarshhaa/into-the-devops) | 934 | 547 | 0 | — | 2026-12-26 |
 | 4 | [kubernetes-learning-path](https://github.com/NotHarshhaa/kubernetes-learning-path) | 659 | 238 | 4 | — | 2026-12-23 |
 | 5 | [kubernetes-projects-learning](https://github.com/NotHarshhaa/kubernetes-projects-learning) | 548 | 412 | 1 | — | 2026-12-26 |
-| 6 | [devops-cheatsheet](https://github.com/NotHarshhaa/devops-cheatsheet) | 383 | 282 | 3 | — | 2026-12-04 |
+| 6 | [devops-cheatsheet](https://github.com/NotHarshhaa/devops-cheatsheet) | 383 | 282 | 4 | — | 2026-12-04 |
 | 7 | [devops-tools](https://github.com/NotHarshhaa/devops-tools) | 253 | 169 | 9 | — | 2026-12-27 |
 | 8 | [Kubernetes](https://github.com/NotHarshhaa/Kubernetes) | 214 | 214 | 0 | — | 2026-12-22 |
 | 9 | [DevOps_Setup-Installations](https://github.com/NotHarshhaa/DevOps_Setup-Installations) | 198 | 210 | 0 | — | 2026-12-23 |
-| 10 | [AWS-Projects](https://github.com/NotHarshhaa/AWS-Projects) | 176 | 87 | 0 | — | 2026-12-21 |
+| 10 | [AWS-Projects](https://github.com/NotHarshhaa/AWS-Projects) | 176 | 88 | 0 | — | 2026-12-21 |
 | 11 | [Certified_Kubernetes_Administrator](https://github.com/NotHarshhaa/Certified_Kubernetes_Administrator) | 166 | 125 | 0 | — | 2026-12-17 |
 | 12 | [CI-CD_EKS-GitHub_Actions](https://github.com/NotHarshhaa/CI-CD_EKS-GitHub_Actions) | 142 | 121 | 1 | Fail | 2026-12-05 |
 | 13 | [AWS-GCP-Azure-Cloud-Projects-Workshop](https://github.com/NotHarshhaa/AWS-GCP-Azure-Cloud-Projects-Workshop) | 140 | 61 | 0 | — | 2026-12-22 |
@@ -112,8 +112,8 @@ Updates automatically every 6 hours via GitHub Actions.
 <details>
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/DevOps-Projects">DevOps-Projects</a></strong>
-  &nbsp;·&nbsp; ⭐ 5,900
-  &nbsp;·&nbsp; 🍴 5,225
+  &nbsp;·&nbsp; ⭐ 5,903
+  &nbsp;·&nbsp; 🍴 5,228
   &nbsp;·&nbsp; CI —
   <br><sub>🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, a...</sub>
 </summary>
@@ -140,7 +140,7 @@ Updates automatically every 6 hours via GitHub Actions.
 <details>
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/DevOps-Interview-Questions">DevOps-Interview-Questions</a></strong>
-  &nbsp;·&nbsp; ⭐ 1,374
+  &nbsp;·&nbsp; ⭐ 1,375
   &nbsp;·&nbsp; 🍴 990
   &nbsp;·&nbsp; CI —
   <br><sub>Collection of 2,200+ DevOps, SRE & Platform Engineering interview questions with in-depth answers covering CI/CD, GitOps, Cloud (AWS, Azu...</sub>
@@ -365,7 +365,7 @@ Updates automatically every 6 hours via GitHub Actions.
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/AWS-Projects">AWS-Projects</a></strong>
   &nbsp;·&nbsp; ⭐ 176
-  &nbsp;·&nbsp; 🍴 87
+  &nbsp;·&nbsp; 🍴 88
   &nbsp;·&nbsp; CI —
   <br><sub>Real-world AWS projects for aspiring cloud engineers — Beginner to Advanced. Covers AWS services, Infrastructure as Code, CI/CD, containe...</sub>
 </summary>
@@ -630,7 +630,7 @@ Updates automatically every 6 hours via GitHub Actions.
 
 | | |
 |---|---|
-| **Latest commit** | [ai-platform-handbook: Improve docs-next UI and add dotted pictures for sections and weeks](https://github.com/NotHarshhaa/ai-platform-engineering-handbook/commit/9b9b0812ffb3f9a17f0166d577a3e08340c226ef) |
+| **Latest commit** | [ai-platform-handbook: Fix mistakes, simplify beginner explanations and update Telugu pages](https://github.com/NotHarshhaa/ai-platform-engineering-handbook/commit/21fb4a253bdd40415a2374c370dae5a00997c38e) |
 | **Commit date** | `2026-12-27` |
 | **Author** | `NotHarshhaa` |
 | **Repo updated** | `2026-12-24` |
@@ -910,7 +910,7 @@ Updates automatically every 6 hours via GitHub Actions.
 
 | | |
 |---|---|
-| **Latest commit** | [chore: update repository status [skip ci]](https://github.com/NotHarshhaa/github-repo-status-tracker/commit/823c559953ef0b3955354d295b289d4df48bd5a9) |
+| **Latest commit** | [chore: update repository status [skip ci]](https://github.com/NotHarshhaa/github-repo-status-tracker/commit/e13d5c8befadfc3be9679362c00b2732f4a0aa39) |
 | **Commit date** | `2026-12-27` |
 | **Author** | `NotHarshhaa` |
 | **Repo updated** | `2026-12-16` |
