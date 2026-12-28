@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5904,
-    "forks": 5231,
+    "stars": 5907,
+    "forks": 5234,
     "issues": 30,
-    "lastUpdated": "2026-12-28T04:04:54Z",
+    "lastUpdated": "2026-12-28T15:39:30Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -55,7 +55,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
     "stars": 1374,
-    "forks": 990,
+    "forks": 991,
     "issues": 4,
     "lastUpdated": "2026-12-27T22:07:35Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
@@ -452,10 +452,10 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/From-Docker-to-Kubernetes"
     },
     "stars": 35,
-    "forks": 37,
+    "forks": 38,
     "issues": 2,
     "lastUpdated": "2026-11-30T12:41:46Z",
-    "lastCommit": "80408e3d8f4838dfe2172a6d2ceab9e533c0680c"
+    "lastCommit": "41e2469518a1bced18d02d378e2cd0a3289a38c5"
   },
   {
     "title": "A W S  Dev Ops  Real  Time  Deployment",
@@ -621,7 +621,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "2229934e58899cdb824d7dc4ba92a3372e8dcbca"
+    "lastCommit": "2978cee55cfa5b51368769b1c65bcffc63ee112e"
   },
   {
     "title": "Devops project templates",
@@ -1199,7 +1199,7 @@ export const PROJECTS: Project[] = [
     "forks": 8,
     "issues": 0,
     "lastUpdated": "2026-10-28T18:11:26Z",
-    "lastCommit": "873e1f328a102be8319f72ae3ca9689e07164885"
+    "lastCommit": "2a2eff0a76223e3427b4b6268bde00d72bee7080"
   },
   {
     "title": "Prodevopsguy.hashnode.dev",

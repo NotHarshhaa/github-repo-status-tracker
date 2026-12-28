@@ -1,23 +1,23 @@
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-28%2005%3A25:32.187 UTC-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-28%2015%3A54:47.488 UTC-blue?style=flat-square)
 
 # GitHub Repository Status Tracker
 
 Live status dashboard for [@NotHarshhaa](https://github.com/NotHarshhaa) repositories.
 Updates automatically every 6 hours via GitHub Actions.
 
-**87** repositories tracked · **12,007** combined stars
+**87** repositories tracked · **12,010** combined stars
 
 ---
 
 <!-- START_REPO_STATUS -->
-> **87** repositories · **12,007** stars · **9,764** forks · **87** open issues
+> **87** repositories · **12,010** stars · **9,769** forks · **87** open issues
 
 ### Quick overview
 
 | # | Repository | Stars | Forks | Issues | CI | Updated |
 |:--:|------------|------:|------:|-------:|:--:|---------|
-| 1 | [DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) | 5,904 | 5,231 | 30 | — | 2026-12-28 |
-| 2 | [DevOps-Interview-Questions](https://github.com/NotHarshhaa/DevOps-Interview-Questions) | 1,374 | 990 | 4 | — | 2026-12-27 |
+| 1 | [DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) | 5,907 | 5,234 | 30 | — | 2026-12-28 |
+| 2 | [DevOps-Interview-Questions](https://github.com/NotHarshhaa/DevOps-Interview-Questions) | 1,374 | 991 | 4 | — | 2026-12-27 |
 | 3 | [into-the-devops](https://github.com/NotHarshhaa/into-the-devops) | 934 | 547 | 0 | — | 2026-12-26 |
 | 4 | [kubernetes-learning-path](https://github.com/NotHarshhaa/kubernetes-learning-path) | 659 | 238 | 4 | — | 2026-12-23 |
 | 5 | [kubernetes-projects-learning](https://github.com/NotHarshhaa/kubernetes-projects-learning) | 548 | 412 | 1 | — | 2026-12-26 |
@@ -36,7 +36,7 @@ Updates automatically every 6 hours via GitHub Actions.
 | 18 | [aws-billing-alert-terraform](https://github.com/NotHarshhaa/aws-billing-alert-terraform) | 58 | 55 | 0 | — | 2026-12-05 |
 | 19 | [ai-platform-engineering-handbook](https://github.com/NotHarshhaa/ai-platform-engineering-handbook) | 48 | 27 | 0 | — | 2026-12-24 |
 | 20 | [Cloud-Native-DevOps-Project](https://github.com/NotHarshhaa/Cloud-Native-DevOps-Project) | 40 | 47 | 0 | — | 2026-12-18 |
-| 21 | [From-Docker-to-Kubernetes](https://github.com/NotHarshhaa/From-Docker-to-Kubernetes) | 35 | 37 | 2 | — | 2026-11-30 |
+| 21 | [From-Docker-to-Kubernetes](https://github.com/NotHarshhaa/From-Docker-to-Kubernetes) | 35 | 38 | 2 | — | 2026-11-30 |
 | 22 | [AWS-DevOps_Real-Time_Deployment](https://github.com/NotHarshhaa/AWS-DevOps_Real-Time_Deployment) | 34 | 69 | 0 | — | 2026-12-18 |
 | 23 | [devops-skills](https://github.com/NotHarshhaa/devops-skills) | 26 | 8 | 0 | Pass | 2026-12-25 |
 | 24 | [Learning-Prometheus](https://github.com/NotHarshhaa/Learning-Prometheus) | 23 | 43 | 0 | — | 2026-12-13 |
@@ -112,8 +112,8 @@ Updates automatically every 6 hours via GitHub Actions.
 <details>
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/DevOps-Projects">DevOps-Projects</a></strong>
-  &nbsp;·&nbsp; ⭐ 5,904
-  &nbsp;·&nbsp; 🍴 5,231
+  &nbsp;·&nbsp; ⭐ 5,907
+  &nbsp;·&nbsp; 🍴 5,234
   &nbsp;·&nbsp; CI —
   <br><sub>🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, a...</sub>
 </summary>
@@ -141,7 +141,7 @@ Updates automatically every 6 hours via GitHub Actions.
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/DevOps-Interview-Questions">DevOps-Interview-Questions</a></strong>
   &nbsp;·&nbsp; ⭐ 1,374
-  &nbsp;·&nbsp; 🍴 990
+  &nbsp;·&nbsp; 🍴 991
   &nbsp;·&nbsp; CI —
   <br><sub>Collection of 2,200+ DevOps, SRE & Platform Engineering interview questions with in-depth answers covering CI/CD, GitOps, Cloud (AWS, Azu...</sub>
 </summary>
@@ -673,7 +673,7 @@ Updates automatically every 6 hours via GitHub Actions.
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/From-Docker-to-Kubernetes">From-Docker-to-Kubernetes</a></strong>
   &nbsp;·&nbsp; ⭐ 35
-  &nbsp;·&nbsp; 🍴 37
+  &nbsp;·&nbsp; 🍴 38
   &nbsp;·&nbsp; CI —
   <br><sub>A hands-on learning repository to help you master containerization and orchestration — starting with Docker fundamentals and progressing...</sub>
 </summary>
@@ -686,8 +686,8 @@ Updates automatically every 6 hours via GitHub Actions.
 
 | | |
 |---|---|
-| **Latest commit** | [dockertok8s: feat: Introduce new tools section with Dockerfile Generator and CLI Cheat...](https://github.com/NotHarshhaa/From-Docker-to-Kubernetes/commit/80408e3d8f4838dfe2172a6d2ceab9e533c0680c) |
-| **Commit date** | `2026-10-09` |
+| **Latest commit** | [dockertok8s: fix: Fix Netlify build running out of memory and Yarn 4 Dockerfiles](https://github.com/NotHarshhaa/From-Docker-to-Kubernetes/commit/41e2469518a1bced18d02d378e2cd0a3289a38c5) |
+| **Commit date** | `2026-12-28` |
 | **Author** | `NotHarshhaa` |
 | **Repo updated** | `2026-11-30` |
 | **License** | `No license` |
@@ -910,8 +910,8 @@ Updates automatically every 6 hours via GitHub Actions.
 
 | | |
 |---|---|
-| **Latest commit** | [chore: update repository status [skip ci]](https://github.com/NotHarshhaa/github-repo-status-tracker/commit/2229934e58899cdb824d7dc4ba92a3372e8dcbca) |
-| **Commit date** | `2026-12-27` |
+| **Latest commit** | [chore: update repository status [skip ci]](https://github.com/NotHarshhaa/github-repo-status-tracker/commit/2978cee55cfa5b51368769b1c65bcffc63ee112e) |
+| **Commit date** | `2026-12-28` |
 | **Author** | `NotHarshhaa` |
 | **Repo updated** | `2026-12-16` |
 | **License** | `MIT License` |
@@ -1722,9 +1722,9 @@ Updates automatically every 6 hours via GitHub Actions.
 
 | | |
 |---|---|
-| **Latest commit** | [status: style: Enhance UI components for improved accessibility and visual consistency](https://github.com/NotHarshhaa/status.prodevopsguytech.com/commit/873e1f328a102be8319f72ae3ca9689e07164885) |
-| **Commit date** | `2026-10-28` |
-| **Author** | `NotHarshhaa` |
+| **Latest commit** | [Merge pull request #2 from NotHarshhaa/feat/ui-redesign](https://github.com/NotHarshhaa/status.prodevopsguytech.com/commit/2a2eff0a76223e3427b4b6268bde00d72bee7080) |
+| **Commit date** | `2026-12-28` |
+| **Author** | `𝙃 𝘼 𝙍 𝙎 𝙃 𝙃 𝘼 𝘼` |
 | **Repo updated** | `2026-10-28` |
 | **License** | `No license` |
 | **Languages** | `JavaScript` · `CSS` |
