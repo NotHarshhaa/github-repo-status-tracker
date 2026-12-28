@@ -3,16 +3,16 @@
     "repo": "DevOps-Projects",
     "url": "https://github.com/NotHarshhaa/DevOps-Projects",
     "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-28",
     "latest_commit": "https://github.com/NotHarshhaa/DevOps-Projects/commit/7482982bb88f59e1a1bd1d5e57600d69a1c48d2d",
     "commit_sha": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d",
     "commit_date": "2026-09-04",
     "commit_message": "DevOps: README: Update README to include new project",
     "author": "NotHarshhaa",
     "issues": 30,
-    "stars": 5903,
-    "forks": 5228,
-    "watchers": 5903,
+    "stars": 5904,
+    "forks": 5231,
+    "watchers": 5904,
     "ci_cd_status": "none",
     "languages": [
       "Java",
@@ -43,7 +43,7 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-27T19:32:15Z"
+    "raw_updated_at": "2026-12-28T04:04:54Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
@@ -56,9 +56,9 @@
     "commit_message": "DevOps-Interview: feat: Update Code of Conduct and Contributing Guidelines for clarity and inclusivity",
     "author": "NotHarshhaa",
     "issues": 4,
-    "stars": 1375,
+    "stars": 1374,
     "forks": 990,
-    "watchers": 1375,
+    "watchers": 1374,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -76,7 +76,7 @@
       "interview-questions",
       "jenkins-interview"
     ],
-    "raw_updated_at": "2026-12-27T21:51:18Z"
+    "raw_updated_at": "2026-12-27T22:07:35Z"
   },
   {
     "repo": "into-the-devops",
@@ -930,8 +930,8 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-12-16",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/e13d5c8befadfc3be9679362c00b2732f4a0aa39",
-    "commit_sha": "e13d5c8befadfc3be9679362c00b2732f4a0aa39",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/2229934e58899cdb824d7dc4ba92a3372e8dcbca",
+    "commit_sha": "2229934e58899cdb824d7dc4ba92a3372e8dcbca",
     "commit_date": "2026-12-27",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
