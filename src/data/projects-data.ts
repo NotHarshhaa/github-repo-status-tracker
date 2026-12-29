@@ -34,9 +34,9 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
     "stars": 5908,
-    "forks": 5237,
+    "forks": 5240,
     "issues": 30,
-    "lastUpdated": "2026-12-28T20:33:23Z",
+    "lastUpdated": "2026-12-29T09:27:02Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -76,7 +76,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/into-the-devops"
     },
     "stars": 934,
-    "forks": 547,
+    "forks": 546,
     "issues": 0,
     "lastUpdated": "2026-12-26T18:04:47Z",
     "lastCommit": "1fef40a47764021ca15eb1e227502a6e64787176"
@@ -160,8 +160,8 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/devops-tools"
     },
     "stars": 253,
-    "forks": 169,
-    "issues": 9,
+    "forks": 170,
+    "issues": 10,
     "lastUpdated": "2026-12-27T07:25:03Z",
     "lastCommit": "4fb93a63c45c598d63c2cde701653f0fa6c7bc92"
   },
@@ -222,10 +222,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/AWS-Projects",
       "href": "https://github.com/NotHarshhaa/AWS-Projects"
     },
-    "stars": 176,
+    "stars": 177,
     "forks": 88,
     "issues": 0,
-    "lastUpdated": "2026-12-21T17:53:17Z",
+    "lastUpdated": "2026-12-29T14:14:27Z",
     "lastCommit": "bb21262eef476b6ab4430e0997e26f1e6392e07a"
   },
   {
@@ -621,7 +621,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "03cf340ca3f6601c268f250ddfddeff2fbd42d71"
+    "lastCommit": "4ce7684fe36de27a78e7a47095cc4e576e79368e"
   },
   {
     "title": "Devops project templates",
@@ -655,7 +655,7 @@ export const PROJECTS: Project[] = [
     },
     "stars": 15,
     "forks": 22,
-    "issues": 12,
+    "issues": 11,
     "lastUpdated": "2026-12-05T06:30:03Z",
     "lastCommit": "d0a9a3bca984b55babd7750e7159faa4b61d2192"
   },

@@ -3,7 +3,7 @@
     "repo": "DevOps-Projects",
     "url": "https://github.com/NotHarshhaa/DevOps-Projects",
     "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
-    "last_updated": "2026-12-28",
+    "last_updated": "2026-12-29",
     "latest_commit": "https://github.com/NotHarshhaa/DevOps-Projects/commit/7482982bb88f59e1a1bd1d5e57600d69a1c48d2d",
     "commit_sha": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d",
     "commit_date": "2026-09-04",
@@ -11,7 +11,7 @@
     "author": "NotHarshhaa",
     "issues": 30,
     "stars": 5908,
-    "forks": 5237,
+    "forks": 5240,
     "watchers": 5908,
     "ci_cd_status": "none",
     "languages": [
@@ -43,7 +43,7 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-28T20:33:23Z"
+    "raw_updated_at": "2026-12-29T09:27:02Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
@@ -90,7 +90,7 @@
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 934,
-    "forks": 547,
+    "forks": 546,
     "watchers": 934,
     "ci_cd_status": "none",
     "languages": [
@@ -226,9 +226,9 @@
     "commit_date": "2026-11-02",
     "commit_message": "DevOps-Tools: Expand README with new tools and categories for enhanced resource coverage",
     "author": "NotHarshhaa",
-    "issues": 9,
+    "issues": 10,
     "stars": 253,
-    "forks": 169,
+    "forks": 170,
     "watchers": 253,
     "ci_cd_status": "none",
     "languages": [
@@ -316,16 +316,16 @@
     "repo": "AWS-Projects",
     "url": "https://github.com/NotHarshhaa/AWS-Projects",
     "description": "Real-world AWS projects for aspiring cloud engineers — Beginner to Advanced. Covers AWS services, Infrastructure as Code, CI/CD, containers, serverless, monitoring, and more. Hands-on learning with step-by-step guides.",
-    "last_updated": "2026-12-21",
+    "last_updated": "2026-12-29",
     "latest_commit": "https://github.com/NotHarshhaa/AWS-Projects/commit/bb21262eef476b6ab4430e0997e26f1e6392e07a",
     "commit_sha": "bb21262eef476b6ab4430e0997e26f1e6392e07a",
     "commit_date": "2026-09-29",
     "commit_message": "AWS: AWS-Project-04 detailing on Serverless Bulk Email Notification & Dispatch System",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 176,
+    "stars": 177,
     "forks": 88,
-    "watchers": 176,
+    "watchers": 177,
     "ci_cd_status": "none",
     "languages": [
       "Python",
@@ -345,7 +345,7 @@
       "projects",
       "real-time-project"
     ],
-    "raw_updated_at": "2026-12-21T17:53:17Z"
+    "raw_updated_at": "2026-12-29T14:14:27Z"
   },
   {
     "repo": "Certified_Kubernetes_Administrator",
@@ -930,9 +930,9 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-12-16",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/03cf340ca3f6601c268f250ddfddeff2fbd42d71",
-    "commit_sha": "03cf340ca3f6601c268f250ddfddeff2fbd42d71",
-    "commit_date": "2026-12-28",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/4ce7684fe36de27a78e7a47095cc4e576e79368e",
+    "commit_sha": "4ce7684fe36de27a78e7a47095cc4e576e79368e",
+    "commit_date": "2026-12-29",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
     "issues": 0,
@@ -987,7 +987,7 @@
     "commit_date": "2025-07-22",
     "commit_message": "awesome-devops-cloud: README: Expand tool listings and enhance contribution guidelines",
     "author": "NotHarshhaa",
-    "issues": 12,
+    "issues": 11,
     "stars": 15,
     "forks": 22,
     "watchers": 15,
@@ -2417,7 +2417,7 @@
     "stars": 0,
     "forks": 0,
     "watchers": 0,
-    "ci_cd_status": "pass",
+    "ci_cd_status": "none",
     "languages": [
       "Go",
       "PowerShell",
