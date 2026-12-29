@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5907,
-    "forks": 5234,
+    "stars": 5908,
+    "forks": 5237,
     "issues": 30,
-    "lastUpdated": "2026-12-28T15:39:30Z",
+    "lastUpdated": "2026-12-28T20:33:23Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -97,7 +97,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/kubernetes-learning-path"
     },
     "stars": 659,
-    "forks": 238,
+    "forks": 237,
     "issues": 4,
     "lastUpdated": "2026-12-23T19:25:40Z",
     "lastCommit": "734c2cf7233dcca42bbb66203b764f4a462e00dd"
@@ -138,10 +138,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/devops-cheatsheet",
       "href": "https://github.com/NotHarshhaa/devops-cheatsheet"
     },
-    "stars": 383,
+    "stars": 384,
     "forks": 282,
     "issues": 4,
-    "lastUpdated": "2026-12-04T23:03:38Z",
+    "lastUpdated": "2026-12-28T18:18:15Z",
     "lastCommit": "e1b590dcb0ce24988a5446f4c3b727f5b3b9d2d0"
   },
   {
@@ -621,7 +621,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "2978cee55cfa5b51368769b1c65bcffc63ee112e"
+    "lastCommit": "03cf340ca3f6601c268f250ddfddeff2fbd42d71"
   },
   {
     "title": "Devops project templates",
