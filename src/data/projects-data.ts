@@ -54,10 +54,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Interview-Questions",
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
-    "stars": 1374,
-    "forks": 991,
+    "stars": 1375,
+    "forks": 993,
     "issues": 4,
-    "lastUpdated": "2026-12-27T22:07:35Z",
+    "lastUpdated": "2026-12-29T16:17:56Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
   },
   {
@@ -409,10 +409,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/ai-platform-engineering-handbook",
       "href": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook"
     },
-    "stars": 48,
+    "stars": 49,
     "forks": 27,
     "issues": 0,
-    "lastUpdated": "2026-12-24T22:55:03Z",
+    "lastUpdated": "2026-12-29T18:07:22Z",
     "lastCommit": "21fb4a253bdd40415a2374c370dae5a00997c38e"
   },
   {
@@ -621,7 +621,7 @@ export const PROJECTS: Project[] = [
     "forks": 20,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "4ce7684fe36de27a78e7a47095cc4e576e79368e"
+    "lastCommit": "6a74c538fb437081bc658fee44209313ff0c4981"
   },
   {
     "title": "Devops project templates",
