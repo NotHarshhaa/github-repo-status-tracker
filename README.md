@@ -1,23 +1,23 @@
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-30%2013%3A54:14.421 UTC-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-30%2023%3A24:34.919 UTC-blue?style=flat-square)
 
 # GitHub Repository Status Tracker
 
 Live status dashboard for [@NotHarshhaa](https://github.com/NotHarshhaa) repositories.
 Updates automatically every 6 hours via GitHub Actions.
 
-**87** repositories tracked · **12,015** combined stars
+**87** repositories tracked · **12,020** combined stars
 
 ---
 
 <!-- START_REPO_STATUS -->
-> **87** repositories · **12,015** stars · **9,786** forks · **87** open issues
+> **87** repositories · **12,020** stars · **9,792** forks · **87** open issues
 
 ### Quick overview
 
 | # | Repository | Stars | Forks | Issues | CI | Updated |
 |:--:|------------|------:|------:|-------:|:--:|---------|
-| 1 | [DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) | 5,907 | 5,242 | 30 | — | 2026-12-30 |
-| 2 | [DevOps-Interview-Questions](https://github.com/NotHarshhaa/DevOps-Interview-Questions) | 1,376 | 993 | 4 | — | 2026-12-30 |
+| 1 | [DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) | 5,909 | 5,245 | 30 | — | 2026-12-30 |
+| 2 | [DevOps-Interview-Questions](https://github.com/NotHarshhaa/DevOps-Interview-Questions) | 1,377 | 993 | 4 | — | 2026-12-30 |
 | 3 | [into-the-devops](https://github.com/NotHarshhaa/into-the-devops) | 934 | 546 | 0 | — | 2026-12-26 |
 | 4 | [kubernetes-learning-path](https://github.com/NotHarshhaa/kubernetes-learning-path) | 659 | 237 | 4 | — | 2026-12-23 |
 | 5 | [kubernetes-projects-learning](https://github.com/NotHarshhaa/kubernetes-projects-learning) | 548 | 412 | 1 | — | 2026-12-26 |
@@ -34,8 +34,8 @@ Updates automatically every 6 hours via GitHub Actions.
 | 16 | [DevOps-Tool-Installer](https://github.com/NotHarshhaa/DevOps-Tool-Installer) | 65 | 70 | 0 | — | 2026-12-12 |
 | 17 | [kubernetes-dashboard](https://github.com/NotHarshhaa/kubernetes-dashboard) | 63 | 56 | 5 | Pass | 2026-12-05 |
 | 18 | [aws-billing-alert-terraform](https://github.com/NotHarshhaa/aws-billing-alert-terraform) | 58 | 55 | 0 | — | 2026-12-05 |
-| 19 | [ai-platform-engineering-handbook](https://github.com/NotHarshhaa/ai-platform-engineering-handbook) | 49 | 27 | 0 | — | 2026-12-29 |
-| 20 | [Cloud-Native-DevOps-Project](https://github.com/NotHarshhaa/Cloud-Native-DevOps-Project) | 40 | 47 | 0 | — | 2026-12-18 |
+| 19 | [ai-platform-engineering-handbook](https://github.com/NotHarshhaa/ai-platform-engineering-handbook) | 50 | 28 | 0 | — | 2026-12-30 |
+| 20 | [Cloud-Native-DevOps-Project](https://github.com/NotHarshhaa/Cloud-Native-DevOps-Project) | 41 | 47 | 0 | — | 2026-12-30 |
 | 21 | [From-Docker-to-Kubernetes](https://github.com/NotHarshhaa/From-Docker-to-Kubernetes) | 35 | 39 | 2 | — | 2026-11-30 |
 | 22 | [AWS-DevOps_Real-Time_Deployment](https://github.com/NotHarshhaa/AWS-DevOps_Real-Time_Deployment) | 34 | 69 | 0 | — | 2026-12-18 |
 | 23 | [devops-skills](https://github.com/NotHarshhaa/devops-skills) | 26 | 8 | 0 | Pass | 2026-12-25 |
@@ -46,7 +46,7 @@ Updates automatically every 6 hours via GitHub Actions.
 | 28 | [Zomato-Clone](https://github.com/NotHarshhaa/Zomato-Clone) | 17 | 91 | 2 | — | 2026-09-04 |
 | 29 | [github-repo-status-tracker](https://github.com/NotHarshhaa/github-repo-status-tracker) | 16 | 21 | 0 | — | 2026-12-16 |
 | 30 | [devops-project-templates](https://github.com/NotHarshhaa/devops-project-templates) | 15 | 7 | 0 | — | 2026-11-10 |
-| 31 | [awesome-devops-cloud](https://github.com/NotHarshhaa/awesome-devops-cloud) | 15 | 22 | 11 | — | 2026-12-05 |
+| 31 | [awesome-devops-cloud](https://github.com/NotHarshhaa/awesome-devops-cloud) | 15 | 23 | 11 | — | 2026-12-05 |
 | 32 | [Deployment-of-super-Mario-on-Kubernetes-using-terraform](https://github.com/NotHarshhaa/Deployment-of-super-Mario-on-Kubernetes-using-terraform) | 14 | 38 | 1 | — | 2026-09-04 |
 | 33 | [cv-portfolio](https://github.com/NotHarshhaa/cv-portfolio) | 14 | 13 | 0 | — | 2026-10-29 |
 | 34 | [tf-ecr-ecs-gh-deploy](https://github.com/NotHarshhaa/tf-ecr-ecs-gh-deploy) | 12 | 25 | 0 | — | 2026-12-25 |
@@ -60,7 +60,7 @@ Updates automatically every 6 hours via GitHub Actions.
 | 42 | [prodevopsguytech.com](https://github.com/NotHarshhaa/prodevopsguytech.com) | 7 | 3 | 0 | — | 2025-09-20 |
 | 43 | [cloud-native-monitoring-app](https://github.com/NotHarshhaa/cloud-native-monitoring-app) | 7 | 18 | 0 | — | 2025-04-15 |
 | 44 | [devops-environment-toolkit-beginners](https://github.com/NotHarshhaa/devops-environment-toolkit-beginners) | 7 | 5 | 0 | — | 2026-06-02 |
-| 45 | [uber-clone](https://github.com/NotHarshhaa/uber-clone) | 7 | 15 | 0 | — | 2026-10-06 |
+| 45 | [uber-clone](https://github.com/NotHarshhaa/uber-clone) | 7 | 16 | 0 | — | 2026-10-06 |
 | 46 | [projects.prodevopsguytech.com](https://github.com/NotHarshhaa/projects.prodevopsguytech.com) | 6 | 9 | 0 | — | 2026-09-07 |
 | 47 | [devops-tools-setups-installations](https://github.com/NotHarshhaa/devops-tools-setups-installations) | 6 | 10 | 0 | — | 2026-10-21 |
 | 48 | [personal-portfolio](https://github.com/NotHarshhaa/personal-portfolio) | 6 | 7 | 0 | — | 2026-11-12 |
@@ -78,7 +78,7 @@ Updates automatically every 6 hours via GitHub Actions.
 | 60 | [k8s-learning-platform](https://github.com/NotHarshhaa/k8s-learning-platform) | 3 | 4 | 0 | — | 2026-01-13 |
 | 61 | [home-of-best-devops-resources](https://github.com/NotHarshhaa/home-of-best-devops-resources) | 3 | 3 | 0 | — | 2025-12-18 |
 | 62 | [prodevopsguytech-v2](https://github.com/NotHarshhaa/prodevopsguytech-v2) | 3 | 3 | 0 | — | 2026-09-14 |
-| 63 | [mlflow-k8s-operator](https://github.com/NotHarshhaa/mlflow-k8s-operator) | 3 | 0 | 0 | Pass | 2026-10-19 |
+| 63 | [mlflow-k8s-operator](https://github.com/NotHarshhaa/mlflow-k8s-operator) | 3 | 0 | 0 | — | 2026-10-19 |
 | 64 | [devops-agent-kit](https://github.com/NotHarshhaa/devops-agent-kit) | 3 | 0 | 0 | — | 2026-10-28 |
 | 65 | [personal-blog](https://github.com/NotHarshhaa/personal-blog) | 2 | 4 | 0 | — | 2026-10-29 |
 | 66 | [internal-developer-platform-cli](https://github.com/NotHarshhaa/internal-developer-platform-cli) | 2 | 2 | 0 | — | 2026-08-28 |
@@ -112,8 +112,8 @@ Updates automatically every 6 hours via GitHub Actions.
 <details>
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/DevOps-Projects">DevOps-Projects</a></strong>
-  &nbsp;·&nbsp; ⭐ 5,907
-  &nbsp;·&nbsp; 🍴 5,242
+  &nbsp;·&nbsp; ⭐ 5,909
+  &nbsp;·&nbsp; 🍴 5,245
   &nbsp;·&nbsp; CI —
   <br><sub>🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, a...</sub>
 </summary>
@@ -140,7 +140,7 @@ Updates automatically every 6 hours via GitHub Actions.
 <details>
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/DevOps-Interview-Questions">DevOps-Interview-Questions</a></strong>
-  &nbsp;·&nbsp; ⭐ 1,376
+  &nbsp;·&nbsp; ⭐ 1,377
   &nbsp;·&nbsp; 🍴 993
   &nbsp;·&nbsp; CI —
   <br><sub>Collection of 2,200+ DevOps, SRE & Platform Engineering interview questions with in-depth answers covering CI/CD, GitOps, Cloud (AWS, Azu...</sub>
@@ -616,8 +616,8 @@ Updates automatically every 6 hours via GitHub Actions.
 <details>
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/ai-platform-engineering-handbook">ai-platform-engineering-handbook</a></strong>
-  &nbsp;·&nbsp; ⭐ 49
-  &nbsp;·&nbsp; 🍴 27
+  &nbsp;·&nbsp; ⭐ 50
+  &nbsp;·&nbsp; 🍴 28
   &nbsp;·&nbsp; CI —
   <br><sub>Production-grade DevOps, MLOps, and Platform Engineering documentation with real-world AI infrastructure design, automation pipelines, an...</sub>
 </summary>
@@ -633,7 +633,7 @@ Updates automatically every 6 hours via GitHub Actions.
 | **Latest commit** | [ai-platform-handbook: Update documentation cover image](https://github.com/NotHarshhaa/ai-platform-engineering-handbook/commit/9e55da8504a9bdfb331c5a039b98fe9be2a8a27f) |
 | **Commit date** | `2026-12-30` |
 | **Author** | `NotHarshhaa` |
-| **Repo updated** | `2026-12-29` |
+| **Repo updated** | `2026-12-30` |
 | **License** | `MIT License` |
 | **Languages** | `Astro` · `TypeScript` · `CSS` · `JavaScript` |
 | **Topics** | _None_ |
@@ -644,7 +644,7 @@ Updates automatically every 6 hours via GitHub Actions.
 <details>
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/Cloud-Native-DevOps-Project">Cloud-Native-DevOps-Project</a></strong>
-  &nbsp;·&nbsp; ⭐ 40
+  &nbsp;·&nbsp; ⭐ 41
   &nbsp;·&nbsp; 🍴 47
   &nbsp;·&nbsp; CI —
   <br><sub>Build & deploy a Cloud-Native Full-Stack Application using Terraform, Jenkins, Docker & Kubernetes – all on AWS! 💥</sub>
@@ -661,7 +661,7 @@ Updates automatically every 6 hours via GitHub Actions.
 | **Latest commit** | [cloud-native-project: README: Revise documentation and enhance Terraform configurations](https://github.com/NotHarshhaa/Cloud-Native-DevOps-Project/commit/ea965ee4cb61c67bf94f244fdb58081c56c2e0a3) |
 | **Commit date** | `2026-11-22` |
 | **Author** | `NotHarshhaa` |
-| **Repo updated** | `2026-12-18` |
+| **Repo updated** | `2026-12-30` |
 | **License** | `No license` |
 | **Languages** | `HCL` · `JavaScript` · `Shell` · `Dockerfile` |
 | **Topics** | `aws` · `aws-project` · `cloud-native` · `cloud-native-applications` · `db` · `devops` |
@@ -910,7 +910,7 @@ Updates automatically every 6 hours via GitHub Actions.
 
 | | |
 |---|---|
-| **Latest commit** | [chore: update repository status [skip ci]](https://github.com/NotHarshhaa/github-repo-status-tracker/commit/0ad18db5ad846b3e4f7818e3c1dd7bf1a982cbed) |
+| **Latest commit** | [chore: update repository status [skip ci]](https://github.com/NotHarshhaa/github-repo-status-tracker/commit/34e296f5bdebde1b00883d0c664fc86e2b089450) |
 | **Commit date** | `2026-12-30` |
 | **Author** | `NotHarshhaa` |
 | **Repo updated** | `2026-12-16` |
@@ -953,7 +953,7 @@ Updates automatically every 6 hours via GitHub Actions.
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/awesome-devops-cloud">awesome-devops-cloud</a></strong>
   &nbsp;·&nbsp; ⭐ 15
-  &nbsp;·&nbsp; 🍴 22
+  &nbsp;·&nbsp; 🍴 23
   &nbsp;·&nbsp; CI —
   <br><sub>A curated list for DevOps and Cloud Engineering. Explore the most useful tools, platforms, utilities, and guides — beautifully categorize...</sub>
 </summary>
@@ -1345,7 +1345,7 @@ Updates automatically every 6 hours via GitHub Actions.
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/uber-clone">uber-clone</a></strong>
   &nbsp;·&nbsp; ⭐ 7
-  &nbsp;·&nbsp; 🍴 15
+  &nbsp;·&nbsp; 🍴 16
   &nbsp;·&nbsp; CI —
   <br><sub>This repository is a full-stack transportation application inspired by Uber. It includes a React.js frontend and integrates DevSecOps pra...</sub>
 </summary>
@@ -1850,7 +1850,7 @@ Updates automatically every 6 hours via GitHub Actions.
   <strong><a href="https://github.com/NotHarshhaa/mlflow-k8s-operator">mlflow-k8s-operator</a></strong>
   &nbsp;·&nbsp; ⭐ 3
   &nbsp;·&nbsp; 🍴 0
-  &nbsp;·&nbsp; CI Pass
+  &nbsp;·&nbsp; CI —
   <br><sub>A Kubernetes operator that auto-provisions MLflow tracking servers, model registries, and artifact stores as CRDs so data scientists neve...</sub>
 </summary>
 <br>

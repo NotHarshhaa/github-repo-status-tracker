@@ -10,9 +10,9 @@
     "commit_message": "DevOps: README: Update README to include new project",
     "author": "NotHarshhaa",
     "issues": 30,
-    "stars": 5907,
-    "forks": 5242,
-    "watchers": 5907,
+    "stars": 5909,
+    "forks": 5245,
+    "watchers": 5909,
     "ci_cd_status": "none",
     "languages": [
       "Java",
@@ -43,7 +43,7 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-30T09:59:48Z"
+    "raw_updated_at": "2026-12-30T23:08:38Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
@@ -56,9 +56,9 @@
     "commit_message": "DevOps-Interview: feat: Update Code of Conduct and Contributing Guidelines for clarity and inclusivity",
     "author": "NotHarshhaa",
     "issues": 4,
-    "stars": 1376,
+    "stars": 1377,
     "forks": 993,
-    "watchers": 1376,
+    "watchers": 1377,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -76,7 +76,7 @@
       "interview-questions",
       "jenkins-interview"
     ],
-    "raw_updated_at": "2026-12-30T09:09:33Z"
+    "raw_updated_at": "2026-12-30T18:20:12Z"
   },
   {
     "repo": "into-the-devops",
@@ -603,16 +603,16 @@
     "repo": "ai-platform-engineering-handbook",
     "url": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook",
     "description": "Production-grade DevOps, MLOps, and Platform Engineering documentation with real-world AI infrastructure design, automation pipelines, and cloud-native architecture patterns.",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "latest_commit": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook/commit/9e55da8504a9bdfb331c5a039b98fe9be2a8a27f",
     "commit_sha": "9e55da8504a9bdfb331c5a039b98fe9be2a8a27f",
     "commit_date": "2026-12-30",
     "commit_message": "ai-platform-handbook: Update documentation cover image",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 49,
-    "forks": 27,
-    "watchers": 49,
+    "stars": 50,
+    "forks": 28,
+    "watchers": 50,
     "ci_cd_status": "none",
     "languages": [
       "Astro",
@@ -622,22 +622,22 @@
     ],
     "license": "MIT License",
     "topics": [],
-    "raw_updated_at": "2026-12-29T18:07:22Z"
+    "raw_updated_at": "2026-12-30T18:28:31Z"
   },
   {
     "repo": "Cloud-Native-DevOps-Project",
     "url": "https://github.com/NotHarshhaa/Cloud-Native-DevOps-Project",
     "description": "Build & deploy a Cloud-Native Full-Stack Application using Terraform, Jenkins, Docker & Kubernetes – all on AWS! 💥",
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-30",
     "latest_commit": "https://github.com/NotHarshhaa/Cloud-Native-DevOps-Project/commit/ea965ee4cb61c67bf94f244fdb58081c56c2e0a3",
     "commit_sha": "ea965ee4cb61c67bf94f244fdb58081c56c2e0a3",
     "commit_date": "2026-11-22",
     "commit_message": "cloud-native-project: README: Revise documentation and enhance Terraform configurations",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 40,
+    "stars": 41,
     "forks": 47,
-    "watchers": 40,
+    "watchers": 41,
     "ci_cd_status": "none",
     "languages": [
       "HCL",
@@ -664,7 +664,7 @@
       "sonarqube",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-18T15:49:42Z"
+    "raw_updated_at": "2026-12-30T15:09:33Z"
   },
   {
     "repo": "From-Docker-to-Kubernetes",
@@ -930,8 +930,8 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-12-16",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/0ad18db5ad846b3e4f7818e3c1dd7bf1a982cbed",
-    "commit_sha": "0ad18db5ad846b3e4f7818e3c1dd7bf1a982cbed",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/34e296f5bdebde1b00883d0c664fc86e2b089450",
+    "commit_sha": "34e296f5bdebde1b00883d0c664fc86e2b089450",
     "commit_date": "2026-12-30",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
@@ -989,7 +989,7 @@
     "author": "NotHarshhaa",
     "issues": 11,
     "stars": 15,
-    "forks": 22,
+    "forks": 23,
     "watchers": 15,
     "ci_cd_status": "none",
     "languages": [
@@ -1408,7 +1408,7 @@
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 7,
-    "forks": 15,
+    "forks": 16,
     "watchers": 7,
     "ci_cd_status": "none",
     "languages": [
@@ -1901,7 +1901,7 @@
     "stars": 3,
     "forks": 0,
     "watchers": 3,
-    "ci_cd_status": "pass",
+    "ci_cd_status": "none",
     "languages": [
       "Go",
       "Makefile",

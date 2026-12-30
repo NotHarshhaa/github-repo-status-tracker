@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5907,
-    "forks": 5242,
+    "stars": 5909,
+    "forks": 5245,
     "issues": 30,
-    "lastUpdated": "2026-12-30T09:59:48Z",
+    "lastUpdated": "2026-12-30T23:08:38Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -54,10 +54,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Interview-Questions",
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
-    "stars": 1376,
+    "stars": 1377,
     "forks": 993,
     "issues": 4,
-    "lastUpdated": "2026-12-30T09:09:33Z",
+    "lastUpdated": "2026-12-30T18:20:12Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
   },
   {
@@ -409,10 +409,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/ai-platform-engineering-handbook",
       "href": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook"
     },
-    "stars": 49,
-    "forks": 27,
+    "stars": 50,
+    "forks": 28,
     "issues": 0,
-    "lastUpdated": "2026-12-29T18:07:22Z",
+    "lastUpdated": "2026-12-30T18:28:31Z",
     "lastCommit": "9e55da8504a9bdfb331c5a039b98fe9be2a8a27f"
   },
   {
@@ -430,10 +430,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/Cloud-Native-DevOps-Project",
       "href": "https://github.com/NotHarshhaa/Cloud-Native-DevOps-Project"
     },
-    "stars": 40,
+    "stars": 41,
     "forks": 47,
     "issues": 0,
-    "lastUpdated": "2026-12-18T15:49:42Z",
+    "lastUpdated": "2026-12-30T15:09:33Z",
     "lastCommit": "ea965ee4cb61c67bf94f244fdb58081c56c2e0a3"
   },
   {
@@ -621,7 +621,7 @@ export const PROJECTS: Project[] = [
     "forks": 21,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "0ad18db5ad846b3e4f7818e3c1dd7bf1a982cbed"
+    "lastCommit": "34e296f5bdebde1b00883d0c664fc86e2b089450"
   },
   {
     "title": "Devops project templates",
@@ -654,7 +654,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/awesome-devops-cloud"
     },
     "stars": 15,
-    "forks": 22,
+    "forks": 23,
     "issues": 11,
     "lastUpdated": "2026-12-05T06:30:03Z",
     "lastCommit": "d0a9a3bca984b55babd7750e7159faa4b61d2192"
@@ -940,7 +940,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/uber-clone"
     },
     "stars": 7,
-    "forks": 15,
+    "forks": 16,
     "issues": 0,
     "lastUpdated": "2026-10-06T17:41:13Z",
     "lastCommit": "d54f10fc513fc2fdd33f92041ae0f9dfaac36c43"
