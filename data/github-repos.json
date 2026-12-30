@@ -10,9 +10,9 @@
     "commit_message": "DevOps: README: Update README to include new project",
     "author": "NotHarshhaa",
     "issues": 30,
-    "stars": 5909,
-    "forks": 5240,
-    "watchers": 5909,
+    "stars": 5907,
+    "forks": 5242,
+    "watchers": 5907,
     "ci_cd_status": "none",
     "languages": [
       "Java",
@@ -43,22 +43,22 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-30T04:05:04Z"
+    "raw_updated_at": "2026-12-30T09:59:48Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
     "url": "https://github.com/NotHarshhaa/DevOps-Interview-Questions",
     "description": "Collection of 2,200+ DevOps, SRE & Platform Engineering interview questions with in-depth answers covering CI/CD, GitOps, Cloud (AWS, Azure, GCP), Kubernetes, Terraform, OpenTofu, Linux, Observability (OTel/Prometheus), Security, System Design & Incident Debugging. Perfect for all experience levels! 🌟🚀",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "latest_commit": "https://github.com/NotHarshhaa/DevOps-Interview-Questions/commit/5081cf61629271e8e723d655db2f58a41ba1f993",
     "commit_sha": "5081cf61629271e8e723d655db2f58a41ba1f993",
     "commit_date": "2026-08-28",
     "commit_message": "DevOps-Interview: feat: Update Code of Conduct and Contributing Guidelines for clarity and inclusivity",
     "author": "NotHarshhaa",
     "issues": 4,
-    "stars": 1375,
+    "stars": 1376,
     "forks": 993,
-    "watchers": 1375,
+    "watchers": 1376,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -76,7 +76,7 @@
       "interview-questions",
       "jenkins-interview"
     ],
-    "raw_updated_at": "2026-12-29T16:17:56Z"
+    "raw_updated_at": "2026-12-30T09:09:33Z"
   },
   {
     "repo": "into-the-devops",
@@ -193,7 +193,7 @@
     "author": "NotHarshhaa",
     "issues": 4,
     "stars": 384,
-    "forks": 282,
+    "forks": 283,
     "watchers": 384,
     "ci_cd_status": "none",
     "languages": [],
@@ -282,16 +282,16 @@
     "repo": "DevOps_Setup-Installations",
     "url": "https://github.com/NotHarshhaa/DevOps_Setup-Installations",
     "description": "Comprehensive repository covering the installation and setup of essential DevOps and DevSecOps tools",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-30",
     "latest_commit": "https://github.com/NotHarshhaa/DevOps_Setup-Installations/commit/e44b1dde5f78d1687e8f804ffbe28eff73e2c4b3",
     "commit_sha": "e44b1dde5f78d1687e8f804ffbe28eff73e2c4b3",
     "commit_date": "2026-04-24",
     "commit_message": "DevOps-Guides: README: Update structure and content for improved navigation and clarity",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 198,
+    "stars": 197,
     "forks": 210,
-    "watchers": 198,
+    "watchers": 197,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -310,22 +310,22 @@
       "tools-and-automation",
       "tools-installer"
     ],
-    "raw_updated_at": "2026-12-23T22:55:46Z"
+    "raw_updated_at": "2026-12-30T09:59:50Z"
   },
   {
     "repo": "AWS-Projects",
     "url": "https://github.com/NotHarshhaa/AWS-Projects",
     "description": "Real-world AWS projects for aspiring cloud engineers — Beginner to Advanced. Covers AWS services, Infrastructure as Code, CI/CD, containers, serverless, monitoring, and more. Hands-on learning with step-by-step guides.",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "latest_commit": "https://github.com/NotHarshhaa/AWS-Projects/commit/bb21262eef476b6ab4430e0997e26f1e6392e07a",
     "commit_sha": "bb21262eef476b6ab4430e0997e26f1e6392e07a",
     "commit_date": "2026-09-29",
     "commit_message": "AWS: AWS-Project-04 detailing on Serverless Bulk Email Notification & Dispatch System",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 177,
+    "stars": 178,
     "forks": 88,
-    "watchers": 177,
+    "watchers": 178,
     "ci_cd_status": "none",
     "languages": [
       "Python",
@@ -345,7 +345,7 @@
       "projects",
       "real-time-project"
     ],
-    "raw_updated_at": "2026-12-29T14:14:27Z"
+    "raw_updated_at": "2026-12-30T08:21:49Z"
   },
   {
     "repo": "Certified_Kubernetes_Administrator",
@@ -549,7 +549,7 @@
     "author": "𝙃 𝘼 𝙍 𝙎 𝙃 𝙃 𝘼 𝘼",
     "issues": 5,
     "stars": 63,
-    "forks": 55,
+    "forks": 56,
     "watchers": 63,
     "ci_cd_status": "pass",
     "languages": [
@@ -604,10 +604,10 @@
     "url": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook",
     "description": "Production-grade DevOps, MLOps, and Platform Engineering documentation with real-world AI infrastructure design, automation pipelines, and cloud-native architecture patterns.",
     "last_updated": "2026-12-29",
-    "latest_commit": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook/commit/21fb4a253bdd40415a2374c370dae5a00997c38e",
-    "commit_sha": "21fb4a253bdd40415a2374c370dae5a00997c38e",
-    "commit_date": "2026-12-27",
-    "commit_message": "ai-platform-handbook: Fix mistakes, simplify beginner explanations and update Telugu pages",
+    "latest_commit": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook/commit/9e55da8504a9bdfb331c5a039b98fe9be2a8a27f",
+    "commit_sha": "9e55da8504a9bdfb331c5a039b98fe9be2a8a27f",
+    "commit_date": "2026-12-30",
+    "commit_message": "ai-platform-handbook: Update documentation cover image",
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 49,
@@ -678,7 +678,7 @@
     "author": "NotHarshhaa",
     "issues": 2,
     "stars": 35,
-    "forks": 38,
+    "forks": 39,
     "watchers": 35,
     "ci_cd_status": "none",
     "languages": [
@@ -930,14 +930,14 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-12-16",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/f757fdeebabb97df499e7040d250a16b50ac8f8d",
-    "commit_sha": "f757fdeebabb97df499e7040d250a16b50ac8f8d",
-    "commit_date": "2026-12-29",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/0ad18db5ad846b3e4f7818e3c1dd7bf1a982cbed",
+    "commit_sha": "0ad18db5ad846b3e4f7818e3c1dd7bf1a982cbed",
+    "commit_date": "2026-12-30",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 16,
-    "forks": 20,
+    "forks": 21,
     "watchers": 16,
     "ci_cd_status": "none",
     "languages": [
@@ -963,7 +963,7 @@
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 15,
-    "forks": 6,
+    "forks": 7,
     "watchers": 15,
     "ci_cd_status": "none",
     "languages": [
@@ -1040,7 +1040,7 @@
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 14,
-    "forks": 12,
+    "forks": 13,
     "watchers": 14,
     "ci_cd_status": "none",
     "languages": [
@@ -1233,7 +1233,7 @@
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 8,
-    "forks": 4,
+    "forks": 5,
     "watchers": 8,
     "ci_cd_status": "none",
     "languages": [
@@ -1675,7 +1675,7 @@
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 4,
-    "forks": 0,
+    "forks": 1,
     "watchers": 4,
     "ci_cd_status": "none",
     "languages": [

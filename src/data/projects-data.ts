@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5909,
-    "forks": 5240,
+    "stars": 5907,
+    "forks": 5242,
     "issues": 30,
-    "lastUpdated": "2026-12-30T04:05:04Z",
+    "lastUpdated": "2026-12-30T09:59:48Z",
     "lastCommit": "7482982bb88f59e1a1bd1d5e57600d69a1c48d2d"
   },
   {
@@ -54,10 +54,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Interview-Questions",
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
-    "stars": 1375,
+    "stars": 1376,
     "forks": 993,
     "issues": 4,
-    "lastUpdated": "2026-12-29T16:17:56Z",
+    "lastUpdated": "2026-12-30T09:09:33Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
   },
   {
@@ -139,7 +139,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/devops-cheatsheet"
     },
     "stars": 384,
-    "forks": 282,
+    "forks": 283,
     "issues": 4,
     "lastUpdated": "2026-12-28T18:18:15Z",
     "lastCommit": "e1b590dcb0ce24988a5446f4c3b727f5b3b9d2d0"
@@ -201,10 +201,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps_Setup-Installations",
       "href": "https://github.com/NotHarshhaa/DevOps_Setup-Installations"
     },
-    "stars": 198,
+    "stars": 197,
     "forks": 210,
     "issues": 0,
-    "lastUpdated": "2026-12-23T22:55:46Z",
+    "lastUpdated": "2026-12-30T09:59:50Z",
     "lastCommit": "e44b1dde5f78d1687e8f804ffbe28eff73e2c4b3"
   },
   {
@@ -222,10 +222,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/AWS-Projects",
       "href": "https://github.com/NotHarshhaa/AWS-Projects"
     },
-    "stars": 177,
+    "stars": 178,
     "forks": 88,
     "issues": 0,
-    "lastUpdated": "2026-12-29T14:14:27Z",
+    "lastUpdated": "2026-12-30T08:21:49Z",
     "lastCommit": "bb21262eef476b6ab4430e0997e26f1e6392e07a"
   },
   {
@@ -370,7 +370,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/kubernetes-dashboard"
     },
     "stars": 63,
-    "forks": 55,
+    "forks": 56,
     "issues": 5,
     "lastUpdated": "2026-12-05T00:58:40Z",
     "lastCommit": "14db0e6188e73851faa51989b4a9066cac605dd8"
@@ -413,7 +413,7 @@ export const PROJECTS: Project[] = [
     "forks": 27,
     "issues": 0,
     "lastUpdated": "2026-12-29T18:07:22Z",
-    "lastCommit": "21fb4a253bdd40415a2374c370dae5a00997c38e"
+    "lastCommit": "9e55da8504a9bdfb331c5a039b98fe9be2a8a27f"
   },
   {
     "title": "Cloud  Native  Dev Ops  Project",
@@ -452,7 +452,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/From-Docker-to-Kubernetes"
     },
     "stars": 35,
-    "forks": 38,
+    "forks": 39,
     "issues": 2,
     "lastUpdated": "2026-11-30T12:41:46Z",
     "lastCommit": "41e2469518a1bced18d02d378e2cd0a3289a38c5"
@@ -618,10 +618,10 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/github-repo-status-tracker"
     },
     "stars": 16,
-    "forks": 20,
+    "forks": 21,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "f757fdeebabb97df499e7040d250a16b50ac8f8d"
+    "lastCommit": "0ad18db5ad846b3e4f7818e3c1dd7bf1a982cbed"
   },
   {
     "title": "Devops project templates",
@@ -638,7 +638,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/devops-project-templates"
     },
     "stars": 15,
-    "forks": 6,
+    "forks": 7,
     "issues": 0,
     "lastUpdated": "2026-11-10T01:10:00Z",
     "lastCommit": "6a322f381ee00547ce805cefbe44570763122679"
@@ -696,7 +696,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/cv-portfolio"
     },
     "stars": 14,
-    "forks": 12,
+    "forks": 13,
     "issues": 0,
     "lastUpdated": "2026-10-29T16:04:36Z",
     "lastCommit": "7e4da8f67eec7fa8e84276885cb0b2a3140039ff"
@@ -820,7 +820,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/interviews.prodevopsguytech.com"
     },
     "stars": 8,
-    "forks": 4,
+    "forks": 5,
     "issues": 0,
     "lastUpdated": "2026-12-05T11:59:44Z",
     "lastCommit": "08f3ed4756394bf5b549e4820aaa559a65fb9619"
@@ -1122,7 +1122,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/cheatsheet.prodevopsguytech.com"
     },
     "stars": 4,
-    "forks": 0,
+    "forks": 1,
     "issues": 0,
     "lastUpdated": "2026-10-30T12:37:23Z",
     "lastCommit": "2e46e58790dd1c75b22a3fd6d47522ba98464bfd"
