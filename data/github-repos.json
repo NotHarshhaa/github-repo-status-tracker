@@ -10,9 +10,9 @@
     "commit_message": "DevOps: README: Enhance visual styling and add custom SVG assets",
     "author": "NotHarshhaa",
     "issues": 30,
-    "stars": 5910,
-    "forks": 5246,
-    "watchers": 5910,
+    "stars": 5912,
+    "forks": 5247,
+    "watchers": 5912,
     "ci_cd_status": "none",
     "languages": [
       "Java",
@@ -43,7 +43,7 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-31T04:05:24Z"
+    "raw_updated_at": "2026-12-31T09:25:01Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
@@ -56,9 +56,9 @@
     "commit_message": "DevOps-Interview: feat: Update Code of Conduct and Contributing Guidelines for clarity and inclusivity",
     "author": "NotHarshhaa",
     "issues": 4,
-    "stars": 1378,
-    "forks": 994,
-    "watchers": 1378,
+    "stars": 1379,
+    "forks": 993,
+    "watchers": 1379,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -76,7 +76,7 @@
       "interview-questions",
       "jenkins-interview"
     ],
-    "raw_updated_at": "2026-12-31T00:53:30Z"
+    "raw_updated_at": "2026-12-31T12:48:16Z"
   },
   {
     "repo": "into-the-devops",
@@ -155,16 +155,16 @@
     "repo": "kubernetes-projects-learning",
     "url": "https://github.com/NotHarshhaa/kubernetes-projects-learning",
     "description": "𝘼 𝙧𝙚𝙥𝙤 𝙩𝙤 𝙝𝙚𝙡𝙥 𝙮𝙤𝙪 𝙋𝙧𝙖𝙘𝙩𝙞𝙨𝙚 𝙆𝙪𝙗𝙚𝙧𝙣𝙚𝙩𝙚𝙨 𝙛𝙧𝙤𝙢 𝙩𝙝𝙚 𝙜𝙧𝙤𝙪𝙣𝙙 𝙪𝙥 𝙗𝙮 𝙙𝙤𝙞𝙣𝙜 𝙥𝙧𝙖𝙘𝙩𝙞𝙘𝙖𝙡 𝙍𝙚𝙖𝙡𝙩𝙞𝙢𝙚 𝙥𝙧𝙤𝙟𝙚𝙘𝙩𝙨 𝙖𝙣𝙙 𝙩𝙚𝙖𝙘𝙝 𝙮𝙤𝙪 𝙝𝙤𝙬 𝙩𝙤 𝙪𝙨𝙚 𝙆𝙪𝙗𝙚𝙧𝙣𝙚𝙩𝙚𝙨 𝙩𝙤 𝙙𝙚𝙥𝙡𝙤𝙮, 𝙢𝙖𝙣𝙖𝙜𝙚, 𝙖𝙣𝙙 𝙨𝙘𝙖𝙡𝙚 𝙘𝙤𝙣𝙩𝙖𝙞𝙣𝙚𝙧𝙞𝙯𝙚𝙙 𝙖𝙥𝙥𝙡𝙞𝙘𝙖𝙩𝙞𝙤𝙣𝙨.",
-    "last_updated": "2026-12-26",
+    "last_updated": "2026-12-31",
     "latest_commit": "https://github.com/NotHarshhaa/kubernetes-projects-learning/commit/b41f9b2c64f34c6dfa81db03b0997a21f9ec10e6",
     "commit_sha": "b41f9b2c64f34c6dfa81db03b0997a21f9ec10e6",
     "commit_date": "2026-11-01",
     "commit_message": "Kubernetes: README update: Enhance the structure and content of README.md by adding a new \"What's Inside\" section, improving prerequisites descriptions, and including detailed installation instructions for essential tools. Additionally, introduce new guides and resources for better navigation and learning paths in Kubernetes.",
     "author": "NotHarshhaa",
     "issues": 1,
-    "stars": 548,
+    "stars": 549,
     "forks": 412,
-    "watchers": 548,
+    "watchers": 549,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -179,7 +179,7 @@
       "learning-kubernetes",
       "realtimeprojects"
     ],
-    "raw_updated_at": "2026-12-26T12:11:46Z"
+    "raw_updated_at": "2026-12-31T09:34:42Z"
   },
   {
     "repo": "devops-cheatsheet",
@@ -324,7 +324,7 @@
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 178,
-    "forks": 88,
+    "forks": 89,
     "watchers": 178,
     "ci_cd_status": "none",
     "languages": [
@@ -611,7 +611,7 @@
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 50,
-    "forks": 28,
+    "forks": 29,
     "watchers": 50,
     "ci_cd_status": "none",
     "languages": [
@@ -930,9 +930,9 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-12-16",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/b831048c654b82efd0556233058bd0188a0b9503",
-    "commit_sha": "b831048c654b82efd0556233058bd0188a0b9503",
-    "commit_date": "2026-12-30",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/2650f16187a5e39b7d81dc49c556ff98052b32fe",
+    "commit_sha": "2650f16187a5e39b7d81dc49c556ff98052b32fe",
+    "commit_date": "2026-12-31",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
     "issues": 0,

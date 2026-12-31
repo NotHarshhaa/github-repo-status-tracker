@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5910,
-    "forks": 5246,
+    "stars": 5912,
+    "forks": 5247,
     "issues": 30,
-    "lastUpdated": "2026-12-31T04:05:24Z",
+    "lastUpdated": "2026-12-31T09:25:01Z",
     "lastCommit": "fa4d9da327cdcf81d8b75eea2d394e76bea3f1ab"
   },
   {
@@ -54,10 +54,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Interview-Questions",
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
-    "stars": 1378,
-    "forks": 994,
+    "stars": 1379,
+    "forks": 993,
     "issues": 4,
-    "lastUpdated": "2026-12-31T00:53:30Z",
+    "lastUpdated": "2026-12-31T12:48:16Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
   },
   {
@@ -117,10 +117,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/kubernetes-projects-learning",
       "href": "https://github.com/NotHarshhaa/kubernetes-projects-learning"
     },
-    "stars": 548,
+    "stars": 549,
     "forks": 412,
     "issues": 1,
-    "lastUpdated": "2026-12-26T12:11:46Z",
+    "lastUpdated": "2026-12-31T09:34:42Z",
     "lastCommit": "b41f9b2c64f34c6dfa81db03b0997a21f9ec10e6"
   },
   {
@@ -223,7 +223,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/AWS-Projects"
     },
     "stars": 178,
-    "forks": 88,
+    "forks": 89,
     "issues": 0,
     "lastUpdated": "2026-12-30T08:21:49Z",
     "lastCommit": "ba1ff6b018a6fee574461c1eaf251ddcf4e3e34e"
@@ -410,7 +410,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook"
     },
     "stars": 50,
-    "forks": 28,
+    "forks": 29,
     "issues": 0,
     "lastUpdated": "2026-12-30T18:28:31Z",
     "lastCommit": "b5527cd3fdb63e66779f2dae64c1634de0798e84"
@@ -621,7 +621,7 @@ export const PROJECTS: Project[] = [
     "forks": 21,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "b831048c654b82efd0556233058bd0188a0b9503"
+    "lastCommit": "2650f16187a5e39b7d81dc49c556ff98052b32fe"
   },
   {
     "title": "Devops project templates",
