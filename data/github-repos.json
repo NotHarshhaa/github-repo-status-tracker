@@ -10,9 +10,9 @@
     "commit_message": "DevOps: README: Enhance visual styling and add custom SVG assets",
     "author": "NotHarshhaa",
     "issues": 30,
-    "stars": 5912,
+    "stars": 5913,
     "forks": 5247,
-    "watchers": 5912,
+    "watchers": 5913,
     "ci_cd_status": "none",
     "languages": [
       "Java",
@@ -43,7 +43,7 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-31T09:25:01Z"
+    "raw_updated_at": "2026-12-31T14:15:12Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
@@ -322,9 +322,9 @@
     "commit_date": "2026-12-31",
     "commit_message": "AWS: README: update README with custom banner and section SVGs",
     "author": "NotHarshhaa",
-    "issues": 0,
+    "issues": 1,
     "stars": 178,
-    "forks": 89,
+    "forks": 90,
     "watchers": 178,
     "ci_cd_status": "none",
     "languages": [
@@ -547,7 +547,7 @@
     "commit_date": "2026-11-09",
     "commit_message": "fix: potential fix for code scanning alert no. 129: Server-side request forgery",
     "author": "𝙃 𝘼 𝙍 𝙎 𝙃 𝙃 𝘼 𝘼",
-    "issues": 5,
+    "issues": 6,
     "stars": 63,
     "forks": 56,
     "watchers": 63,
@@ -604,10 +604,10 @@
     "url": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook",
     "description": "Production-grade DevOps, MLOps, and Platform Engineering documentation with real-world AI infrastructure design, automation pipelines, and cloud-native architecture patterns.",
     "last_updated": "2026-12-30",
-    "latest_commit": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook/commit/b5527cd3fdb63e66779f2dae64c1634de0798e84",
-    "commit_sha": "b5527cd3fdb63e66779f2dae64c1634de0798e84",
+    "latest_commit": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook/commit/ba6520a362256aa52f5c1a9993975335cebfb596",
+    "commit_sha": "ba6520a362256aa52f5c1a9993975335cebfb596",
     "commit_date": "2026-12-31",
-    "commit_message": "ai-platform-handbook: Redesign README header and branding",
+    "commit_message": "ai-platform-handbook: Add Android app packaging and web manifest support",
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 50,
@@ -618,7 +618,8 @@
       "Astro",
       "TypeScript",
       "CSS",
-      "JavaScript"
+      "JavaScript",
+      "Java"
     ],
     "license": "MIT License",
     "topics": [],
@@ -930,8 +931,8 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-12-16",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/2650f16187a5e39b7d81dc49c556ff98052b32fe",
-    "commit_sha": "2650f16187a5e39b7d81dc49c556ff98052b32fe",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/838124ecb2d54939dc3f756ee6c6e8074ea8c40a",
+    "commit_sha": "838124ecb2d54939dc3f756ee6c6e8074ea8c40a",
     "commit_date": "2026-12-31",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
