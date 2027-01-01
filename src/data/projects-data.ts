@@ -371,9 +371,9 @@ export const PROJECTS: Project[] = [
     },
     "stars": 63,
     "forks": 56,
-    "issues": 6,
+    "issues": 0,
     "lastUpdated": "2026-12-05T00:58:40Z",
-    "lastCommit": "14db0e6188e73851faa51989b4a9066cac605dd8"
+    "lastCommit": "dca7272ecfc1bf6fb98b05b8a56e48c5eff4034b"
   },
   {
     "title": "Aws billing alert terraform",
@@ -622,7 +622,7 @@ export const PROJECTS: Project[] = [
     "forks": 21,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "838124ecb2d54939dc3f756ee6c6e8074ea8c40a"
+    "lastCommit": "4bdbc7da50fc4b54acc17d5e3df51980dce58d71"
   },
   {
     "title": "Devops project templates",

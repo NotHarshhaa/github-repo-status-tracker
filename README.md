@@ -1,4 +1,4 @@
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-31%2023%3A17:36.348 UTC-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2027-01-01%2005%3A56:23.730 UTC-blue?style=flat-square)
 
 # GitHub Repository Status Tracker
 
@@ -10,7 +10,7 @@ Updates automatically every 6 hours via GitHub Actions.
 ---
 
 <!-- START_REPO_STATUS -->
-> **87** repositories · **12,027** stars · **9,797** forks · **89** open issues
+> **87** repositories · **12,027** stars · **9,797** forks · **83** open issues
 
 ### Quick overview
 
@@ -32,7 +32,7 @@ Updates automatically every 6 hours via GitHub Actions.
 | 14 | [azure-all_in_one](https://github.com/NotHarshhaa/azure-all_in_one) | 94 | 61 | 0 | — | 2026-10-21 |
 | 15 | [eks-cluster-terraform](https://github.com/NotHarshhaa/eks-cluster-terraform) | 74 | 68 | 0 | — | 2026-12-05 |
 | 16 | [DevOps-Tool-Installer](https://github.com/NotHarshhaa/DevOps-Tool-Installer) | 65 | 70 | 0 | — | 2026-12-12 |
-| 17 | [kubernetes-dashboard](https://github.com/NotHarshhaa/kubernetes-dashboard) | 63 | 56 | 6 | Pass | 2026-12-05 |
+| 17 | [kubernetes-dashboard](https://github.com/NotHarshhaa/kubernetes-dashboard) | 63 | 56 | 0 | — | 2026-12-05 |
 | 18 | [aws-billing-alert-terraform](https://github.com/NotHarshhaa/aws-billing-alert-terraform) | 58 | 55 | 0 | — | 2026-12-05 |
 | 19 | [ai-platform-engineering-handbook](https://github.com/NotHarshhaa/ai-platform-engineering-handbook) | 50 | 29 | 0 | — | 2026-12-30 |
 | 20 | [Cloud-Native-DevOps-Project](https://github.com/NotHarshhaa/Cloud-Native-DevOps-Project) | 41 | 47 | 0 | — | 2026-12-30 |
@@ -562,7 +562,7 @@ Updates automatically every 6 hours via GitHub Actions.
   <strong><a href="https://github.com/NotHarshhaa/kubernetes-dashboard">kubernetes-dashboard</a></strong>
   &nbsp;·&nbsp; ⭐ 63
   &nbsp;·&nbsp; 🍴 56
-  &nbsp;·&nbsp; CI Pass
+  &nbsp;·&nbsp; CI —
   <br><sub>This dashboard unifies multi-cluster fleet operations, real-time Metrics Server telemetry, AI/GPU accelerator observability, GitOps workf...</sub>
 </summary>
 <br>
@@ -574,11 +574,11 @@ Updates automatically every 6 hours via GitHub Actions.
 
 | | |
 |---|---|
-| **Latest commit** | [fix: potential fix for code scanning alert no. 129: Server-side request forgery](https://github.com/NotHarshhaa/kubernetes-dashboard/commit/14db0e6188e73851faa51989b4a9066cac605dd8) |
-| **Commit date** | `2026-11-09` |
-| **Author** | `𝙃 𝘼 𝙍 𝙎 𝙃 𝙃 𝘼 𝘼` |
+| **Latest commit** | [chore(deps): update packages with known vulnerabilities](https://github.com/NotHarshhaa/kubernetes-dashboard/commit/dca7272ecfc1bf6fb98b05b8a56e48c5eff4034b) |
+| **Commit date** | `2027-01-01` |
+| **Author** | `NotHarshhaa` |
 | **Repo updated** | `2026-12-05` |
-| **License** | `No license` |
+| **License** | `MIT License` |
 | **Languages** | `TypeScript` · `CSS` · `Dockerfile` · `JavaScript` |
 | **Topics** | `health-check` · `kubernetes` · `kubernetes-dashboard` · `kubernetes-metrics` · `kubernetes-monitoring` · `kubernetes-pods` |
 
@@ -910,7 +910,7 @@ Updates automatically every 6 hours via GitHub Actions.
 
 | | |
 |---|---|
-| **Latest commit** | [chore: update repository status [skip ci]](https://github.com/NotHarshhaa/github-repo-status-tracker/commit/838124ecb2d54939dc3f756ee6c6e8074ea8c40a) |
+| **Latest commit** | [chore: update repository status [skip ci]](https://github.com/NotHarshhaa/github-repo-status-tracker/commit/4bdbc7da50fc4b54acc17d5e3df51980dce58d71) |
 | **Commit date** | `2026-12-31` |
 | **Author** | `NotHarshhaa` |
 | **Repo updated** | `2026-12-16` |
