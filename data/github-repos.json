@@ -3,16 +3,16 @@
     "repo": "DevOps-Projects",
     "url": "https://github.com/NotHarshhaa/DevOps-Projects",
     "description": "🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-01",
     "latest_commit": "https://github.com/NotHarshhaa/DevOps-Projects/commit/fa4d9da327cdcf81d8b75eea2d394e76bea3f1ab",
     "commit_sha": "fa4d9da327cdcf81d8b75eea2d394e76bea3f1ab",
     "commit_date": "2026-12-31",
     "commit_message": "DevOps: README: Enhance visual styling and add custom SVG assets",
     "author": "NotHarshhaa",
     "issues": 30,
-    "stars": 5913,
-    "forks": 5247,
-    "watchers": 5913,
+    "stars": 5912,
+    "forks": 5248,
+    "watchers": 5912,
     "ci_cd_status": "none",
     "languages": [
       "Java",
@@ -43,22 +43,22 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2026-12-31T14:15:12Z"
+    "raw_updated_at": "2027-01-01T07:17:49Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
     "url": "https://github.com/NotHarshhaa/DevOps-Interview-Questions",
     "description": "Collection of 2,200+ DevOps, SRE & Platform Engineering interview questions with in-depth answers covering CI/CD, GitOps, Cloud (AWS, Azure, GCP), Kubernetes, Terraform, OpenTofu, Linux, Observability (OTel/Prometheus), Security, System Design & Incident Debugging. Perfect for all experience levels! 🌟🚀",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-01",
     "latest_commit": "https://github.com/NotHarshhaa/DevOps-Interview-Questions/commit/5081cf61629271e8e723d655db2f58a41ba1f993",
     "commit_sha": "5081cf61629271e8e723d655db2f58a41ba1f993",
     "commit_date": "2026-08-28",
     "commit_message": "DevOps-Interview: feat: Update Code of Conduct and Contributing Guidelines for clarity and inclusivity",
     "author": "NotHarshhaa",
     "issues": 4,
-    "stars": 1379,
+    "stars": 1381,
     "forks": 993,
-    "watchers": 1379,
+    "watchers": 1381,
     "ci_cd_status": "none",
     "languages": [],
     "license": "No license",
@@ -76,7 +76,7 @@
       "interview-questions",
       "jenkins-interview"
     ],
-    "raw_updated_at": "2026-12-31T12:48:16Z"
+    "raw_updated_at": "2027-01-01T13:48:02Z"
   },
   {
     "repo": "into-the-devops",
@@ -316,16 +316,16 @@
     "repo": "AWS-Projects",
     "url": "https://github.com/NotHarshhaa/AWS-Projects",
     "description": "Real-world AWS projects for aspiring cloud engineers — Beginner to Advanced. Covers AWS services, Infrastructure as Code, CI/CD, containers, serverless, monitoring, and more. Hands-on learning with step-by-step guides.",
-    "last_updated": "2026-12-30",
+    "last_updated": "2027-01-01",
     "latest_commit": "https://github.com/NotHarshhaa/AWS-Projects/commit/ba1ff6b018a6fee574461c1eaf251ddcf4e3e34e",
     "commit_sha": "ba1ff6b018a6fee574461c1eaf251ddcf4e3e34e",
     "commit_date": "2026-12-31",
     "commit_message": "AWS: README: update README with custom banner and section SVGs",
     "author": "NotHarshhaa",
     "issues": 1,
-    "stars": 178,
+    "stars": 179,
     "forks": 90,
-    "watchers": 178,
+    "watchers": 179,
     "ci_cd_status": "none",
     "languages": [
       "Python",
@@ -345,7 +345,7 @@
       "projects",
       "real-time-project"
     ],
-    "raw_updated_at": "2026-12-30T08:21:49Z"
+    "raw_updated_at": "2027-01-01T10:07:02Z"
   },
   {
     "repo": "Certified_Kubernetes_Administrator",
@@ -416,16 +416,16 @@
     "repo": "AWS-GCP-Azure-Cloud-Projects-Workshop",
     "url": "https://github.com/NotHarshhaa/AWS-GCP-Azure-Cloud-Projects-Workshop",
     "description": "A complete, hands-on collection of AWS, Google Cloud (GCP), and Microsoft Azure projects designed to help you gain real-world experience, build your portfolio, and prepare for certifications.",
-    "last_updated": "2026-12-22",
+    "last_updated": "2027-01-01",
     "latest_commit": "https://github.com/NotHarshhaa/AWS-GCP-Azure-Cloud-Projects-Workshop/commit/2918d6d05e02dd981ef9a89bcf7202afde64d6e3",
     "commit_sha": "2918d6d05e02dd981ef9a89bcf7202afde64d6e3",
     "commit_date": "2025-11-11",
     "commit_message": "aws-gcp-azure: README: Add banner image to README",
     "author": "NotHarshhaa",
     "issues": 0,
-    "stars": 140,
+    "stars": 141,
     "forks": 61,
-    "watchers": 140,
+    "watchers": 141,
     "ci_cd_status": "none",
     "languages": [],
     "license": "MIT License",
@@ -439,7 +439,7 @@
       "projects",
       "workshop"
     ],
-    "raw_updated_at": "2026-12-22T20:09:23Z"
+    "raw_updated_at": "2027-01-01T10:31:04Z"
   },
   {
     "repo": "azure-all_in_one",
@@ -551,7 +551,7 @@
     "stars": 63,
     "forks": 56,
     "watchers": 63,
-    "ci_cd_status": "none",
+    "ci_cd_status": "pass",
     "languages": [
       "TypeScript",
       "CSS",
@@ -931,9 +931,9 @@
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-12-16",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/4bdbc7da50fc4b54acc17d5e3df51980dce58d71",
-    "commit_sha": "4bdbc7da50fc4b54acc17d5e3df51980dce58d71",
-    "commit_date": "2026-12-31",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/3117873872b7574d97634b69e68382c47cb87221",
+    "commit_sha": "3117873872b7574d97634b69e68382c47cb87221",
+    "commit_date": "2027-01-01",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
     "issues": 0,
