@@ -10,9 +10,9 @@
     "commit_message": "DevOps: README: Enhance visual styling and add custom SVG assets",
     "author": "NotHarshhaa",
     "issues": 30,
-    "stars": 5912,
+    "stars": 5914,
     "forks": 5248,
-    "watchers": 5912,
+    "watchers": 5914,
     "ci_cd_status": "none",
     "languages": [
       "Java",
@@ -43,7 +43,7 @@
       "realtimeprojects",
       "terraform"
     ],
-    "raw_updated_at": "2027-01-01T07:17:49Z"
+    "raw_updated_at": "2027-01-01T21:26:03Z"
   },
   {
     "repo": "DevOps-Interview-Questions",
@@ -57,7 +57,7 @@
     "author": "NotHarshhaa",
     "issues": 4,
     "stars": 1381,
-    "forks": 993,
+    "forks": 994,
     "watchers": 1381,
     "ci_cd_status": "none",
     "languages": [],
@@ -90,7 +90,7 @@
     "author": "NotHarshhaa",
     "issues": 0,
     "stars": 934,
-    "forks": 546,
+    "forks": 547,
     "watchers": 934,
     "ci_cd_status": "none",
     "languages": [
@@ -927,12 +927,38 @@
     "raw_updated_at": "2026-09-04T05:47:24Z"
   },
   {
+    "repo": "devops-project-templates",
+    "url": "https://github.com/NotHarshhaa/devops-project-templates",
+    "description": "A collection of production-ready DevOps & Cloud project templates designed for DevOps Engineers, Cloud Engineers, and Platform Engineers.",
+    "last_updated": "2027-01-01",
+    "latest_commit": "https://github.com/NotHarshhaa/devops-project-templates/commit/6a322f381ee00547ce805cefbe44570763122679",
+    "commit_sha": "6a322f381ee00547ce805cefbe44570763122679",
+    "commit_date": "2026-04-10",
+    "commit_message": "devops-templates: Refactor Dockerfiles and nginx configurations for improved security",
+    "author": "NotHarshhaa",
+    "issues": 0,
+    "stars": 16,
+    "forks": 7,
+    "watchers": 16,
+    "ci_cd_status": "none",
+    "languages": [
+      "HCL",
+      "Shell",
+      "JavaScript",
+      "CSS",
+      "HTML"
+    ],
+    "license": "MIT License",
+    "topics": [],
+    "raw_updated_at": "2027-01-01T16:50:38Z"
+  },
+  {
     "repo": "github-repo-status-tracker",
     "url": "https://github.com/NotHarshhaa/github-repo-status-tracker",
     "description": "This project automates the tracking of multiple GitHub repositories, providing a real-time status update on key repository metrics. The status information is dynamically updated and displayed in the README.md file using GitHub Actions.",
     "last_updated": "2026-12-16",
-    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/3117873872b7574d97634b69e68382c47cb87221",
-    "commit_sha": "3117873872b7574d97634b69e68382c47cb87221",
+    "latest_commit": "https://github.com/NotHarshhaa/github-repo-status-tracker/commit/ab3156fd8fced72419e63d59fede6f33c991e1a3",
+    "commit_sha": "ab3156fd8fced72419e63d59fede6f33c991e1a3",
     "commit_date": "2027-01-01",
     "commit_message": "chore: update repository status [skip ci]",
     "author": "NotHarshhaa",
@@ -951,32 +977,6 @@
     "license": "MIT License",
     "topics": [],
     "raw_updated_at": "2026-12-16T11:07:59Z"
-  },
-  {
-    "repo": "devops-project-templates",
-    "url": "https://github.com/NotHarshhaa/devops-project-templates",
-    "description": "A collection of production-ready DevOps & Cloud project templates designed for DevOps Engineers, Cloud Engineers, and Platform Engineers.",
-    "last_updated": "2026-11-10",
-    "latest_commit": "https://github.com/NotHarshhaa/devops-project-templates/commit/6a322f381ee00547ce805cefbe44570763122679",
-    "commit_sha": "6a322f381ee00547ce805cefbe44570763122679",
-    "commit_date": "2026-04-10",
-    "commit_message": "devops-templates: Refactor Dockerfiles and nginx configurations for improved security",
-    "author": "NotHarshhaa",
-    "issues": 0,
-    "stars": 15,
-    "forks": 7,
-    "watchers": 15,
-    "ci_cd_status": "none",
-    "languages": [
-      "HCL",
-      "Shell",
-      "JavaScript",
-      "CSS",
-      "HTML"
-    ],
-    "license": "MIT License",
-    "topics": [],
-    "raw_updated_at": "2026-11-10T01:10:00Z"
   },
   {
     "repo": "awesome-devops-cloud",

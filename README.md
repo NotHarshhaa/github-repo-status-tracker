@@ -1,24 +1,24 @@
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2027-01-01%2014%3A46:03.614 UTC-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2027-01-01%2023%3A23:45.693 UTC-blue?style=flat-square)
 
 # GitHub Repository Status Tracker
 
 Live status dashboard for [@NotHarshhaa](https://github.com/NotHarshhaa) repositories.
 Updates automatically every 6 hours via GitHub Actions.
 
-**87** repositories tracked · **12,030** combined stars
+**87** repositories tracked · **12,033** combined stars
 
 ---
 
 <!-- START_REPO_STATUS -->
-> **87** repositories · **12,030** stars · **9,798** forks · **83** open issues
+> **87** repositories · **12,033** stars · **9,800** forks · **83** open issues
 
 ### Quick overview
 
 | # | Repository | Stars | Forks | Issues | CI | Updated |
 |:--:|------------|------:|------:|-------:|:--:|---------|
-| 1 | [DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) | 5,912 | 5,248 | 30 | — | 2027-01-01 |
-| 2 | [DevOps-Interview-Questions](https://github.com/NotHarshhaa/DevOps-Interview-Questions) | 1,381 | 993 | 4 | — | 2027-01-01 |
-| 3 | [into-the-devops](https://github.com/NotHarshhaa/into-the-devops) | 934 | 546 | 0 | — | 2026-12-26 |
+| 1 | [DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) | 5,914 | 5,248 | 30 | — | 2027-01-01 |
+| 2 | [DevOps-Interview-Questions](https://github.com/NotHarshhaa/DevOps-Interview-Questions) | 1,381 | 994 | 4 | — | 2027-01-01 |
+| 3 | [into-the-devops](https://github.com/NotHarshhaa/into-the-devops) | 934 | 547 | 0 | — | 2026-12-26 |
 | 4 | [kubernetes-learning-path](https://github.com/NotHarshhaa/kubernetes-learning-path) | 659 | 237 | 4 | — | 2026-12-23 |
 | 5 | [kubernetes-projects-learning](https://github.com/NotHarshhaa/kubernetes-projects-learning) | 549 | 412 | 1 | — | 2026-12-31 |
 | 6 | [devops-cheatsheet](https://github.com/NotHarshhaa/devops-cheatsheet) | 384 | 283 | 4 | — | 2026-12-28 |
@@ -44,8 +44,8 @@ Updates automatically every 6 hours via GitHub Actions.
 | 26 | [devops-monitoring-in-a-box](https://github.com/NotHarshhaa/devops-monitoring-in-a-box) | 21 | 24 | 1 | Pass | 2026-10-28 |
 | 27 | [AWS-Terraform-Workshop](https://github.com/NotHarshhaa/AWS-Terraform-Workshop) | 18 | 27 | 1 | — | 2026-06-04 |
 | 28 | [Zomato-Clone](https://github.com/NotHarshhaa/Zomato-Clone) | 17 | 91 | 2 | — | 2026-09-04 |
-| 29 | [github-repo-status-tracker](https://github.com/NotHarshhaa/github-repo-status-tracker) | 16 | 21 | 0 | — | 2026-12-16 |
-| 30 | [devops-project-templates](https://github.com/NotHarshhaa/devops-project-templates) | 15 | 7 | 0 | — | 2026-11-10 |
+| 29 | [devops-project-templates](https://github.com/NotHarshhaa/devops-project-templates) | 16 | 7 | 0 | — | 2027-01-01 |
+| 30 | [github-repo-status-tracker](https://github.com/NotHarshhaa/github-repo-status-tracker) | 16 | 21 | 0 | — | 2026-12-16 |
 | 31 | [awesome-devops-cloud](https://github.com/NotHarshhaa/awesome-devops-cloud) | 15 | 23 | 11 | — | 2026-12-05 |
 | 32 | [Deployment-of-super-Mario-on-Kubernetes-using-terraform](https://github.com/NotHarshhaa/Deployment-of-super-Mario-on-Kubernetes-using-terraform) | 14 | 38 | 1 | — | 2026-09-04 |
 | 33 | [cv-portfolio](https://github.com/NotHarshhaa/cv-portfolio) | 14 | 13 | 0 | — | 2026-10-29 |
@@ -112,7 +112,7 @@ Updates automatically every 6 hours via GitHub Actions.
 <details>
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/DevOps-Projects">DevOps-Projects</a></strong>
-  &nbsp;·&nbsp; ⭐ 5,912
+  &nbsp;·&nbsp; ⭐ 5,914
   &nbsp;·&nbsp; 🍴 5,248
   &nbsp;·&nbsp; CI —
   <br><sub>🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, a...</sub>
@@ -141,7 +141,7 @@ Updates automatically every 6 hours via GitHub Actions.
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/DevOps-Interview-Questions">DevOps-Interview-Questions</a></strong>
   &nbsp;·&nbsp; ⭐ 1,381
-  &nbsp;·&nbsp; 🍴 993
+  &nbsp;·&nbsp; 🍴 994
   &nbsp;·&nbsp; CI —
   <br><sub>Collection of 2,200+ DevOps, SRE & Platform Engineering interview questions with in-depth answers covering CI/CD, GitOps, Cloud (AWS, Azu...</sub>
 </summary>
@@ -169,7 +169,7 @@ Updates automatically every 6 hours via GitHub Actions.
 <summary>
   <strong><a href="https://github.com/NotHarshhaa/into-the-devops">into-the-devops</a></strong>
   &nbsp;·&nbsp; ⭐ 934
-  &nbsp;·&nbsp; 🍴 546
+  &nbsp;·&nbsp; 🍴 547
   &nbsp;·&nbsp; CI —
   <br><sub>Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elasti...</sub>
 </summary>
@@ -892,6 +892,34 @@ Updates automatically every 6 hours via GitHub Actions.
 
 </details>
 
+<!-- repo:devops-project-templates -->
+<details>
+<summary>
+  <strong><a href="https://github.com/NotHarshhaa/devops-project-templates">devops-project-templates</a></strong>
+  &nbsp;·&nbsp; ⭐ 16
+  &nbsp;·&nbsp; 🍴 7
+  &nbsp;·&nbsp; CI —
+  <br><sub>A collection of production-ready DevOps & Cloud project templates designed for DevOps Engineers, Cloud Engineers, and Platform Engineers.</sub>
+</summary>
+<br>
+
+![Stars](https://img.shields.io/github/stars/NotHarshhaa/devops-project-templates?style=flat-square)
+![Forks](https://img.shields.io/github/forks/NotHarshhaa/devops-project-templates?style=flat-square)
+![Issues](https://img.shields.io/github/issues/NotHarshhaa/devops-project-templates?style=flat-square)
+![Last Commit](https://img.shields.io/github/last-commit/NotHarshhaa/devops-project-templates?style=flat-square)
+
+| | |
+|---|---|
+| **Latest commit** | [devops-templates: Refactor Dockerfiles and nginx configurations for improved security](https://github.com/NotHarshhaa/devops-project-templates/commit/6a322f381ee00547ce805cefbe44570763122679) |
+| **Commit date** | `2026-04-10` |
+| **Author** | `NotHarshhaa` |
+| **Repo updated** | `2027-01-01` |
+| **License** | `MIT License` |
+| **Languages** | `HCL` · `Shell` · `JavaScript` · `CSS` · `HTML` |
+| **Topics** | _None_ |
+
+</details>
+
 <!-- repo:github-repo-status-tracker -->
 <details>
 <summary>
@@ -910,40 +938,12 @@ Updates automatically every 6 hours via GitHub Actions.
 
 | | |
 |---|---|
-| **Latest commit** | [chore: update repository status [skip ci]](https://github.com/NotHarshhaa/github-repo-status-tracker/commit/3117873872b7574d97634b69e68382c47cb87221) |
+| **Latest commit** | [chore: update repository status [skip ci]](https://github.com/NotHarshhaa/github-repo-status-tracker/commit/ab3156fd8fced72419e63d59fede6f33c991e1a3) |
 | **Commit date** | `2027-01-01` |
 | **Author** | `NotHarshhaa` |
 | **Repo updated** | `2026-12-16` |
 | **License** | `MIT License` |
 | **Languages** | `TypeScript` · `Python` · `Shell` · `JavaScript` · `CSS` |
-| **Topics** | _None_ |
-
-</details>
-
-<!-- repo:devops-project-templates -->
-<details>
-<summary>
-  <strong><a href="https://github.com/NotHarshhaa/devops-project-templates">devops-project-templates</a></strong>
-  &nbsp;·&nbsp; ⭐ 15
-  &nbsp;·&nbsp; 🍴 7
-  &nbsp;·&nbsp; CI —
-  <br><sub>A collection of production-ready DevOps & Cloud project templates designed for DevOps Engineers, Cloud Engineers, and Platform Engineers.</sub>
-</summary>
-<br>
-
-![Stars](https://img.shields.io/github/stars/NotHarshhaa/devops-project-templates?style=flat-square)
-![Forks](https://img.shields.io/github/forks/NotHarshhaa/devops-project-templates?style=flat-square)
-![Issues](https://img.shields.io/github/issues/NotHarshhaa/devops-project-templates?style=flat-square)
-![Last Commit](https://img.shields.io/github/last-commit/NotHarshhaa/devops-project-templates?style=flat-square)
-
-| | |
-|---|---|
-| **Latest commit** | [devops-templates: Refactor Dockerfiles and nginx configurations for improved security](https://github.com/NotHarshhaa/devops-project-templates/commit/6a322f381ee00547ce805cefbe44570763122679) |
-| **Commit date** | `2026-04-10` |
-| **Author** | `NotHarshhaa` |
-| **Repo updated** | `2026-11-10` |
-| **License** | `MIT License` |
-| **Languages** | `HCL` · `Shell` · `JavaScript` · `CSS` · `HTML` |
 | **Topics** | _None_ |
 
 </details>

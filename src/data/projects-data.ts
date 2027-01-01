@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5912,
+    "stars": 5914,
     "forks": 5248,
     "issues": 30,
-    "lastUpdated": "2027-01-01T07:17:49Z",
+    "lastUpdated": "2027-01-01T21:26:03Z",
     "lastCommit": "fa4d9da327cdcf81d8b75eea2d394e76bea3f1ab"
   },
   {
@@ -55,7 +55,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/DevOps-Interview-Questions"
     },
     "stars": 1381,
-    "forks": 993,
+    "forks": 994,
     "issues": 4,
     "lastUpdated": "2027-01-01T13:48:02Z",
     "lastCommit": "5081cf61629271e8e723d655db2f58a41ba1f993"
@@ -76,7 +76,7 @@ export const PROJECTS: Project[] = [
       "href": "https://github.com/NotHarshhaa/into-the-devops"
     },
     "stars": 934,
-    "forks": 546,
+    "forks": 547,
     "issues": 0,
     "lastUpdated": "2026-12-26T18:04:47Z",
     "lastCommit": "1fef40a47764021ca15eb1e227502a6e64787176"
@@ -605,6 +605,26 @@ export const PROJECTS: Project[] = [
     "lastCommit": "823466a188d4853ca15308d6194a49d04582b685"
   },
   {
+    "title": "Devops project templates",
+    "techStack": [
+      "HCL",
+      "Shell",
+      "JavaScript",
+      "CSS",
+      "HTML"
+    ],
+    "description": "A collection of production-ready DevOps & Cloud project templates designed for DevOps Engineers, Cloud Engineers, and Platform Engineers.",
+    "link": {
+      "label": "github.com/devops-project-templates",
+      "href": "https://github.com/NotHarshhaa/devops-project-templates"
+    },
+    "stars": 16,
+    "forks": 7,
+    "issues": 0,
+    "lastUpdated": "2027-01-01T16:50:38Z",
+    "lastCommit": "6a322f381ee00547ce805cefbe44570763122679"
+  },
+  {
     "title": "Github repo status tracker",
     "techStack": [
       "TypeScript",
@@ -622,27 +642,7 @@ export const PROJECTS: Project[] = [
     "forks": 21,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "3117873872b7574d97634b69e68382c47cb87221"
-  },
-  {
-    "title": "Devops project templates",
-    "techStack": [
-      "HCL",
-      "Shell",
-      "JavaScript",
-      "CSS",
-      "HTML"
-    ],
-    "description": "A collection of production-ready DevOps & Cloud project templates designed for DevOps Engineers, Cloud Engineers, and Platform Engineers.",
-    "link": {
-      "label": "github.com/devops-project-templates",
-      "href": "https://github.com/NotHarshhaa/devops-project-templates"
-    },
-    "stars": 15,
-    "forks": 7,
-    "issues": 0,
-    "lastUpdated": "2026-11-10T01:10:00Z",
-    "lastCommit": "6a322f381ee00547ce805cefbe44570763122679"
+    "lastCommit": "ab3156fd8fced72419e63d59fede6f33c991e1a3"
   },
   {
     "title": "Awesome devops cloud",
