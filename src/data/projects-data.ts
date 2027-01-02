@@ -33,10 +33,10 @@ export const PROJECTS: Project[] = [
       "label": "github.com/DevOps-Projects",
       "href": "https://github.com/NotHarshhaa/DevOps-Projects"
     },
-    "stars": 5914,
-    "forks": 5249,
+    "stars": 5915,
+    "forks": 5251,
     "issues": 30,
-    "lastUpdated": "2027-01-01T21:26:03Z",
+    "lastUpdated": "2027-01-02T09:42:26Z",
     "lastCommit": "fa4d9da327cdcf81d8b75eea2d394e76bea3f1ab"
   },
   {
@@ -410,11 +410,11 @@ export const PROJECTS: Project[] = [
       "label": "github.com/ai-platform-engineering-handbook",
       "href": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook"
     },
-    "stars": 50,
-    "forks": 29,
+    "stars": 51,
+    "forks": 30,
     "issues": 0,
-    "lastUpdated": "2026-12-30T18:28:31Z",
-    "lastCommit": "4a80d4c1be45a6cf5c96ae4d3afeea21697b4bff"
+    "lastUpdated": "2027-01-02T08:03:25Z",
+    "lastCommit": "89b5e13c8766c94068ede26fcf6240c50f5c89b9"
   },
   {
     "title": "Cloud  Native  Dev Ops  Project",
@@ -642,7 +642,7 @@ export const PROJECTS: Project[] = [
     "forks": 21,
     "issues": 0,
     "lastUpdated": "2026-12-16T11:07:59Z",
-    "lastCommit": "bca3e24e0cd8b6fee240cedc4f970efeec75d677"
+    "lastCommit": "39074a70d50b79756794da316fe03cda6879dda5"
   },
   {
     "title": "Awesome devops cloud",
